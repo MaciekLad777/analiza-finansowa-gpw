@@ -1,0 +1,335 @@
+miara;grupa;kontekst;przed;po;zmiana
+Przychody;Sprawozdania finansowe;Spółki – historia;342;343;1
+EBIT;Sprawozdania finansowe;Spółki – historia;349;350;1
+Zysk netto;Sprawozdania finansowe;Spółki – historia;356;357;1
+Zysk netto jednostki dominującej;Sprawozdania finansowe;Spółki – historia;282;282;0
+Zysk przed opodatkowaniem;Sprawozdania finansowe;Spółki – historia;355;356;1
+Aktywa;Sprawozdania finansowe;Spółki – historia;343;344;1
+Aktywa obrotowe;Sprawozdania finansowe;Spółki – historia;284;290;6
+Aktywa trwałe;Sprawozdania finansowe;Spółki – historia;290;296;6
+Kapitał własny;Sprawozdania finansowe;Spółki – historia;344;345;1
+Zobowiązania;Sprawozdania finansowe;Spółki – historia;339;340;1
+Zobowiązania krótkoterminowe;Sprawozdania finansowe;Spółki – historia;325;327;2
+Zobowiązania długoterminowe;Sprawozdania finansowe;Spółki – historia;314;316;2
+Środki pieniężne;Sprawozdania finansowe;Spółki – historia;281;285;4
+Zapasy;Sprawozdania finansowe;Spółki – historia;225;234;9
+CFO;Sprawozdania finansowe;Spółki – historia;355;355;0
+CFI;Sprawozdania finansowe;Spółki – historia;355;355;0
+CFF;Sprawozdania finansowe;Spółki – historia;355;355;0
+Wynik EBITDA;Sprawozdania finansowe;Spółki – historia;106;106;0
+Dynamika przychodów r/r;Wyniki;Spółki – historia;339;339;0
+Dynamika EBIT r/r;Wyniki;Spółki – historia;332;334;2
+Dynamika zysku netto r/r;Wyniki;Spółki – historia;336;337;1
+Marża operacyjna;Rentowność;Spółki – historia;305;306;1
+Marża netto;Rentowność;Spółki – historia;308;309;1
+Marża EBITDA;Rentowność;Spółki – historia;87;87;0
+Marża przepływów operacyjnych;Rentowność;Spółki – historia;308;308;0
+ROA;Efektywność kapitału;Spółki – historia;326;328;2
+ROE;Efektywność kapitału;Spółki – historia;325;328;3
+Rotacja aktywów;Efektywność kapitału;Spółki – historia;314;315;1
+Mnożnik kapitałowy;Efektywność kapitału;Spółki – historia;328;329;1
+ROE DuPonta;Efektywność kapitału;Spółki – historia;302;305;3
+Mediana branży – marża EBIT;Porównanie branżowe;Spółki – historia;314;314;0
+Pozycja w branży – marża EBIT;Porównanie branżowe;Spółki – historia;305;306;1
+Wpływ zmiany przychodów na EBIT;Dekompozycja EBIT;Spółki – historia;333;333;0
+Wpływ zmiany marży na EBIT;Dekompozycja EBIT;Spółki – historia;333;333;0
+Zmiana EBIT – porównywalna próba;Dekompozycja EBIT;Spółki – historia;333;333;0
+Current Ratio;Płynność;Spółki – historia;258;261;3
+Quick Ratio;Płynność;Spółki – historia;209;214;5
+Cash Ratio;Płynność;Spółki – historia;245;249;4
+Kapitał obrotowy netto;Płynność;Spółki – historia;279;285;6
+DSO;Kapitał obrotowy;Spółki – historia;76;86;10
+DIO;Kapitał obrotowy;Spółki – historia;158;158;0
+DPO;Kapitał obrotowy;Spółki – historia;54;57;3
+CCC;Kapitał obrotowy;Spółki – historia;33;37;4
+Ogólne zadłużenie;Finansowanie;Spółki – historia;338;339;1
+Udział kapitału własnego;Finansowanie;Spółki – historia;341;342;1
+Dług finansowy – kredyty i pożyczki;Finansowanie;Spółki – historia;95;96;1
+Dług netto;Finansowanie;Spółki – historia;94;95;1
+Debt to Equity;Finansowanie;Spółki – historia;92;93;1
+Net Debt / EBITDA;Finansowanie;Spółki – historia;27;27;0
+Pokrycie odsetek;Finansowanie;Spółki – historia;3;3;0
+Nakłady inwestycyjne (CAPEX);Gotówka i inwestycje;Spółki – historia;189;195;6
+FCF;Gotówka i inwestycje;Spółki – historia;189;195;6
+Cash Conversion Ratio;Gotówka i inwestycje;Spółki – historia;338;338;0
+Intensywność inwestycji;Gotówka i inwestycje;Spółki – historia;178;183;5
+Odsetek rentownych spółek;Monitor zmian;Spółki – historia;356;357;1
+Odsetek dodatniego CFO;Monitor zmian;Spółki – historia;355;355;0
+Przejście do straty;Monitor zmian;Spółki – historia;352;353;1
+Zysk dodatni i CFO ujemne;Monitor zmian;Spółki – historia;353;353;0
+Wzrost sprzedaży i spadek EBIT;Monitor zmian;Spółki – historia;334;334;0
+Spółki z danymi;Pokrycie;Spółki – historia;358;359;1
+Pokrycie przychodów;Pokrycie;Spółki – historia;342;343;1
+Pokrycie zysku netto;Pokrycie;Spółki – historia;356;357;1
+Pokrycie CFO;Pokrycie;Spółki – historia;355;355;0
+Pokrycie CAPEX;Pokrycie;Spółki – historia;189;195;6
+Kurs zamknięcia;Notowania;Spółki – historia;359;359;0
+Zmiana kursu;Notowania;Spółki – historia;359;359;0
+Zmiana kursu po 1 sesjach;Reakcja na wyniki;Spółki – historia;359;359;0
+Zmiana kursu po 5 sesjach;Reakcja na wyniki;Spółki – historia;359;359;0
+Zmiana kursu po 20 sesjach;Reakcja na wyniki;Spółki – historia;359;359;0
+P/E na publikacji rocznej;Wycena;Spółki – historia;282;284;2
+P/BV na publikacji rocznej;Wycena;Spółki – historia;243;244;1
+Przychody;Sprawozdania finansowe;2025 FY;285;285;0
+EBIT;Sprawozdania finansowe;2025 FY;303;303;0
+Zysk netto;Sprawozdania finansowe;2025 FY;310;310;0
+Zysk netto jednostki dominującej;Sprawozdania finansowe;2025 FY;224;224;0
+Zysk przed opodatkowaniem;Sprawozdania finansowe;2025 FY;308;308;0
+Aktywa;Sprawozdania finansowe;2025 FY;279;279;0
+Aktywa obrotowe;Sprawozdania finansowe;2025 FY;240;240;0
+Aktywa trwałe;Sprawozdania finansowe;2025 FY;242;242;0
+Kapitał własny;Sprawozdania finansowe;2025 FY;286;286;0
+Zobowiązania;Sprawozdania finansowe;2025 FY;279;279;0
+Zobowiązania krótkoterminowe;Sprawozdania finansowe;2025 FY;267;267;0
+Zobowiązania długoterminowe;Sprawozdania finansowe;2025 FY;262;262;0
+Środki pieniężne;Sprawozdania finansowe;2025 FY;238;238;0
+Zapasy;Sprawozdania finansowe;2025 FY;189;189;0
+CFO;Sprawozdania finansowe;2025 FY;314;314;0
+CFI;Sprawozdania finansowe;2025 FY;313;313;0
+CFF;Sprawozdania finansowe;2025 FY;314;314;0
+Wynik EBITDA;Sprawozdania finansowe;2025 FY;87;87;0
+Dynamika przychodów r/r;Wyniki;2025 FY;247;247;0
+Dynamika EBIT r/r;Wyniki;2025 FY;194;194;0
+Dynamika zysku netto r/r;Wyniki;2025 FY;183;183;0
+Marża operacyjna;Rentowność;2025 FY;257;257;0
+Marża netto;Rentowność;2025 FY;256;256;0
+Marża EBITDA;Rentowność;2025 FY;69;69;0
+Marża przepływów operacyjnych;Rentowność;2025 FY;258;258;0
+ROA;Efektywność kapitału;2025 FY;245;245;0
+ROE;Efektywność kapitału;2025 FY;238;238;0
+Rotacja aktywów;Efektywność kapitału;2025 FY;229;229;0
+Mnożnik kapitałowy;Efektywność kapitału;2025 FY;239;239;0
+ROE DuPonta;Efektywność kapitału;2025 FY;211;211;0
+Mediana branży – marża EBIT;Porównanie branżowe;2025 FY;307;307;0
+Pozycja w branży – marża EBIT;Porównanie branżowe;2025 FY;257;257;0
+Wpływ zmiany przychodów na EBIT;Dekompozycja EBIT;2025 FY;243;243;0
+Wpływ zmiany marży na EBIT;Dekompozycja EBIT;2025 FY;243;243;0
+Zmiana EBIT – porównywalna próba;Dekompozycja EBIT;2025 FY;243;243;0
+Current Ratio;Płynność;2025 FY;220;220;0
+Quick Ratio;Płynność;2025 FY;177;177;0
+Cash Ratio;Płynność;2025 FY;210;210;0
+Kapitał obrotowy netto;Płynność;2025 FY;235;235;0
+DSO;Kapitał obrotowy;2025 FY;50;50;0
+DIO;Kapitał obrotowy;2025 FY;133;133;0
+DPO;Kapitał obrotowy;2025 FY;36;36;0
+CCC;Kapitał obrotowy;2025 FY;24;24;0
+Ogólne zadłużenie;Finansowanie;2025 FY;274;274;0
+Udział kapitału własnego;Finansowanie;2025 FY;278;278;0
+Dług finansowy – kredyty i pożyczki;Finansowanie;2025 FY;73;73;0
+Dług netto;Finansowanie;2025 FY;73;73;0
+Debt to Equity;Finansowanie;2025 FY;68;68;0
+Net Debt / EBITDA;Finansowanie;2025 FY;21;21;0
+Pokrycie odsetek;Finansowanie;2025 FY;3;3;0
+Nakłady inwestycyjne (CAPEX);Gotówka i inwestycje;2025 FY;137;137;0
+FCF;Gotówka i inwestycje;2025 FY;137;137;0
+Cash Conversion Ratio;Gotówka i inwestycje;2025 FY;209;209;0
+Intensywność inwestycji;Gotówka i inwestycje;2025 FY;128;128;0
+Odsetek rentownych spółek;Monitor zmian;2025 FY;310;310;0
+Odsetek dodatniego CFO;Monitor zmian;2025 FY;314;314;0
+Przejście do straty;Monitor zmian;2025 FY;270;270;0
+Zysk dodatni i CFO ujemne;Monitor zmian;2025 FY;308;308;0
+Wzrost sprzedaży i spadek EBIT;Monitor zmian;2025 FY;249;249;0
+Spółki z danymi;Pokrycie;2025 FY;316;316;0
+Pokrycie przychodów;Pokrycie;2025 FY;285;285;0
+Pokrycie zysku netto;Pokrycie;2025 FY;310;310;0
+Pokrycie CFO;Pokrycie;2025 FY;314;314;0
+Pokrycie CAPEX;Pokrycie;2025 FY;137;137;0
+Przychody;Sprawozdania finansowe;2026 Q3;166;166;0
+EBIT;Sprawozdania finansowe;2026 Q3;170;170;0
+Zysk netto;Sprawozdania finansowe;2026 Q3;163;163;0
+Zysk netto jednostki dominującej;Sprawozdania finansowe;2026 Q3;90;90;0
+Zysk przed opodatkowaniem;Sprawozdania finansowe;2026 Q3;154;154;0
+Aktywa;Sprawozdania finansowe;2026 Q3;128;128;0
+Aktywa obrotowe;Sprawozdania finansowe;2026 Q3;58;58;0
+Aktywa trwałe;Sprawozdania finansowe;2026 Q3;61;61;0
+Kapitał własny;Sprawozdania finansowe;2026 Q3;129;129;0
+Zobowiązania;Sprawozdania finansowe;2026 Q3;133;133;0
+Zobowiązania krótkoterminowe;Sprawozdania finansowe;2026 Q3;129;129;0
+Zobowiązania długoterminowe;Sprawozdania finansowe;2026 Q3;128;128;0
+Środki pieniężne;Sprawozdania finansowe;2026 Q3;16;16;0
+Zapasy;Sprawozdania finansowe;2026 Q3;9;9;0
+CFO;Sprawozdania finansowe;2026 Q3;169;169;0
+CFI;Sprawozdania finansowe;2026 Q3;173;173;0
+CFF;Sprawozdania finansowe;2026 Q3;173;173;0
+Wynik EBITDA;Sprawozdania finansowe;2026 Q3;23;23;0
+Dynamika przychodów r/r;Wyniki;2026 Q3;88;88;0
+Dynamika EBIT r/r;Wyniki;2026 Q3;67;67;0
+Dynamika zysku netto r/r;Wyniki;2026 Q3;56;56;0
+Marża operacyjna;Rentowność;2026 Q3;142;142;0
+Marża netto;Rentowność;2026 Q3;124;124;0
+Marża EBITDA;Rentowność;2026 Q3;19;19;0
+Marża przepływów operacyjnych;Rentowność;2026 Q3;140;140;0
+ROA;Efektywność kapitału;2026 Q3;98;98;0
+ROE;Efektywność kapitału;2026 Q3;97;97;0
+Rotacja aktywów;Efektywność kapitału;2026 Q3;106;106;0
+Mnożnik kapitałowy;Efektywność kapitału;2026 Q3;97;97;0
+ROE DuPonta;Efektywność kapitału;2026 Q3;71;71;0
+Mediana branży – marża EBIT;Porównanie branżowe;2026 Q3;288;288;0
+Pozycja w branży – marża EBIT;Porównanie branżowe;2026 Q3;142;142;0
+Wpływ zmiany przychodów na EBIT;Dekompozycja EBIT;2026 Q3;79;79;0
+Wpływ zmiany marży na EBIT;Dekompozycja EBIT;2026 Q3;79;79;0
+Zmiana EBIT – porównywalna próba;Dekompozycja EBIT;2026 Q3;79;79;0
+Current Ratio;Płynność;2026 Q3;54;54;0
+Quick Ratio;Płynność;2026 Q3;6;6;0
+Cash Ratio;Płynność;2026 Q3;14;14;0
+Kapitał obrotowy netto;Płynność;2026 Q3;55;55;0
+DSO;Kapitał obrotowy;2026 Q3;0;0;0
+DIO;Kapitał obrotowy;2026 Q3;0;0;0
+DPO;Kapitał obrotowy;2026 Q3;0;0;0
+CCC;Kapitał obrotowy;2026 Q3;0;0;0
+Ogólne zadłużenie;Finansowanie;2026 Q3;111;111;0
+Udział kapitału własnego;Finansowanie;2026 Q3;104;104;0
+Dług finansowy – kredyty i pożyczki;Finansowanie;2026 Q3;0;0;0
+Dług netto;Finansowanie;2026 Q3;0;0;0
+Debt to Equity;Finansowanie;2026 Q3;0;0;0
+Net Debt / EBITDA;Finansowanie;2026 Q3;0;0;0
+Pokrycie odsetek;Finansowanie;2026 Q3;0;0;0
+Nakłady inwestycyjne (CAPEX);Gotówka i inwestycje;2026 Q3;0;0;0
+FCF;Gotówka i inwestycje;2026 Q3;0;0;0
+Cash Conversion Ratio;Gotówka i inwestycje;2026 Q3;89;89;0
+Intensywność inwestycji;Gotówka i inwestycje;2026 Q3;0;0;0
+Odsetek rentownych spółek;Monitor zmian;2026 Q3;163;163;0
+Odsetek dodatniego CFO;Monitor zmian;2026 Q3;169;169;0
+Przejście do straty;Monitor zmian;2026 Q3;84;84;0
+Zysk dodatni i CFO ujemne;Monitor zmian;2026 Q3;141;141;0
+Wzrost sprzedaży i spadek EBIT;Monitor zmian;2026 Q3;82;82;0
+Spółki z danymi;Pokrycie;2026 Q3;221;221;0
+Pokrycie przychodów;Pokrycie;2026 Q3;166;166;0
+Pokrycie zysku netto;Pokrycie;2026 Q3;163;163;0
+Pokrycie CFO;Pokrycie;2026 Q3;169;169;0
+Pokrycie CAPEX;Pokrycie;2026 Q3;0;0;0
+Przychody;Sprawozdania finansowe;2026 Q3 YTD;225;225;0
+EBIT;Sprawozdania finansowe;2026 Q3 YTD;237;237;0
+Zysk netto;Sprawozdania finansowe;2026 Q3 YTD;234;234;0
+Zysk netto jednostki dominującej;Sprawozdania finansowe;2026 Q3 YTD;90;90;0
+Zysk przed opodatkowaniem;Sprawozdania finansowe;2026 Q3 YTD;225;225;0
+Aktywa;Sprawozdania finansowe;2026 Q3 YTD;177;177;0
+Aktywa obrotowe;Sprawozdania finansowe;2026 Q3 YTD;81;81;0
+Aktywa trwałe;Sprawozdania finansowe;2026 Q3 YTD;84;84;0
+Kapitał własny;Sprawozdania finansowe;2026 Q3 YTD;185;185;0
+Zobowiązania;Sprawozdania finansowe;2026 Q3 YTD;182;182;0
+Zobowiązania krótkoterminowe;Sprawozdania finansowe;2026 Q3 YTD;179;179;0
+Zobowiązania długoterminowe;Sprawozdania finansowe;2026 Q3 YTD;174;174;0
+Środki pieniężne;Sprawozdania finansowe;2026 Q3 YTD;21;21;0
+Zapasy;Sprawozdania finansowe;2026 Q3 YTD;10;10;0
+CFO;Sprawozdania finansowe;2026 Q3 YTD;245;245;0
+CFI;Sprawozdania finansowe;2026 Q3 YTD;247;247;0
+CFF;Sprawozdania finansowe;2026 Q3 YTD;247;247;0
+Wynik EBITDA;Sprawozdania finansowe;2026 Q3 YTD;40;40;0
+Dynamika przychodów r/r;Wyniki;2026 Q3 YTD;209;209;0
+Dynamika EBIT r/r;Wyniki;2026 Q3 YTD;153;153;0
+Dynamika zysku netto r/r;Wyniki;2026 Q3 YTD;146;146;0
+Marża operacyjna;Rentowność;2026 Q3 YTD;194;194;0
+Marża netto;Rentowność;2026 Q3 YTD;174;174;0
+Marża EBITDA;Rentowność;2026 Q3 YTD;34;34;0
+Marża przepływów operacyjnych;Rentowność;2026 Q3 YTD;194;194;0
+ROA;Efektywność kapitału;2026 Q3 YTD;128;128;0
+ROE;Efektywność kapitału;2026 Q3 YTD;129;129;0
+Rotacja aktywów;Efektywność kapitału;2026 Q3 YTD;132;132;0
+Mnożnik kapitałowy;Efektywność kapitału;2026 Q3 YTD;127;127;0
+ROE DuPonta;Efektywność kapitału;2026 Q3 YTD;91;91;0
+Mediana branży – marża EBIT;Porównanie branżowe;2026 Q3 YTD;295;295;0
+Pozycja w branży – marża EBIT;Porównanie branżowe;2026 Q3 YTD;194;194;0
+Wpływ zmiany przychodów na EBIT;Dekompozycja EBIT;2026 Q3 YTD;192;192;0
+Wpływ zmiany marży na EBIT;Dekompozycja EBIT;2026 Q3 YTD;192;192;0
+Zmiana EBIT – porównywalna próba;Dekompozycja EBIT;2026 Q3 YTD;192;192;0
+Current Ratio;Płynność;2026 Q3 YTD;73;73;0
+Quick Ratio;Płynność;2026 Q3 YTD;7;7;0
+Cash Ratio;Płynność;2026 Q3 YTD;17;17;0
+Kapitał obrotowy netto;Płynność;2026 Q3 YTD;74;74;0
+DSO;Kapitał obrotowy;2026 Q3 YTD;0;0;0
+DIO;Kapitał obrotowy;2026 Q3 YTD;0;0;0
+DPO;Kapitał obrotowy;2026 Q3 YTD;0;0;0
+CCC;Kapitał obrotowy;2026 Q3 YTD;0;0;0
+Ogólne zadłużenie;Finansowanie;2026 Q3 YTD;154;154;0
+Udział kapitału własnego;Finansowanie;2026 Q3 YTD;150;150;0
+Dług finansowy – kredyty i pożyczki;Finansowanie;2026 Q3 YTD;0;0;0
+Dług netto;Finansowanie;2026 Q3 YTD;0;0;0
+Debt to Equity;Finansowanie;2026 Q3 YTD;0;0;0
+Net Debt / EBITDA;Finansowanie;2026 Q3 YTD;0;0;0
+Pokrycie odsetek;Finansowanie;2026 Q3 YTD;0;0;0
+Nakłady inwestycyjne (CAPEX);Gotówka i inwestycje;2026 Q3 YTD;2;2;0
+FCF;Gotówka i inwestycje;2026 Q3 YTD;2;2;0
+Cash Conversion Ratio;Gotówka i inwestycje;2026 Q3 YTD;135;135;0
+Intensywność inwestycji;Gotówka i inwestycje;2026 Q3 YTD;2;2;0
+Odsetek rentownych spółek;Monitor zmian;2026 Q3 YTD;234;234;0
+Odsetek dodatniego CFO;Monitor zmian;2026 Q3 YTD;245;245;0
+Przejście do straty;Monitor zmian;2026 Q3 YTD;222;222;0
+Zysk dodatni i CFO ujemne;Monitor zmian;2026 Q3 YTD;210;210;0
+Wzrost sprzedaży i spadek EBIT;Monitor zmian;2026 Q3 YTD;197;197;0
+Spółki z danymi;Pokrycie;2026 Q3 YTD;299;299;0
+Pokrycie przychodów;Pokrycie;2026 Q3 YTD;225;225;0
+Pokrycie zysku netto;Pokrycie;2026 Q3 YTD;234;234;0
+Pokrycie CFO;Pokrycie;2026 Q3 YTD;245;245;0
+Pokrycie CAPEX;Pokrycie;2026 Q3 YTD;2;2;0
+Przychody;Sprawozdania finansowe;2026 Q3 TTM;193;193;0
+EBIT;Sprawozdania finansowe;2026 Q3 TTM;208;208;0
+Zysk netto;Sprawozdania finansowe;2026 Q3 TTM;202;202;0
+Zysk netto jednostki dominującej;Sprawozdania finansowe;2026 Q3 TTM;83;83;0
+Zysk przed opodatkowaniem;Sprawozdania finansowe;2026 Q3 TTM;192;192;0
+Aktywa;Sprawozdania finansowe;2026 Q3 TTM;157;157;0
+Aktywa obrotowe;Sprawozdania finansowe;2026 Q3 TTM;72;72;0
+Aktywa trwałe;Sprawozdania finansowe;2026 Q3 TTM;73;73;0
+Kapitał własny;Sprawozdania finansowe;2026 Q3 TTM;161;161;0
+Zobowiązania;Sprawozdania finansowe;2026 Q3 TTM;162;162;0
+Zobowiązania krótkoterminowe;Sprawozdania finansowe;2026 Q3 TTM;158;158;0
+Zobowiązania długoterminowe;Sprawozdania finansowe;2026 Q3 TTM;158;158;0
+Środki pieniężne;Sprawozdania finansowe;2026 Q3 TTM;19;19;0
+Zapasy;Sprawozdania finansowe;2026 Q3 TTM;10;10;0
+CFO;Sprawozdania finansowe;2026 Q3 TTM;211;211;0
+CFI;Sprawozdania finansowe;2026 Q3 TTM;212;212;0
+CFF;Sprawozdania finansowe;2026 Q3 TTM;214;214;0
+Wynik EBITDA;Sprawozdania finansowe;2026 Q3 TTM;37;37;0
+Dynamika przychodów r/r;Wyniki;2026 Q3 TTM;160;160;0
+Dynamika EBIT r/r;Wyniki;2026 Q3 TTM;125;125;0
+Dynamika zysku netto r/r;Wyniki;2026 Q3 TTM;111;111;0
+Marża operacyjna;Rentowność;2026 Q3 TTM;167;167;0
+Marża netto;Rentowność;2026 Q3 TTM;147;147;0
+Marża EBITDA;Rentowność;2026 Q3 TTM;29;29;0
+Marża przepływów operacyjnych;Rentowność;2026 Q3 TTM;163;163;0
+ROA;Efektywność kapitału;2026 Q3 TTM;115;115;0
+ROE;Efektywność kapitału;2026 Q3 TTM;117;117;0
+Rotacja aktywów;Efektywność kapitału;2026 Q3 TTM;112;112;0
+Mnożnik kapitałowy;Efektywność kapitału;2026 Q3 TTM;114;114;0
+ROE DuPonta;Efektywność kapitału;2026 Q3 TTM;78;78;0
+Mediana branży – marża EBIT;Porównanie branżowe;2026 Q3 TTM;291;291;0
+Pozycja w branży – marża EBIT;Porównanie branżowe;2026 Q3 TTM;167;167;0
+Wpływ zmiany przychodów na EBIT;Dekompozycja EBIT;2026 Q3 TTM;144;144;0
+Wpływ zmiany marży na EBIT;Dekompozycja EBIT;2026 Q3 TTM;144;144;0
+Zmiana EBIT – porównywalna próba;Dekompozycja EBIT;2026 Q3 TTM;144;144;0
+Current Ratio;Płynność;2026 Q3 TTM;67;67;0
+Quick Ratio;Płynność;2026 Q3 TTM;7;7;0
+Cash Ratio;Płynność;2026 Q3 TTM;16;16;0
+Kapitał obrotowy netto;Płynność;2026 Q3 TTM;67;67;0
+DSO;Kapitał obrotowy;2026 Q3 TTM;0;0;0
+DIO;Kapitał obrotowy;2026 Q3 TTM;0;0;0
+DPO;Kapitał obrotowy;2026 Q3 TTM;0;0;0
+CCC;Kapitał obrotowy;2026 Q3 TTM;0;0;0
+Ogólne zadłużenie;Finansowanie;2026 Q3 TTM;138;138;0
+Udział kapitału własnego;Finansowanie;2026 Q3 TTM;132;132;0
+Dług finansowy – kredyty i pożyczki;Finansowanie;2026 Q3 TTM;0;0;0
+Dług netto;Finansowanie;2026 Q3 TTM;0;0;0
+Debt to Equity;Finansowanie;2026 Q3 TTM;0;0;0
+Net Debt / EBITDA;Finansowanie;2026 Q3 TTM;0;0;0
+Pokrycie odsetek;Finansowanie;2026 Q3 TTM;0;0;0
+Nakłady inwestycyjne (CAPEX);Gotówka i inwestycje;2026 Q3 TTM;1;1;0
+FCF;Gotówka i inwestycje;2026 Q3 TTM;1;1;0
+Cash Conversion Ratio;Gotówka i inwestycje;2026 Q3 TTM;115;115;0
+Intensywność inwestycji;Gotówka i inwestycje;2026 Q3 TTM;1;1;0
+Odsetek rentownych spółek;Monitor zmian;2026 Q3 TTM;202;202;0
+Odsetek dodatniego CFO;Monitor zmian;2026 Q3 TTM;211;211;0
+Przejście do straty;Monitor zmian;2026 Q3 TTM;165;165;0
+Zysk dodatni i CFO ujemne;Monitor zmian;2026 Q3 TTM;179;179;0
+Wzrost sprzedaży i spadek EBIT;Monitor zmian;2026 Q3 TTM;149;149;0
+Spółki z danymi;Pokrycie;2026 Q3 TTM;265;265;0
+Pokrycie przychodów;Pokrycie;2026 Q3 TTM;193;193;0
+Pokrycie zysku netto;Pokrycie;2026 Q3 TTM;202;202;0
+Pokrycie CFO;Pokrycie;2026 Q3 TTM;211;211;0
+Pokrycie CAPEX;Pokrycie;2026 Q3 TTM;1;1;0
+Kurs zamknięcia;Notowania;Rynek – ostatni okres;359;359;0
+Zmiana kursu;Notowania;Rynek – ostatni okres;359;359;0
+Zmiana kursu po 1 sesjach;Reakcja na wyniki;Rynek – ostatni okres;354;354;0
+Zmiana kursu po 5 sesjach;Reakcja na wyniki;Rynek – ostatni okres;354;354;0
+Zmiana kursu po 20 sesjach;Reakcja na wyniki;Rynek – ostatni okres;354;354;0
+P/E na publikacji rocznej;Wycena;Rynek – ostatni okres;155;155;0
+P/BV na publikacji rocznej;Wycena;Rynek – ostatni okres;166;166;0

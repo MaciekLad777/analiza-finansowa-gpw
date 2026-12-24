@@ -1,0 +1,2 @@
+expression 'Folder danych' = "C:/GPW/data/export" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: aed54598-df5a-4a5e-9c43-56361aa4078e

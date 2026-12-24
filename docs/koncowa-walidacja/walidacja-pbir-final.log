@@ -1,0 +1,113 @@
+No diagnostics.
+
+0 error(s), 0 warning(s); result=succeeded
+
+Fab Inspector v3.4.0.0
+
+Information : Test run started at (UTC): 23.12.2026 22:09:59
+
+Information : Running ruleset 'Rules' from '<katalog-tymczasowy>
+
+Information : Running Rule "Remove custom visuals which are not used in the report.".
+
+Information : Rule "Remove custom visuals which are not used in the report." - Could not evaluate json pointer "/publicCustomVisuals".
+
+Information : Running Rule "Reduce the number of visible visuals on the page".
+
+Information : Running Rule "Reduce the number of objects within visuals".
+
+Information : Running Rule "Reduce usage of TopN filtering visuals by page".
+
+Information : Running Rule "Reduce usage of Advanced filtering visuals by page".
+
+Information : Running Rule "Reduce number of pages per report".
+
+Information : Running Rule "Avoid setting ‘Show items with no data’ on columns".
+
+Information : Running Rule "Tooltip and Drillthrough pages should be hidden".
+
+Information : Running Rule "Ensure charts use theme colours".
+
+Information : Running Rule "Ensure pages do not scroll vertically".
+
+Information : No rules found for item type "none".
+
+Warning \Analiza finansowa GPW.Report\definition\pages\5559f2baca8113b0c1e1\page.json: [Ruleset: Rules] Rule "Reduce the number of objects within visuals" FAILED with result: [
+
+  "119c3ddff9a3664f0845"
+
+], expected: []
+
+Warning \Analiza finansowa GPW.Report\definition\pages\701eca6dab123cfb47c3\page.json: [Ruleset: Rules] Rule "Reduce the number of objects within visuals" FAILED with result: [
+
+  "2ac1f62c87689aa5b73b"
+
+], expected: []
+
+Warning \Analiza finansowa GPW.Report\definition\pages\86e7bd6772e7d64456d9\page.json: [Ruleset: Rules] Rule "Reduce the number of objects within visuals" FAILED with result: [
+
+  "12b727854fde673f8e41"
+
+], expected: []
+
+Warning \Analiza finansowa GPW.Report\definition\pages\9bdbb7ec93694e9e8251\page.json: [Ruleset: Rules] Rule "Reduce the number of objects within visuals" FAILED with result: [
+
+  "22affd8ff3cc1b162182"
+
+], expected: []
+
+Warning \Analiza finansowa GPW.Report\definition\pages\a49d453589e23d0e23d0\page.json: [Ruleset: Rules] Rule "Reduce the number of objects within visuals" FAILED with result: [
+
+  "8ac26dd557372f500757"
+
+], expected: []
+
+Warning \Analiza finansowa GPW.Report\definition\pages\b487bd2263d92fc39d7a\page.json: [Ruleset: Rules] Rule "Reduce the number of objects within visuals" FAILED with result: [
+
+  "9689ed1eb5885e3a053b"
+
+], expected: []
+
+Warning \Analiza finansowa GPW.Report\definition\pages\fbfc6e3502c1ffd602d7\page.json: [Ruleset: Rules] Rule "Reduce the number of objects within visuals" FAILED with result: [
+
+  "5b4fdf4d5017c201c2f7"
+
+], expected: []
+
+Warning \Analiza finansowa GPW.Report: [Ruleset: Rules] Rule "Tooltip and Drillthrough pages should be hidden" FAILED with result: [
+
+  "Profil finansowy emitenta"
+
+], expected: []
+
+Warning \Analiza finansowa GPW.Report: [Ruleset: Rules] Rule "Ensure pages do not scroll vertically" FAILED with result: [
+
+  "Profil finansowy emitenta",
+
+  "Perspektywa rynkowa",
+
+  "Przep\u0142ywy pieni\u0119\u017Cne i inwestycje",
+
+  "Wyniki operacyjne i rentowno\u015B\u0107",
+
+  "Przegl\u0105d zarz\u0105dczy",
+
+  "Finansowanie i zwrot z kapita\u0142u",
+
+  "Benchmark bran\u017Cowy",
+
+  "Metodologia i jako\u015B\u0107 danych",
+
+  "P\u0142ynno\u015B\u0107 i kapita\u0142 obrotowy"
+
+], expected: []
+
+Information : Test run summary: 0 errors, 9 warnings.
+
+Information : Writing JSON output to file at "<katalog-tymczasowy> finansowa GPW\TestRun_51677261c67e484e84e42a3c26cedce5_221000.json".
+
+Complete : Test run completed at (UTC): 23.12.2026 22:10:00
+
+Validation artifacts: <katalog-tymczasowy>
+
+Semantic model detected. Run Modeling MCP best-practice analysis and focused DAX tests for connected TMDL models.

@@ -1,0 +1,34 @@
+{
+  "companies": 359,
+  "quotes": 1613428,
+  "filings": 43446,
+  "latest_quote": "2026-12-18",
+  "latest_filing": "2026-12-17",
+  "filing_status": [
+    [
+      "GPW",
+      "no_numeric_data",
+      1954
+    ],
+    [
+      "GPW",
+      "ok",
+      26908
+    ],
+    [
+      "OAM",
+      "error",
+      8
+    ],
+    [
+      "OAM",
+      "no_numeric_data",
+      24
+    ],
+    [
+      "OAM",
+      "ok",
+      14552
+    ]
+  ]
+}

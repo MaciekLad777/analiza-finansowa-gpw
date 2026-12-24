@@ -1,0 +1,35 @@
+relationship Rel1
+	fromColumn: Finanse.isin
+	toColumn: Spółki.ISIN
+
+relationship Rel2
+	fromColumn: Notowania.isin
+	toColumn: Spółki.ISIN
+
+relationship Rel3
+	fromColumn: Finanse.period_end
+	toColumn: Daty.Data
+
+relationship Rel4
+	fromColumn: Notowania.date
+	toColumn: Daty.Data
+
+relationship Rel5
+	fromColumn: Pochodzenie.period_id
+	toColumn: Finanse.period_id
+
+relationship Rel6
+	fromColumn: Publikacje.isin
+	toColumn: Spółki.ISIN
+
+relationship Rel7
+	fromColumn: Publikacje.publication_date
+	toColumn: Daty.Data
+
+relationship RelKontrola
+	fromColumn: 'Kontrola danych'.ISIN
+	toColumn: Spółki.ISIN
+
+relationship RelKontrolaData
+	fromColumn: 'Kontrola danych'.Data
+	toColumn: Daty.Data

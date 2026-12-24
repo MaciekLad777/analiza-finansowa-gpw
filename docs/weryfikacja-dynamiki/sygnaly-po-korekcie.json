@@ -1,0 +1,36 @@
+[
+  [
+    [
+      "PLADVPL00029",
+      "consolidated",
+      "PLN",
+      "Narastająco",
+      "3"
+    ],
+    "2023-09-30",
+    "2024-09-30",
+    3,
+    [
+      "operating_income",
+      "net_income",
+      "liabilities_current"
+    ]
+  ],
+  [
+    [
+      "PLADVPL00029",
+      "consolidated",
+      "PLN",
+      "Ostatnie 12 miesięcy",
+      "3"
+    ],
+    "2023-09-30",
+    "2024-09-30",
+    3,
+    [
+      "operating_income",
+      "net_income",
+      "liabilities_current"
+    ]
+  ]
+]

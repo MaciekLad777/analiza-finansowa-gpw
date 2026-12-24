@@ -1,0 +1,337 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "119c3ddff9a3664f0845",
+  "position": {
+    "x": 32,
+    "y": 678,
+    "z": 67832,
+    "width": 1856,
+    "height": 355,
+    "tabOrder": 67832
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 1
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rejestr publikacji i wycen – od najnowszych'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 10,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Publikacje"
+                    }
+                  },
+                  "Property": "publication_date"
+                }
+              },
+              "queryRef": "Publikacje.publication_date",
+              "nativeQueryRef": "publication_date",
+              "displayName": "Data publikacji"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Publikacje"
+                    }
+                  },
+                  "Property": "fiscal_year"
+                }
+              },
+              "queryRef": "Publikacje.fiscal_year",
+              "nativeQueryRef": "fiscal_year",
+              "displayName": "Rok obrotowy"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Publikacje"
+                    }
+                  },
+                  "Property": "fiscal_quarter"
+                }
+              },
+              "queryRef": "Publikacje.fiscal_quarter",
+              "nativeQueryRef": "fiscal_quarter",
+              "displayName": "Kwartał"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Publikacje"
+                    }
+                  },
+                  "Property": "Zmiana kursu po 1 sesjach"
+                }
+              },
+              "queryRef": "Publikacje.Zmiana kursu po 1 sesjach",
+              "nativeQueryRef": "Zmiana kursu po 1 sesjach",
+              "displayName": "1 sesja"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Publikacje"
+                    }
+                  },
+                  "Property": "Zmiana kursu po 5 sesjach"
+                }
+              },
+              "queryRef": "Publikacje.Zmiana kursu po 5 sesjach",
+              "nativeQueryRef": "Zmiana kursu po 5 sesjach",
+              "displayName": "5 sesji"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Publikacje"
+                    }
+                  },
+                  "Property": "Zmiana kursu po 20 sesjach"
+                }
+              },
+              "queryRef": "Publikacje.Zmiana kursu po 20 sesjach",
+              "nativeQueryRef": "Zmiana kursu po 20 sesjach",
+              "displayName": "20 sesji"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Publikacje"
+                    }
+                  },
+                  "Property": "P/E na publikacji rocznej"
+                }
+              },
+              "queryRef": "Publikacje.P/E na publikacji rocznej",
+              "nativeQueryRef": "P/E na publikacji rocznej",
+              "displayName": "P/E na publikacji rocznej"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Publikacje"
+                    }
+                  },
+                  "Property": "P/BV na publikacji rocznej"
+                }
+              },
+              "queryRef": "Publikacje.P/BV na publikacji rocznej",
+              "nativeQueryRef": "P/BV na publikacji rocznej",
+              "displayName": "P/BV na publikacji rocznej"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Publikacje"
+                  }
+                },
+                "Property": "publication_date"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "autoSizeColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "label": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Agregat'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "quick_check": "ok",
+  "foreign_key_violations": 0,
+  "companies": 359,
+  "quotes": 1614146,
+  "filings": 43451,
+  "filing_status": [
+    [
+      "GPW",
+      "no_numeric_data",
+      1956
+    ],
+    [
+      "GPW",
+      "ok",
+      26909
+    ],
+    [
+      "OAM",
+      "error",
+      5
+    ],
+    [
+      "OAM",
+      "no_numeric_data",
+      24
+    ],
+    [
+      "OAM",
+      "ok",
+      14557
+    ]
+  ]
+}

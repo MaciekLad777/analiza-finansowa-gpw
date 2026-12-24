@@ -1,0 +1,12 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+ 'Spółki'[ISIN], 'Finanse'[period_end],
+ TREATAS({"PLFERRO00016","PLPRGNK00017","PLKGHM000017","PLPGER000010","PLLPP0000011","PLPKO0000016","PLTLKPL00017"},'Spółki'[ISIN]),
+ TREATAS({DATE(2023,1,31),DATE(2023,12,31)},'Finanse'[period_end]),
+ TREATAS({"Rok"},'Finanse'[perspective]),
+ TREATAS({"PLN"},'Finanse'[currency]),
+ TREATAS({"consolidated"},'Finanse'[scope]),
+ "revenue",[Przychody],"operating_income",[EBIT],"net_income",[Zysk netto],
+ "net_income_parent",[Zysk netto jednostki dominującej],"assets",[Aktywa],"equity",[Kapitał własny]
+)
+ORDER BY 'Spółki'[ISIN], 'Finanse'[period_end]

@@ -1,0 +1,811 @@
+{
+  "date": "2026-12-20",
+  "finalModel": "GPW - walidacja koncowa",
+  "comparisons": [
+    {
+      "name": "FY 2025",
+      "query": "EVALUATE CALCULATETABLE(ROW(\"r0\",[Raport – Przychody],\"b0\",DIVIDE(CALCULATE([Przychody],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r1\",[Raport – EBIT],\"b1\",DIVIDE(CALCULATE([EBIT],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r2\",[Raport – Zysk netto],\"b2\",DIVIDE(CALCULATE([Zysk netto],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r3\",[Raport – Zysk netto jednostki dominującej],\"b3\",DIVIDE(CALCULATE([Zysk netto jednostki dominującej],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r4\",[Raport – Zysk przed opodatkowaniem],\"b4\",DIVIDE(CALCULATE([Zysk przed opodatkowaniem],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r5\",[Raport – Aktywa],\"b5\",DIVIDE(CALCULATE([Aktywa],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r6\",[Raport – Aktywa obrotowe],\"b6\",DIVIDE(CALCULATE([Aktywa obrotowe],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r7\",[Raport – Aktywa trwałe],\"b7\",DIVIDE(CALCULATE([Aktywa trwałe],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r8\",[Raport – Kapitał własny],\"b8\",DIVIDE(CALCULATE([Kapitał własny],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r9\",[Raport – Zobowiązania],\"b9\",DIVIDE(CALCULATE([Zobowiązania],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r10\",[Raport – Zobowiązania krótkoterminowe],\"b10\",DIVIDE(CALCULATE([Zobowiązania krótkoterminowe],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r11\",[Raport – Zobowiązania długoterminowe],\"b11\",DIVIDE(CALCULATE([Zobowiązania długoterminowe],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r12\",[Raport – Środki pieniężne],\"b12\",DIVIDE(CALCULATE([Środki pieniężne],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r13\",[Raport – Zapasy],\"b13\",DIVIDE(CALCULATE([Zapasy],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r14\",[Raport – CFO],\"b14\",DIVIDE(CALCULATE([CFO],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r15\",[Raport – CFI],\"b15\",DIVIDE(CALCULATE([CFI],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r16\",[Raport – CFF],\"b16\",DIVIDE(CALCULATE([CFF],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r17\",[Raport – Wynik EBITDA],\"b17\",DIVIDE(CALCULATE([Wynik EBITDA],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r18\",[Raport – Dynamika przychodów r/r],\"b18\",CALCULATE([Dynamika przychodów r/r],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r19\",[Raport – Dynamika EBIT r/r],\"b19\",CALCULATE([Dynamika EBIT r/r],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r20\",[Raport – Dynamika zysku netto r/r],\"b20\",CALCULATE([Dynamika zysku netto r/r],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r21\",[Raport – Marża operacyjna],\"b21\",CALCULATE([Marża operacyjna],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r22\",[Raport – Marża netto],\"b22\",CALCULATE([Marża netto],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r23\",[Raport – Marża EBITDA],\"b23\",CALCULATE([Marża EBITDA],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r24\",[Raport – Marża przepływów operacyjnych],\"b24\",CALCULATE([Marża przepływów operacyjnych],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r25\",[Raport – ROA],\"b25\",CALCULATE([ROA],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r26\",[Raport – ROE],\"b26\",CALCULATE([ROE],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r27\",[Raport – Rotacja aktywów],\"b27\",CALCULATE([Rotacja aktywów],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r28\",[Raport – Mnożnik kapitałowy],\"b28\",CALCULATE([Mnożnik kapitałowy],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r29\",[Raport – ROE DuPonta],\"b29\",CALCULATE([ROE DuPonta],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r30\",[Raport – Mediana branży – marża EBIT],\"b30\",CALCULATE([Mediana branży – marża EBIT],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r31\",[Raport – Pozycja w branży – marża EBIT],\"b31\",CALCULATE([Pozycja w branży – marża EBIT],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r32\",[Raport – Wpływ zmiany przychodów na EBIT],\"b32\",DIVIDE(CALCULATE([Wpływ zmiany przychodów na EBIT],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r33\",[Raport – Wpływ zmiany marży na EBIT],\"b33\",DIVIDE(CALCULATE([Wpływ zmiany marży na EBIT],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r34\",[Raport – Zmiana EBIT – porównywalna próba],\"b34\",DIVIDE(CALCULATE([Zmiana EBIT – porównywalna próba],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r35\",[Raport – Current Ratio],\"b35\",CALCULATE([Current Ratio],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r36\",[Raport – Quick Ratio],\"b36\",CALCULATE([Quick Ratio],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r37\",[Raport – Cash Ratio],\"b37\",CALCULATE([Cash Ratio],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r38\",[Raport – Kapitał obrotowy netto],\"b38\",DIVIDE(CALCULATE([Kapitał obrotowy netto],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r39\",[Raport – DSO],\"b39\",CALCULATE([DSO],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r40\",[Raport – DIO],\"b40\",CALCULATE([DIO],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r41\",[Raport – DPO],\"b41\",CALCULATE([DPO],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r42\",[Raport – CCC],\"b42\",CALCULATE([CCC],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r43\",[Raport – Ogólne zadłużenie],\"b43\",CALCULATE([Ogólne zadłużenie],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r44\",[Raport – Udział kapitału własnego],\"b44\",CALCULATE([Udział kapitału własnego],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r45\",[Raport – Dług finansowy – kredyty i pożyczki],\"b45\",DIVIDE(CALCULATE([Dług finansowy – kredyty i pożyczki],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r46\",[Raport – Dług netto],\"b46\",DIVIDE(CALCULATE([Dług netto],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r47\",[Raport – Debt to Equity],\"b47\",CALCULATE([Debt to Equity],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r48\",[Raport – Net Debt / EBITDA],\"b48\",CALCULATE([Net Debt / EBITDA],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r49\",[Raport – Pokrycie odsetek],\"b49\",CALCULATE([Pokrycie odsetek],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r50\",[Raport – Nakłady inwestycyjne (CAPEX)],\"b50\",DIVIDE(CALCULATE([Nakłady inwestycyjne (CAPEX)],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r51\",[Raport – FCF],\"b51\",DIVIDE(CALCULATE([FCF],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r52\",[Raport – Cash Conversion Ratio],\"b52\",CALCULATE([Cash Conversion Ratio],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r53\",[Raport – Intensywność inwestycji],\"b53\",CALCULATE([Intensywność inwestycji],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r54\",[Raport – Odsetek rentownych spółek],\"b54\",CALCULATE([Odsetek rentownych spółek],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r55\",[Raport – Odsetek dodatniego CFO],\"b55\",CALCULATE([Odsetek dodatniego CFO],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r56\",[Raport – Przejście do straty],\"b56\",CALCULATE([Przejście do straty],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r57\",[Raport – Zysk dodatni i CFO ujemne],\"b57\",CALCULATE([Zysk dodatni i CFO ujemne],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r58\",[Raport – Wzrost sprzedaży i spadek EBIT],\"b58\",CALCULATE([Wzrost sprzedaży i spadek EBIT],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r59\",[Raport – Spółki z danymi],\"b59\",CALCULATE([Spółki z danymi],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r60\",[Raport – Pokrycie przychodów],\"b60\",CALCULATE([Pokrycie przychodów],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r61\",[Raport – Pokrycie zysku netto],\"b61\",CALCULATE([Pokrycie zysku netto],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r62\",[Raport – Pokrycie CFO],\"b62\",CALCULATE([Pokrycie CFO],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r63\",[Raport – Pokrycie CAPEX],\"b63\",CALCULATE([Pokrycie CAPEX],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]))),TREATAS({DATE(2025,12,31)},'Okres raportowy'[Data]),TREATAS({\"Rok\"},'Okres raportowy'[Perspektywa]))",
+      "comparisons": 64,
+      "blanks": 2,
+      "failures": []
+    },
+    {
+      "name": "KGHM Q3 2026",
+      "query": "EVALUATE CALCULATETABLE(ROW(\"r0\",[Raport – Przychody],\"b0\",DIVIDE(CALCULATE([Przychody],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r1\",[Raport – EBIT],\"b1\",DIVIDE(CALCULATE([EBIT],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r2\",[Raport – Zysk netto],\"b2\",DIVIDE(CALCULATE([Zysk netto],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r3\",[Raport – Zysk netto jednostki dominującej],\"b3\",DIVIDE(CALCULATE([Zysk netto jednostki dominującej],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r4\",[Raport – Zysk przed opodatkowaniem],\"b4\",DIVIDE(CALCULATE([Zysk przed opodatkowaniem],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r5\",[Raport – Aktywa],\"b5\",DIVIDE(CALCULATE([Aktywa],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r6\",[Raport – Aktywa obrotowe],\"b6\",DIVIDE(CALCULATE([Aktywa obrotowe],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r7\",[Raport – Aktywa trwałe],\"b7\",DIVIDE(CALCULATE([Aktywa trwałe],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r8\",[Raport – Kapitał własny],\"b8\",DIVIDE(CALCULATE([Kapitał własny],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r9\",[Raport – Zobowiązania],\"b9\",DIVIDE(CALCULATE([Zobowiązania],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r10\",[Raport – Zobowiązania krótkoterminowe],\"b10\",DIVIDE(CALCULATE([Zobowiązania krótkoterminowe],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r11\",[Raport – Zobowiązania długoterminowe],\"b11\",DIVIDE(CALCULATE([Zobowiązania długoterminowe],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r12\",[Raport – Środki pieniężne],\"b12\",DIVIDE(CALCULATE([Środki pieniężne],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r13\",[Raport – Zapasy],\"b13\",DIVIDE(CALCULATE([Zapasy],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r14\",[Raport – CFO],\"b14\",DIVIDE(CALCULATE([CFO],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r15\",[Raport – CFI],\"b15\",DIVIDE(CALCULATE([CFI],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r16\",[Raport – CFF],\"b16\",DIVIDE(CALCULATE([CFF],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r17\",[Raport – Wynik EBITDA],\"b17\",DIVIDE(CALCULATE([Wynik EBITDA],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r18\",[Raport – Dynamika przychodów r/r],\"b18\",CALCULATE([Dynamika przychodów r/r],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r19\",[Raport – Dynamika EBIT r/r],\"b19\",CALCULATE([Dynamika EBIT r/r],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r20\",[Raport – Dynamika zysku netto r/r],\"b20\",CALCULATE([Dynamika zysku netto r/r],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r21\",[Raport – Marża operacyjna],\"b21\",CALCULATE([Marża operacyjna],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r22\",[Raport – Marża netto],\"b22\",CALCULATE([Marża netto],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r23\",[Raport – Marża EBITDA],\"b23\",CALCULATE([Marża EBITDA],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r24\",[Raport – Marża przepływów operacyjnych],\"b24\",CALCULATE([Marża przepływów operacyjnych],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r25\",[Raport – ROA],\"b25\",CALCULATE([ROA],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r26\",[Raport – ROE],\"b26\",CALCULATE([ROE],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r27\",[Raport – Rotacja aktywów],\"b27\",CALCULATE([Rotacja aktywów],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r28\",[Raport – Mnożnik kapitałowy],\"b28\",CALCULATE([Mnożnik kapitałowy],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r29\",[Raport – ROE DuPonta],\"b29\",CALCULATE([ROE DuPonta],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r30\",[Raport – Mediana branży – marża EBIT],\"b30\",CALCULATE([Mediana branży – marża EBIT],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r31\",[Raport – Pozycja w branży – marża EBIT],\"b31\",CALCULATE([Pozycja w branży – marża EBIT],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r32\",[Raport – Wpływ zmiany przychodów na EBIT],\"b32\",DIVIDE(CALCULATE([Wpływ zmiany przychodów na EBIT],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r33\",[Raport – Wpływ zmiany marży na EBIT],\"b33\",DIVIDE(CALCULATE([Wpływ zmiany marży na EBIT],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r34\",[Raport – Zmiana EBIT – porównywalna próba],\"b34\",DIVIDE(CALCULATE([Zmiana EBIT – porównywalna próba],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r35\",[Raport – Current Ratio],\"b35\",CALCULATE([Current Ratio],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r36\",[Raport – Quick Ratio],\"b36\",CALCULATE([Quick Ratio],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r37\",[Raport – Cash Ratio],\"b37\",CALCULATE([Cash Ratio],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r38\",[Raport – Kapitał obrotowy netto],\"b38\",DIVIDE(CALCULATE([Kapitał obrotowy netto],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r39\",[Raport – DSO],\"b39\",CALCULATE([DSO],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r40\",[Raport – DIO],\"b40\",CALCULATE([DIO],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r41\",[Raport – DPO],\"b41\",CALCULATE([DPO],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r42\",[Raport – CCC],\"b42\",CALCULATE([CCC],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r43\",[Raport – Ogólne zadłużenie],\"b43\",CALCULATE([Ogólne zadłużenie],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r44\",[Raport – Udział kapitału własnego],\"b44\",CALCULATE([Udział kapitału własnego],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r45\",[Raport – Dług finansowy – kredyty i pożyczki],\"b45\",DIVIDE(CALCULATE([Dług finansowy – kredyty i pożyczki],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r46\",[Raport – Dług netto],\"b46\",DIVIDE(CALCULATE([Dług netto],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r47\",[Raport – Debt to Equity],\"b47\",CALCULATE([Debt to Equity],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r48\",[Raport – Net Debt / EBITDA],\"b48\",CALCULATE([Net Debt / EBITDA],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r49\",[Raport – Pokrycie odsetek],\"b49\",CALCULATE([Pokrycie odsetek],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r50\",[Raport – Nakłady inwestycyjne (CAPEX)],\"b50\",DIVIDE(CALCULATE([Nakłady inwestycyjne (CAPEX)],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r51\",[Raport – FCF],\"b51\",DIVIDE(CALCULATE([FCF],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r52\",[Raport – Cash Conversion Ratio],\"b52\",CALCULATE([Cash Conversion Ratio],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r53\",[Raport – Intensywność inwestycji],\"b53\",CALCULATE([Intensywność inwestycji],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r54\",[Raport – Odsetek rentownych spółek],\"b54\",CALCULATE([Odsetek rentownych spółek],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r55\",[Raport – Odsetek dodatniego CFO],\"b55\",CALCULATE([Odsetek dodatniego CFO],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r56\",[Raport – Przejście do straty],\"b56\",CALCULATE([Przejście do straty],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r57\",[Raport – Zysk dodatni i CFO ujemne],\"b57\",CALCULATE([Zysk dodatni i CFO ujemne],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r58\",[Raport – Wzrost sprzedaży i spadek EBIT],\"b58\",CALCULATE([Wzrost sprzedaży i spadek EBIT],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r59\",[Raport – Spółki z danymi],\"b59\",CALCULATE([Spółki z danymi],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r60\",[Raport – Pokrycie przychodów],\"b60\",CALCULATE([Pokrycie przychodów],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r61\",[Raport – Pokrycie zysku netto],\"b61\",CALCULATE([Pokrycie zysku netto],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r62\",[Raport – Pokrycie CFO],\"b62\",CALCULATE([Pokrycie CFO],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective])),\"r63\",[Raport – Pokrycie CAPEX],\"b63\",CALCULATE([Pokrycie CAPEX],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Kwartał\"},'Finanse'[perspective]))),TREATAS({DATE(2026,9,30)},'Okres raportowy'[Data]),TREATAS({\"Kwartał\"},'Okres raportowy'[Perspektywa]),'Spółki'[Symbol]=\"KGHM\")",
+      "comparisons": 64,
+      "blanks": 30,
+      "failures": []
+    },
+    {
+      "name": "Branża górnictwo metali FY",
+      "query": "EVALUATE CALCULATETABLE(ROW(\"r0\",[Raport – Przychody],\"b0\",DIVIDE(CALCULATE([Przychody],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r1\",[Raport – EBIT],\"b1\",DIVIDE(CALCULATE([EBIT],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r2\",[Raport – Zysk netto],\"b2\",DIVIDE(CALCULATE([Zysk netto],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r3\",[Raport – Zysk netto jednostki dominującej],\"b3\",DIVIDE(CALCULATE([Zysk netto jednostki dominującej],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r4\",[Raport – Zysk przed opodatkowaniem],\"b4\",DIVIDE(CALCULATE([Zysk przed opodatkowaniem],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r5\",[Raport – Aktywa],\"b5\",DIVIDE(CALCULATE([Aktywa],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r6\",[Raport – Aktywa obrotowe],\"b6\",DIVIDE(CALCULATE([Aktywa obrotowe],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r7\",[Raport – Aktywa trwałe],\"b7\",DIVIDE(CALCULATE([Aktywa trwałe],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r8\",[Raport – Kapitał własny],\"b8\",DIVIDE(CALCULATE([Kapitał własny],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r9\",[Raport – Zobowiązania],\"b9\",DIVIDE(CALCULATE([Zobowiązania],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r10\",[Raport – Zobowiązania krótkoterminowe],\"b10\",DIVIDE(CALCULATE([Zobowiązania krótkoterminowe],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r11\",[Raport – Zobowiązania długoterminowe],\"b11\",DIVIDE(CALCULATE([Zobowiązania długoterminowe],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r12\",[Raport – Środki pieniężne],\"b12\",DIVIDE(CALCULATE([Środki pieniężne],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r13\",[Raport – Zapasy],\"b13\",DIVIDE(CALCULATE([Zapasy],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r14\",[Raport – CFO],\"b14\",DIVIDE(CALCULATE([CFO],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r15\",[Raport – CFI],\"b15\",DIVIDE(CALCULATE([CFI],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r16\",[Raport – CFF],\"b16\",DIVIDE(CALCULATE([CFF],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r17\",[Raport – Wynik EBITDA],\"b17\",DIVIDE(CALCULATE([Wynik EBITDA],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r18\",[Raport – Dynamika przychodów r/r],\"b18\",CALCULATE([Dynamika przychodów r/r],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r19\",[Raport – Dynamika EBIT r/r],\"b19\",CALCULATE([Dynamika EBIT r/r],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r20\",[Raport – Dynamika zysku netto r/r],\"b20\",CALCULATE([Dynamika zysku netto r/r],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r21\",[Raport – Marża operacyjna],\"b21\",CALCULATE([Marża operacyjna],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r22\",[Raport – Marża netto],\"b22\",CALCULATE([Marża netto],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r23\",[Raport – Marża EBITDA],\"b23\",CALCULATE([Marża EBITDA],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r24\",[Raport – Marża przepływów operacyjnych],\"b24\",CALCULATE([Marża przepływów operacyjnych],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r25\",[Raport – ROA],\"b25\",CALCULATE([ROA],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r26\",[Raport – ROE],\"b26\",CALCULATE([ROE],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r27\",[Raport – Rotacja aktywów],\"b27\",CALCULATE([Rotacja aktywów],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r28\",[Raport – Mnożnik kapitałowy],\"b28\",CALCULATE([Mnożnik kapitałowy],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r29\",[Raport – ROE DuPonta],\"b29\",CALCULATE([ROE DuPonta],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r30\",[Raport – Mediana branży – marża EBIT],\"b30\",CALCULATE([Mediana branży – marża EBIT],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r31\",[Raport – Pozycja w branży – marża EBIT],\"b31\",CALCULATE([Pozycja w branży – marża EBIT],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r32\",[Raport – Wpływ zmiany przychodów na EBIT],\"b32\",DIVIDE(CALCULATE([Wpływ zmiany przychodów na EBIT],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r33\",[Raport – Wpływ zmiany marży na EBIT],\"b33\",DIVIDE(CALCULATE([Wpływ zmiany marży na EBIT],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r34\",[Raport – Zmiana EBIT – porównywalna próba],\"b34\",DIVIDE(CALCULATE([Zmiana EBIT – porównywalna próba],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r35\",[Raport – Current Ratio],\"b35\",CALCULATE([Current Ratio],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r36\",[Raport – Quick Ratio],\"b36\",CALCULATE([Quick Ratio],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r37\",[Raport – Cash Ratio],\"b37\",CALCULATE([Cash Ratio],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r38\",[Raport – Kapitał obrotowy netto],\"b38\",DIVIDE(CALCULATE([Kapitał obrotowy netto],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r39\",[Raport – DSO],\"b39\",CALCULATE([DSO],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r40\",[Raport – DIO],\"b40\",CALCULATE([DIO],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r41\",[Raport – DPO],\"b41\",CALCULATE([DPO],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r42\",[Raport – CCC],\"b42\",CALCULATE([CCC],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r43\",[Raport – Ogólne zadłużenie],\"b43\",CALCULATE([Ogólne zadłużenie],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r44\",[Raport – Udział kapitału własnego],\"b44\",CALCULATE([Udział kapitału własnego],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r45\",[Raport – Dług finansowy – kredyty i pożyczki],\"b45\",DIVIDE(CALCULATE([Dług finansowy – kredyty i pożyczki],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r46\",[Raport – Dług netto],\"b46\",DIVIDE(CALCULATE([Dług netto],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r47\",[Raport – Debt to Equity],\"b47\",CALCULATE([Debt to Equity],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r48\",[Raport – Net Debt / EBITDA],\"b48\",CALCULATE([Net Debt / EBITDA],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r49\",[Raport – Pokrycie odsetek],\"b49\",CALCULATE([Pokrycie odsetek],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r50\",[Raport – Nakłady inwestycyjne (CAPEX)],\"b50\",DIVIDE(CALCULATE([Nakłady inwestycyjne (CAPEX)],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r51\",[Raport – FCF],\"b51\",DIVIDE(CALCULATE([FCF],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r52\",[Raport – Cash Conversion Ratio],\"b52\",CALCULATE([Cash Conversion Ratio],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r53\",[Raport – Intensywność inwestycji],\"b53\",CALCULATE([Intensywność inwestycji],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r54\",[Raport – Odsetek rentownych spółek],\"b54\",CALCULATE([Odsetek rentownych spółek],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r55\",[Raport – Odsetek dodatniego CFO],\"b55\",CALCULATE([Odsetek dodatniego CFO],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r56\",[Raport – Przejście do straty],\"b56\",CALCULATE([Przejście do straty],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r57\",[Raport – Zysk dodatni i CFO ujemne],\"b57\",CALCULATE([Zysk dodatni i CFO ujemne],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r58\",[Raport – Wzrost sprzedaży i spadek EBIT],\"b58\",CALCULATE([Wzrost sprzedaży i spadek EBIT],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r59\",[Raport – Spółki z danymi],\"b59\",CALCULATE([Spółki z danymi],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r60\",[Raport – Pokrycie przychodów],\"b60\",CALCULATE([Pokrycie przychodów],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r61\",[Raport – Pokrycie zysku netto],\"b61\",CALCULATE([Pokrycie zysku netto],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r62\",[Raport – Pokrycie CFO],\"b62\",CALCULATE([Pokrycie CFO],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),\"r63\",[Raport – Pokrycie CAPEX],\"b63\",CALCULATE([Pokrycie CAPEX],TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective]))),TREATAS({DATE(2025,12,31)},'Okres raportowy'[Data]),TREATAS({\"Rok\"},'Okres raportowy'[Perspektywa]),'Spółki'[Branża]=\"górnictwo metali\")",
+      "comparisons": 64,
+      "blanks": 12,
+      "failures": []
+    },
+    {
+      "name": "YTD 2026",
+      "query": "EVALUATE CALCULATETABLE(ROW(\"r0\",[Raport – Przychody],\"b0\",DIVIDE(CALCULATE([Przychody],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r1\",[Raport – EBIT],\"b1\",DIVIDE(CALCULATE([EBIT],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r2\",[Raport – Zysk netto],\"b2\",DIVIDE(CALCULATE([Zysk netto],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r3\",[Raport – Zysk netto jednostki dominującej],\"b3\",DIVIDE(CALCULATE([Zysk netto jednostki dominującej],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r4\",[Raport – Zysk przed opodatkowaniem],\"b4\",DIVIDE(CALCULATE([Zysk przed opodatkowaniem],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r5\",[Raport – Aktywa],\"b5\",DIVIDE(CALCULATE([Aktywa],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r6\",[Raport – Aktywa obrotowe],\"b6\",DIVIDE(CALCULATE([Aktywa obrotowe],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r7\",[Raport – Aktywa trwałe],\"b7\",DIVIDE(CALCULATE([Aktywa trwałe],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r8\",[Raport – Kapitał własny],\"b8\",DIVIDE(CALCULATE([Kapitał własny],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r9\",[Raport – Zobowiązania],\"b9\",DIVIDE(CALCULATE([Zobowiązania],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r10\",[Raport – Zobowiązania krótkoterminowe],\"b10\",DIVIDE(CALCULATE([Zobowiązania krótkoterminowe],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r11\",[Raport – Zobowiązania długoterminowe],\"b11\",DIVIDE(CALCULATE([Zobowiązania długoterminowe],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r12\",[Raport – Środki pieniężne],\"b12\",DIVIDE(CALCULATE([Środki pieniężne],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r13\",[Raport – Zapasy],\"b13\",DIVIDE(CALCULATE([Zapasy],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r14\",[Raport – CFO],\"b14\",DIVIDE(CALCULATE([CFO],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r15\",[Raport – CFI],\"b15\",DIVIDE(CALCULATE([CFI],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r16\",[Raport – CFF],\"b16\",DIVIDE(CALCULATE([CFF],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r17\",[Raport – Wynik EBITDA],\"b17\",DIVIDE(CALCULATE([Wynik EBITDA],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r18\",[Raport – Dynamika przychodów r/r],\"b18\",CALCULATE([Dynamika przychodów r/r],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r19\",[Raport – Dynamika EBIT r/r],\"b19\",CALCULATE([Dynamika EBIT r/r],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r20\",[Raport – Dynamika zysku netto r/r],\"b20\",CALCULATE([Dynamika zysku netto r/r],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r21\",[Raport – Marża operacyjna],\"b21\",CALCULATE([Marża operacyjna],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r22\",[Raport – Marża netto],\"b22\",CALCULATE([Marża netto],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r23\",[Raport – Marża EBITDA],\"b23\",CALCULATE([Marża EBITDA],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r24\",[Raport – Marża przepływów operacyjnych],\"b24\",CALCULATE([Marża przepływów operacyjnych],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r25\",[Raport – ROA],\"b25\",CALCULATE([ROA],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r26\",[Raport – ROE],\"b26\",CALCULATE([ROE],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r27\",[Raport – Rotacja aktywów],\"b27\",CALCULATE([Rotacja aktywów],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r28\",[Raport – Mnożnik kapitałowy],\"b28\",CALCULATE([Mnożnik kapitałowy],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r29\",[Raport – ROE DuPonta],\"b29\",CALCULATE([ROE DuPonta],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r30\",[Raport – Mediana branży – marża EBIT],\"b30\",CALCULATE([Mediana branży – marża EBIT],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r31\",[Raport – Pozycja w branży – marża EBIT],\"b31\",CALCULATE([Pozycja w branży – marża EBIT],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r32\",[Raport – Wpływ zmiany przychodów na EBIT],\"b32\",DIVIDE(CALCULATE([Wpływ zmiany przychodów na EBIT],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r33\",[Raport – Wpływ zmiany marży na EBIT],\"b33\",DIVIDE(CALCULATE([Wpływ zmiany marży na EBIT],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r34\",[Raport – Zmiana EBIT – porównywalna próba],\"b34\",DIVIDE(CALCULATE([Zmiana EBIT – porównywalna próba],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r35\",[Raport – Current Ratio],\"b35\",CALCULATE([Current Ratio],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r36\",[Raport – Quick Ratio],\"b36\",CALCULATE([Quick Ratio],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r37\",[Raport – Cash Ratio],\"b37\",CALCULATE([Cash Ratio],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r38\",[Raport – Kapitał obrotowy netto],\"b38\",DIVIDE(CALCULATE([Kapitał obrotowy netto],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r39\",[Raport – DSO],\"b39\",CALCULATE([DSO],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r40\",[Raport – DIO],\"b40\",CALCULATE([DIO],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r41\",[Raport – DPO],\"b41\",CALCULATE([DPO],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r42\",[Raport – CCC],\"b42\",CALCULATE([CCC],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r43\",[Raport – Ogólne zadłużenie],\"b43\",CALCULATE([Ogólne zadłużenie],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r44\",[Raport – Udział kapitału własnego],\"b44\",CALCULATE([Udział kapitału własnego],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r45\",[Raport – Dług finansowy – kredyty i pożyczki],\"b45\",DIVIDE(CALCULATE([Dług finansowy – kredyty i pożyczki],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r46\",[Raport – Dług netto],\"b46\",DIVIDE(CALCULATE([Dług netto],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r47\",[Raport – Debt to Equity],\"b47\",CALCULATE([Debt to Equity],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r48\",[Raport – Net Debt / EBITDA],\"b48\",CALCULATE([Net Debt / EBITDA],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r49\",[Raport – Pokrycie odsetek],\"b49\",CALCULATE([Pokrycie odsetek],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r50\",[Raport – Nakłady inwestycyjne (CAPEX)],\"b50\",DIVIDE(CALCULATE([Nakłady inwestycyjne (CAPEX)],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r51\",[Raport – FCF],\"b51\",DIVIDE(CALCULATE([FCF],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]),TREATAS({\"PLN\"},'Finanse'[currency])),1000000),\"r52\",[Raport – Cash Conversion Ratio],\"b52\",CALCULATE([Cash Conversion Ratio],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r53\",[Raport – Intensywność inwestycji],\"b53\",CALCULATE([Intensywność inwestycji],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r54\",[Raport – Odsetek rentownych spółek],\"b54\",CALCULATE([Odsetek rentownych spółek],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r55\",[Raport – Odsetek dodatniego CFO],\"b55\",CALCULATE([Odsetek dodatniego CFO],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r56\",[Raport – Przejście do straty],\"b56\",CALCULATE([Przejście do straty],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r57\",[Raport – Zysk dodatni i CFO ujemne],\"b57\",CALCULATE([Zysk dodatni i CFO ujemne],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r58\",[Raport – Wzrost sprzedaży i spadek EBIT],\"b58\",CALCULATE([Wzrost sprzedaży i spadek EBIT],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r59\",[Raport – Spółki z danymi],\"b59\",CALCULATE([Spółki z danymi],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r60\",[Raport – Pokrycie przychodów],\"b60\",CALCULATE([Pokrycie przychodów],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r61\",[Raport – Pokrycie zysku netto],\"b61\",CALCULATE([Pokrycie zysku netto],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r62\",[Raport – Pokrycie CFO],\"b62\",CALCULATE([Pokrycie CFO],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective])),\"r63\",[Raport – Pokrycie CAPEX],\"b63\",CALCULATE([Pokrycie CAPEX],TREATAS({DATE(2026,9,30)},'Daty'[Data]),TREATAS({\"Narastająco\"},'Finanse'[perspective]))),TREATAS({DATE(2026,9,30)},'Okres raportowy'[Data]),TREATAS({\"Narastająco\"},'Okres raportowy'[Perspektywa]))",
+      "comparisons": 64,
+      "blanks": 11,
+      "failures": []
+    }
+  ],
+  "tests": [
+    {
+      "name": "snapshot",
+      "query": "EVALUATE ROW(\"Spółki\",COUNTROWS('Spółki'),\"Okres\",[Wybrany okres],\"Daty fiskalne\",DISTINCTCOUNT('Daty'[Okres fiskalny]),\"Przychody\",[Raport – Przychody],\"KPI\",[KPI opis 1.2],\"KPI profil\",[KPI opis 2.1],\"Profil\",[Profil – Przychody],\"Most otwarcie\",[EBIT poprzedni – porównywalna próba],\"Most zamknięcie\",[EBIT bieżący – porównywalna próba],\"Metody\",DISTINCTCOUNT('Pochodzenie'[Metoda analityczna]))",
+      "result": {
+        "message": "DAX query executed successfully, returned 1 rows in 88ms",
+        "operation": "Execute",
+        "data": {
+          "rowCount": 1,
+          "isTruncated": false,
+          "columns": [
+            {
+              "name": "[Spółki]",
+              "dataType": "Int64",
+              "isNullable": true,
+              "ordinal": 0
+            },
+            {
+              "name": "[Okres]",
+              "dataType": "DateTime",
+              "isNullable": true,
+              "ordinal": 1
+            },
+            {
+              "name": "[Daty fiskalne]",
+              "dataType": "Int64",
+              "isNullable": true,
+              "ordinal": 2
+            },
+            {
+              "name": "[Przychody]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 3
+            },
+            {
+              "name": "[KPI]",
+              "dataType": "String",
+              "isNullable": true,
+              "ordinal": 4
+            },
+            {
+              "name": "[KPI profil]",
+              "dataType": "String",
+              "isNullable": true,
+              "ordinal": 5
+            },
+            {
+              "name": "[Profil]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 6
+            },
+            {
+              "name": "[Most otwarcie]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 7
+            },
+            {
+              "name": "[Most zamknięcie]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 8
+            },
+            {
+              "name": "[Metody]",
+              "dataType": "Int64",
+              "isNullable": true,
+              "ordinal": 9
+            }
+          ],
+          "rows": [
+            {
+              "[Spółki]": 359,
+              "[Okres]": "2025-12-31T00:00:00",
+              "[Daty fiskalne]": 145,
+              "[Przychody]": 908138.7472473299,
+              "[KPI]": "Próba: 246",
+              "[KPI profil]": "Próba: 1  |  r/r: +3,0%",
+              "[Profil]": 36366,
+              "[Most otwarcie]": 16577.7254485,
+              "[Most zamknięcie]": 50708.56460356,
+              "[Metody]": 9
+            }
+          ],
+          "executionTimeMs": 88
+        }
+      }
+    },
+    {
+      "name": "matrix",
+      "query": "EVALUATE TOPN(20,SUMMARIZECOLUMNS('Pozycje sprawozdania'[Pozycja],'Daty'[Okres fiskalny],\"Wartość\",[Profil – Wartość pozycji],\"Zmiana\",[Profil – Zmiana pozycji r/r],\"Udział\",[Profil – Udział w bazie]),'Daty'[Okres fiskalny],DESC)",
+      "result": {
+        "message": "DAX query executed successfully, returned 20 rows (truncated) in 4806ms",
+        "operation": "Execute",
+        "data": {
+          "rowCount": 20,
+          "isTruncated": true,
+          "columns": [
+            {
+              "name": "Pozycje sprawozdania[Pozycja]",
+              "dataType": "String",
+              "isNullable": true,
+              "ordinal": 0
+            },
+            {
+              "name": "Daty[Okres fiskalny]",
+              "dataType": "DateTime",
+              "isNullable": true,
+              "ordinal": 1
+            },
+            {
+              "name": "[Wartość]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 2
+            },
+            {
+              "name": "[Zmiana]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 3
+            },
+            {
+              "name": "[Udział]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 4
+            }
+          ],
+          "rows": [
+            {
+              "Pozycje sprawozdania[Pozycja]": "Przychody",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": 35320,
+              "[Zmiana]": null,
+              "[Udział]": 1
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Zysk netto",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": 2870,
+              "[Zmiana]": null,
+              "[Udział]": 0.08125707814269535
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "EBIT",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": 3767,
+              "[Zmiana]": null,
+              "[Udział]": 0.10665345413363533
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Aktywa obrotowe",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": 11607,
+              "[Zmiana]": null,
+              "[Udział]": 0.21537519483411266
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Aktywa trwałe",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": 42285,
+              "[Zmiana]": null,
+              "[Udział]": 0.7846248051658873
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Kapitał własny",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": 31058,
+              "[Zmiana]": null,
+              "[Udział]": 0.576300749647443
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Aktywa",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": 53892,
+              "[Zmiana]": null,
+              "[Udział]": 1
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Zobowiązania krótkoterminowe",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": 11006,
+              "[Zmiana]": null,
+              "[Udział]": 0.2042232613374898
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Zobowiązania długoterminowe",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": 11828,
+              "[Zmiana]": null,
+              "[Udział]": 0.21947598901506718
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Środki pieniężne",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": 715,
+              "[Zmiana]": null,
+              "[Udział]": 0.013267275291323388
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "CFO",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": 4690,
+              "[Zmiana]": null,
+              "[Udział]": 0.1327859569648924
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "CFI",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": -5506,
+              "[Zmiana]": null,
+              "[Udział]": -0.1558890147225368
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "CFF",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": -217,
+              "[Zmiana]": null,
+              "[Udział]": -0.006143827859569649
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Nakłady inwestycyjne (CAPEX)",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": 45,
+              "[Zmiana]": null,
+              "[Udział]": 0.001274065685164213
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Zobowiązania",
+              "Daty[Okres fiskalny]": "2024-12-31T00:00:00",
+              "[Wartość]": 22834,
+              "[Zmiana]": null,
+              "[Udział]": 0.42369925035255696
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Zobowiązania",
+              "Daty[Okres fiskalny]": "2025-12-31T00:00:00",
+              "[Wartość]": 25342,
+              "[Zmiana]": 0.1098362091617763,
+              "[Udział]": 0.4351304945054945
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Aktywa",
+              "Daty[Okres fiskalny]": "2025-12-31T00:00:00",
+              "[Wartość]": 58240,
+              "[Zmiana]": 0.08067987827506866,
+              "[Udział]": 1
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Zobowiązania krótkoterminowe",
+              "Daty[Okres fiskalny]": "2025-12-31T00:00:00",
+              "[Wartość]": 12069,
+              "[Zmiana]": 0.0965836816282028,
+              "[Udział]": 0.2072287087912088
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "EBIT",
+              "Daty[Okres fiskalny]": "2025-12-31T00:00:00",
+              "[Wartość]": 3959,
+              "[Zmiana]": 0.05096894080169896,
+              "[Udział]": 0.10886542374745642
+            },
+            {
+              "Pozycje sprawozdania[Pozycja]": "Zobowiązania długoterminowe",
+              "Daty[Okres fiskalny]": "2025-12-31T00:00:00",
+              "[Wartość]": 13273,
+              "[Zmiana]": 0.12216773757186337,
+              "[Udział]": 0.2279017857142857
+            }
+          ],
+          "executionTimeMs": 4806
+        },
+        "warnings": [
+          "DAX query result is incomplete because it was truncated at the MaxRows limit of 20 rows. Increase MaxRows to retrieve more rows, up to the hard limit of 100000."
+        ]
+      }
+    },
+    {
+      "name": "trend",
+      "query": "EVALUATE FILTER(SUMMARIZECOLUMNS('Daty'[Data],TREATAS({\"Rok\"},'Okres raportowy'[Perspektywa]),TREATAS({DATE(2025,12,31)},'Okres raportowy'[Data]),\"Przychody\",[Raport – Przychody],\"EBIT\",[Raport – EBIT]),NOT ISBLANK([Przychody])) ORDER BY 'Daty'[Data]",
+      "result": {
+        "message": "DAX query executed successfully, returned 5 rows in 78ms",
+        "operation": "Execute",
+        "data": {
+          "rowCount": 5,
+          "isTruncated": false,
+          "columns": [
+            {
+              "name": "Daty[Data]",
+              "dataType": "DateTime",
+              "isNullable": true,
+              "ordinal": 0
+            },
+            {
+              "name": "[Przychody]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 1
+            },
+            {
+              "name": "[EBIT]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 2
+            }
+          ],
+          "rows": [
+            {
+              "Daty[Data]": "2021-12-31T00:00:00",
+              "[Przychody]": 20319.092,
+              "[EBIT]": 2341.249
+            },
+            {
+              "Daty[Data]": "2022-12-31T00:00:00",
+              "[Przychody]": 8612.538,
+              "[EBIT]": 1694.672
+            },
+            {
+              "Daty[Data]": "2023-12-31T00:00:00",
+              "[Przychody]": 380432.4612,
+              "[EBIT]": 32935.31114
+            },
+            {
+              "Daty[Data]": "2024-12-31T00:00:00",
+              "[Przychody]": 765418.49370389,
+              "[EBIT]": 67965.9910835
+            },
+            {
+              "Daty[Data]": "2025-12-31T00:00:00",
+              "[Przychody]": 908138.7472473299,
+              "[EBIT]": 107587.15380888002
+            }
+          ],
+          "executionTimeMs": 78
+        }
+      }
+    },
+    {
+      "name": "waluta",
+      "query": "EVALUATE ROW(\"PLN\",CALCULATE([Raport – Przychody],TREATAS({\"PLN\"},'Waluta raportowa'[Waluta])),\"EUR\",CALCULATE([Raport – Przychody],TREATAS({\"EUR\"},'Waluta raportowa'[Waluta])),\"EUR kontrola\",DIVIDE(CALCULATE([Przychody],TREATAS({\"EUR\"},'Finanse'[currency]),TREATAS({DATE(2025,12,31)},'Daty'[Data]),TREATAS({\"Rok\"},'Finanse'[perspective])),1000000))",
+      "result": {
+        "message": "DAX query executed successfully, returned 1 rows in 83ms",
+        "operation": "Execute",
+        "data": {
+          "rowCount": 1,
+          "isTruncated": false,
+          "columns": [
+            {
+              "name": "[PLN]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 0
+            },
+            {
+              "name": "[EUR]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 1
+            },
+            {
+              "name": "[EUR kontrola]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 2
+            }
+          ],
+          "rows": [
+            {
+              "[PLN]": 908138.7472473299,
+              "[EUR]": 3750.9228,
+              "[EUR kontrola]": 3750.9228
+            }
+          ],
+          "executionTimeMs": 83
+        }
+      }
+    },
+    {
+      "name": "rynek",
+      "query": "EVALUATE CALCULATETABLE(ROW(\"Kurs\",[Kurs zamknięcia],\"Zmiana\",[Zmiana kursu],\"P/E\",[P/E na publikacji rocznej],\"P/BV\",[P/BV na publikacji rocznej],\"Reakcja\",[Zmiana kursu po 5 sesjach]),TREATAS({\"KGHM\"},'Spółki'[Symbol]),DATESBETWEEN('Daty'[Data],DATE(2025,1,1),DATE(2026,12,31)))",
+      "result": {
+        "message": "DAX query executed successfully, returned 1 rows in 46ms",
+        "operation": "Execute",
+        "data": {
+          "rowCount": 1,
+          "isTruncated": false,
+          "columns": [
+            {
+              "name": "[Kurs]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 0
+            },
+            {
+              "name": "[Zmiana]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 1
+            },
+            {
+              "name": "[P/E]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 2
+            },
+            {
+              "name": "[P/BV]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 3
+            },
+            {
+              "name": "[Reakcja]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 4
+            }
+          ],
+          "rows": [
+            {
+              "[Kurs]": 232.95,
+              "[Zmiana]": 0.9817099106763079,
+              "[P/E]": 11.804268508517957,
+              "[P/BV]": null,
+              "[Reakcja]": -0.028701834329762282
+            }
+          ],
+          "executionTimeMs": 46
+        }
+      }
+    },
+    {
+      "name": "most",
+      "query": "EVALUATE ROW(\"Poprzedni\",[EBIT poprzedni – porównywalna próba],\"Przychody\",[Raport – Wpływ zmiany przychodów na EBIT],\"Marża\",[Raport – Wpływ zmiany marży na EBIT],\"Bieżący\",[EBIT bieżący – porównywalna próba],\"Kontrola\",[EBIT poprzedni – porównywalna próba]+[Raport – Wpływ zmiany przychodów na EBIT]+[Raport – Wpływ zmiany marży na EBIT])",
+      "result": {
+        "message": "DAX query executed successfully, returned 1 rows in 67ms",
+        "operation": "Execute",
+        "data": {
+          "rowCount": 1,
+          "isTruncated": false,
+          "columns": [
+            {
+              "name": "[Poprzedni]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 0
+            },
+            {
+              "name": "[Przychody]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 1
+            },
+            {
+              "name": "[Marża]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 2
+            },
+            {
+              "name": "[Bieżący]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 3
+            },
+            {
+              "name": "[Kontrola]",
+              "dataType": "Double",
+              "isNullable": true,
+              "ordinal": 4
+            }
+          ],
+          "rows": [
+            {
+              "[Poprzedni]": 16577.7254485,
+              "[Przychody]": 1684.834358792987,
+              "[Marża]": 32446.00479626701,
+              "[Bieżący]": 50708.56460356,
+              "[Kontrola]": 50708.56460356
+            }
+          ],
+          "executionTimeMs": 67
+        }
+      }
+    }
+  ],
+  "kpiDescriptions": {
+    "message": "DAX query executed successfully, returned 1 rows in 1911ms",
+    "operation": "Execute",
+    "data": {
+      "rowCount": 1,
+      "isTruncated": false,
+      "columns": [
+        {
+          "name": "[KPI opis 1.1]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 0
+        },
+        {
+          "name": "[KPI opis 1.2]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 1
+        },
+        {
+          "name": "[KPI opis 1.3]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 2
+        },
+        {
+          "name": "[KPI opis 1.4]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 3
+        },
+        {
+          "name": "[KPI opis 1.5]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 4
+        },
+        {
+          "name": "[KPI opis 2.1]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 5
+        },
+        {
+          "name": "[KPI opis 2.2]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 6
+        },
+        {
+          "name": "[KPI opis 2.3]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 7
+        },
+        {
+          "name": "[KPI opis 2.4]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 8
+        },
+        {
+          "name": "[KPI opis 2.5]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 9
+        },
+        {
+          "name": "[KPI opis 3.1]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 10
+        },
+        {
+          "name": "[KPI opis 3.2]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 11
+        },
+        {
+          "name": "[KPI opis 3.3]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 12
+        },
+        {
+          "name": "[KPI opis 3.4]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 13
+        },
+        {
+          "name": "[KPI opis 3.5]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 14
+        },
+        {
+          "name": "[KPI opis 4.1]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 15
+        },
+        {
+          "name": "[KPI opis 4.2]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 16
+        },
+        {
+          "name": "[KPI opis 4.3]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 17
+        },
+        {
+          "name": "[KPI opis 4.4]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 18
+        },
+        {
+          "name": "[KPI opis 4.5]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 19
+        },
+        {
+          "name": "[KPI opis 5.1]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 20
+        },
+        {
+          "name": "[KPI opis 5.2]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 21
+        },
+        {
+          "name": "[KPI opis 5.3]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 22
+        },
+        {
+          "name": "[KPI opis 5.4]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 23
+        },
+        {
+          "name": "[KPI opis 5.5]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 24
+        },
+        {
+          "name": "[KPI opis 6.1]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 25
+        },
+        {
+          "name": "[KPI opis 6.2]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 26
+        },
+        {
+          "name": "[KPI opis 6.3]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 27
+        },
+        {
+          "name": "[KPI opis 6.4]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 28
+        },
+        {
+          "name": "[KPI opis 6.5]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 29
+        },
+        {
+          "name": "[KPI opis 7.1]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 30
+        },
+        {
+          "name": "[KPI opis 7.2]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 31
+        },
+        {
+          "name": "[KPI opis 7.3]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 32
+        },
+        {
+          "name": "[KPI opis 7.4]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 33
+        },
+        {
+          "name": "[KPI opis 7.5]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 34
+        },
+        {
+          "name": "[KPI opis 9.1]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 35
+        },
+        {
+          "name": "[KPI opis 9.2]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 36
+        },
+        {
+          "name": "[KPI opis 9.3]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 37
+        },
+        {
+          "name": "[KPI opis 9.4]",
+          "dataType": "String",
+          "isNullable": true,
+          "ordinal": 38
+        }
+      ],
+      "rows": [
+        {
+          "[KPI opis 1.1]": "Próba: 316",
+          "[KPI opis 1.2]": "Próba: 246",
+          "[KPI opis 1.3]": "Próba: 257  |  r/r: -0,9 p.p.",
+          "[KPI opis 1.4]": "Próba: 237  |  r/r: +4,2 p.p.",
+          "[KPI opis 1.5]": "Próba: 314  |  r/r: +0,1 p.p.",
+          "[KPI opis 2.1]": "Próba: 1  |  r/r: +3,0%",
+          "[KPI opis 2.2]": "Próba: 1  |  r/r: +5,1%",
+          "[KPI opis 2.3]": "Próba: 1  |  r/r: +28,5%",
+          "[KPI opis 2.4]": "Próba: 1  |  r/r: -14,0%",
+          "[KPI opis 2.5]": "Próba: 1  |  r/r: +5,9%",
+          "[KPI opis 3.1]": "Próba: 246",
+          "[KPI opis 3.2]": "Próba: 193",
+          "[KPI opis 3.3]": "Próba: 257  |  r/r: -0,9 p.p.",
+          "[KPI opis 3.4]": "Próba: 256  |  r/r: -0,4 p.p.",
+          "[KPI opis 3.5]": "Próba: 69  |  r/r: +1,8 p.p.",
+          "[KPI opis 4.1]": "Próba: 303  |  r/r: +71,9%",
+          "[KPI opis 4.2]": "Próba: 137  |  r/r: +41,5%",
+          "[KPI opis 4.3]": "Próba: 137  |  r/r: +8,3%",
+          "[KPI opis 4.4]": "Próba: 209  |  r/r: +0,13",
+          "[KPI opis 4.5]": "Próba: 128  |  r/r: -0,6 p.p.",
+          "[KPI opis 5.1]": "Próba: 220  |  r/r: -0,12",
+          "[KPI opis 5.2]": "Próba: 177  |  r/r: -0,03",
+          "[KPI opis 5.3]": "Próba: 210  |  r/r: +0,04",
+          "[KPI opis 5.4]": "Próba: 233  |  r/r: +377,4%",
+          "[KPI opis 5.5]": "Próba: 24  |  r/r: —",
+          "[KPI opis 6.1]": "Próba: 274  |  r/r: -0,6 p.p.",
+          "[KPI opis 6.2]": "Próba: 278  |  r/r: +0,5 p.p.",
+          "[KPI opis 6.3]": "Próba: 244  |  r/r: +1,4 p.p.",
+          "[KPI opis 6.4]": "Próba: 237  |  r/r: +4,2 p.p.",
+          "[KPI opis 6.5]": "Próba: 21  |  r/r: +0,90",
+          "[KPI opis 7.1]": "Próba: 257  |  r/r: -0,9 p.p.",
+          "[KPI opis 7.2]": "Próba: 307  |  r/r: —",
+          "[KPI opis 7.3]": "Próba: 257",
+          "[KPI opis 7.4]": "Próba: 237  |  r/r: +4,2 p.p.",
+          "[KPI opis 7.5]": "Próba: 316",
+          "[KPI opis 9.1]": "Próba: 316",
+          "[KPI opis 9.2]": "Próba: 316  |  r/r: +4,7 p.p.",
+          "[KPI opis 9.3]": "Próba: 316  |  r/r: +6,1 p.p.",
+          "[KPI opis 9.4]": "Próba: 316  |  r/r: 0,0 p.p."
+        }
+      ],
+      "executionTimeMs": 1911
+    }
+  }
+}

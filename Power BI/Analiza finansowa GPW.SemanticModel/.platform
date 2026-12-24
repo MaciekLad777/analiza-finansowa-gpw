@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Analiza finansowa GPW"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3dff4841-0799-5270-815b-08617a59baa7"
+  }
+}

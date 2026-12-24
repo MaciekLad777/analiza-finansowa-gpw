@@ -1,0 +1,588 @@
+[
+  {
+    "oam": "OAM:6488F9D7867049D3C12588AA002183CA",
+    "gpw": "GPW:403315",
+    "comparisons": [
+      {
+        "metric": [
+          "assets",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 1417254000.0,
+        "gpw": 1417254000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "assets",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 966732000.0,
+        "gpw": 966732000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "equity",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 394998000.0,
+        "gpw": 394998000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "equity_parent",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 640147000.0,
+        "gpw": 640147000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "financing_cash_flow",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 25626000.0,
+        "gpw": 25626000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "financing_cash_flow",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 38793000.0,
+        "gpw": 38793000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "liabilities_current",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 505669000.0,
+        "gpw": 505669000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "liabilities_current",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 366480000.0,
+        "gpw": 366480000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "liabilities_noncurrent",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 202975000.0,
+        "gpw": 202975000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "liabilities_noncurrent",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 205254000.0,
+        "gpw": 205254000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "net_cash_flow",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 1608000.0,
+        "gpw": 1608000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "net_income",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 88829000.0,
+        "gpw": 88829000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "net_income",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 21980000.0,
+        "gpw": 21980000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "net_income_parent",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 77430000.0,
+        "gpw": 77430000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "operating_cash_flow",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 12363000.0,
+        "gpw": 12363000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "operating_income",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 95020000.0,
+        "gpw": 95020000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "operating_income",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 20941000.0,
+        "gpw": 20941000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "pretax_income",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 106453000.0,
+        "gpw": 106453000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "pretax_income",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 29381000.0,
+        "gpw": 29381000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "revenue",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 628198000.0,
+        "gpw": 628198000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "revenue",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 310028000.0,
+        "gpw": 310028000.0,
+        "within_rounding": true
+      }
+    ],
+    "matches": 21,
+    "total": 21
+  },
+  {
+    "oam": "OAM:9CC074DF58E4C946C12585DF001F280E",
+    "gpw": "GPW:359781",
+    "comparisons": [
+      {
+        "metric": [
+          "assets",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 203482000.0,
+        "gpw": 203482000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "assets",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 129879000.0,
+        "gpw": 129879000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "depreciation",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": -5860000.0,
+        "gpw": -5860000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "depreciation",
+          "standalone",
+          "PLN"
+        ],
+        "oam": -1548000.0,
+        "gpw": -1548000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "ebitda",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 15827000.0,
+        "gpw": 15827000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "ebitda",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 606000.0,
+        "gpw": 606000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "equity",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 142558000.0,
+        "gpw": 142558000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "equity",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 102247000.0,
+        "gpw": 102247000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "financing_cash_flow",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 85025000.0,
+        "gpw": 85025000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "financing_cash_flow",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 88112000.0,
+        "gpw": 88112000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "investing_cash_flow",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": -3194000.0,
+        "gpw": -3194000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "investing_cash_flow",
+          "standalone",
+          "PLN"
+        ],
+        "oam": -1627000.0,
+        "gpw": -1627000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "liabilities",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 60924000.0,
+        "gpw": 60924000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "liabilities",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 27632000.0,
+        "gpw": 27632000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "liabilities_current",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 34291000.0,
+        "gpw": 34291000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "liabilities_current",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 20242000.0,
+        "gpw": 20242000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "liabilities_noncurrent",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 26633000.0,
+        "gpw": 26633000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "liabilities_noncurrent",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 1939000.0,
+        "gpw": 1939000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "net_cash_flow",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 90528000.0,
+        "gpw": 90528000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "net_cash_flow",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 84533000.0,
+        "gpw": 84533000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "net_income",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 9413000.0,
+        "gpw": 9413000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "net_income",
+          "standalone",
+          "PLN"
+        ],
+        "oam": -589000.0,
+        "gpw": -589000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "operating_cash_flow",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 8697000.0,
+        "gpw": 8697000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "operating_cash_flow",
+          "standalone",
+          "PLN"
+        ],
+        "oam": -1952000.0,
+        "gpw": -1952000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "operating_income",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 9967000.0,
+        "gpw": 9967000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "operating_income",
+          "standalone",
+          "PLN"
+        ],
+        "oam": -942000.0,
+        "gpw": -942000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "operating_revenue_total",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 67673000.0,
+        "gpw": 67673000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "operating_revenue_total",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 38572000.0,
+        "gpw": 38572000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "other_operating_revenue",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 240000.0,
+        "gpw": 240000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "other_operating_revenue",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 99000.0,
+        "gpw": 99000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "pretax_income",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 9472000.0,
+        "gpw": 9472000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "pretax_income",
+          "standalone",
+          "PLN"
+        ],
+        "oam": -670000.0,
+        "gpw": -670000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "receivables",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 36519000.0,
+        "gpw": 36519000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "receivables",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 22453000.0,
+        "gpw": 22453000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "revenue",
+          "consolidated",
+          "PLN"
+        ],
+        "oam": 65149000.0,
+        "gpw": 65149000.0,
+        "within_rounding": true
+      },
+      {
+        "metric": [
+          "revenue",
+          "standalone",
+          "PLN"
+        ],
+        "oam": 38114000.0,
+        "gpw": 38114000.0,
+        "within_rounding": true
+      }
+    ],
+    "matches": 36,
+    "total": 36
+  }
+]

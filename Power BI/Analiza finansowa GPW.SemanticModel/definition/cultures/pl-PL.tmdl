@@ -1,0 +1,2908 @@
+cultureInfo pl-PL
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "finanse.raport__marża_operacyjna": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Marża operacyjna"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Marża operacyjna": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_1_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 1.2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 1.2": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__dynamika_przychodów_r_r": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Dynamika przychodów r/r"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Dynamika przychodów r/r": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__dynamika_ebit_r_r": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Dynamika EBIT r/r"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Dynamika EBIT r/r": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__przejście_do_straty": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Przejście do straty"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Przejście do straty": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__zysk_dodatni_i_cfo_ujemne": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Zysk dodatni i CFO ujemne"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Zysk dodatni i CFO ujemne": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__odsetek_rentownych_spółek": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Odsetek rentownych spółek"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Odsetek rentownych spółek": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_1_4": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 1.4"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 1.4": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__marża_netto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Marża netto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Marża netto": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__spółki_z_danymi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Spółki z danymi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Spółki z danymi": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_1_3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 1.3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 1.3": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__odsetek_dodatniego_cfo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Odsetek dodatniego CFO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Odsetek dodatniego CFO": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_1_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 1.1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 1.1": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__roe": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – ROE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ROE": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_1_5": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 1.5"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 1.5": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kontekst_raportu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Kontekst raportu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kontekst raportu": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.profil__zysk_netto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Profil – Zysk netto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Zysk netto": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.profil__kapitał_własny": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Profil – Kapitał własny"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kapitał własny": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.profil__przychody": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Profil – Przychody"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Przychody": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.profil__ebit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Profil – EBIT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "EBIT": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_2_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 2.1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 2.1": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.profil__cfo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Profil – CFO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CFO": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.profil__wartość_struktury_bilansu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Profil – Wartość struktury bilansu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Wartość struktury bilansu": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.profil__wartość_pozycji": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Profil – Wartość pozycji"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Wartość pozycji": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.profil__zmiana_pozycji_r_r": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Profil – Zmiana pozycji r/r"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Zmiana pozycji r/r": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.profil__udział_w_bazie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Profil – Udział w bazie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Udział w bazie": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_2_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 2.2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 2.2": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_2_4": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 2.4"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 2.4": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kontekst_profilu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Kontekst profilu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kontekst raportu": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_2_5": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 2.5"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 2.5": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_2_3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 2.3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 2.3": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_3_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 3.1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 3.1": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__przychody": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Przychody"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Przychody": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__ebit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – EBIT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "EBIT": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__zysk_netto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Zysk netto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Zysk netto": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__dynamika_zysku_netto_r_r": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Dynamika zysku netto r/r"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Dynamika zysku netto r/r": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__marża_ebitda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Marża EBITDA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Marża EBITDA": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_3_5": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 3.5"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 3.5": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_3_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 3.2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 3.2": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_3_4": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 3.4"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 3.4": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_3_3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 3.3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 3.3": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.wartość_mostu_ebit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Wartość mostu EBIT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Wartość mostu EBIT": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__cfo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – CFO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CFO": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__cfi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – CFI"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CFI": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__cff": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – CFF"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CFF": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__nakłady_inwestycyjne_capex": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Nakłady inwestycyjne (CAPEX)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Nakłady inwestycyjne (CAPEX)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__fcf": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – FCF"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "FCF": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__cash_conversion_ratio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Cash Conversion Ratio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cash Conversion Ratio": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_4_5": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 4.5"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 4.5": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_4_4": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 4.4"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 4.4": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_4_3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 4.3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 4.3": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__intensywność_inwestycji": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Intensywność inwestycji"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Intensywność inwestycji": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_4_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 4.1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 4.1": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_4_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 4.2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 4.2": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__marża_przepływów_operacyjnych": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Marża przepływów operacyjnych"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Marża przepływów operacyjnych": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_5_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 5.1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 5.1": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_5_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 5.2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 5.2": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_5_5": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 5.5"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 5.5": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_5_3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 5.3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 5.3": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_5_4": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 5.4"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 5.4": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__aktywa_obrotowe": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Aktywa obrotowe"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Aktywa obrotowe": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__zobowiązania_krótkoterminowe": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Zobowiązania krótkoterminowe"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Zobowiązania krótkoterminowe": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__kapitał_obrotowy_netto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Kapitał obrotowy netto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kapitał obrotowy netto": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__current_ratio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Current Ratio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Current Ratio": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__quick_ratio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Quick Ratio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Quick Ratio": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__dso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – DSO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "DSO": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__dio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – DIO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "DIO": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__dpo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – DPO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "DPO": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__ccc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – CCC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CCC": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__cash_ratio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Cash Ratio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cash Ratio": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__roa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – ROA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ROA": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_6_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 6.1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 6.1": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_6_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 6.2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 6.2": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_6_5": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 6.5"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 6.5": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__ogólne_zadłużenie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Ogólne zadłużenie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Ogólne zadłużenie": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_6_3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 6.3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 6.3": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__rotacja_aktywów": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Rotacja aktywów"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rotacja aktywów": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__mnożnik_kapitałowy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Mnożnik kapitałowy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Mnożnik kapitałowy": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__roe_duponta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – ROE DuPonta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ROE DuPonta": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__debt_to_equity": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Debt to Equity"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Debt to Equity": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__dług_netto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Dług netto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Dług netto": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__net_debt___ebitda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Net Debt / EBITDA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Net Debt / EBITDA": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__pokrycie_odsetek": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Pokrycie odsetek"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Pokrycie odsetek": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__kapitał_własny": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Kapitał własny"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kapitał własny": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__zobowiązania": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Zobowiązania"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Zobowiązania": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__udział_kapitału_własnego": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Udział kapitału własnego"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Udział kapitału własnego": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_6_4": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 6.4"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 6.4": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.benchmark__wzrost_na_wykresie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Benchmark – wzrost na wykresie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Benchmark – wzrost na wykresie": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.benchmark__marża_na_wykresie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Benchmark – marża na wykresie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Benchmark – marża na wykresie": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_7_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 7.1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 7.1": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_7_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 7.2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 7.2": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__mediana_branży__marża_ebit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Mediana branży – marża EBIT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Mediana branży – marża EBIT": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_7_5": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 7.5"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 7.5": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_7_3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 7.3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 7.3": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_7_4": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 7.4"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 7.4": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__pozycja_w_branży__marża_ebit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Pozycja w branży – marża EBIT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Pozycja w branży – marża EBIT": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.reakcja_według_horyzontu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Reakcja według horyzontu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Reakcja według horyzontu": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__pokrycie_przychodów": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Pokrycie przychodów"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Pokrycie przychodów": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_9_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 9.1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 9.1": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__pokrycie_capex": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Pokrycie CAPEX"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Pokrycie CAPEX": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.raport__pokrycie_cfo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Raport – Pokrycie CFO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Pokrycie CFO": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.liczba_pozycji": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Liczba pozycji"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Liczba pozycji": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.pokrycie__liczba_spółek": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Pokrycie – liczba spółek"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Pokrycie – liczba spółek": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_9_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 9.2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 9.2": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kontrola_w_okresie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "Kontrola w okresie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "W okresie": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_9_3": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 9.3"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 9.3": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "finanse.kpi_opis_9_4": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Finanse",
+			          "ConceptualProperty": "KPI opis 9.4"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI opis 9.4": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "okres_raportowy.perspektywa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Okres raportowy",
+			          "ConceptualProperty": "Perspektywa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Perspektywa": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "okres_raportowy.data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Okres raportowy",
+			          "ConceptualProperty": "Data"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Data": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "spółki.nazwa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Spółki",
+			          "ConceptualProperty": "Nazwa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Nazwa": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "spółki.isin": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Spółki",
+			          "ConceptualProperty": "ISIN"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ISIN": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "spółki.branża": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Spółki",
+			          "ConceptualProperty": "Branża"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Branża": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "waluta_raportowa.waluta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Waluta raportowa",
+			          "ConceptualProperty": "Waluta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Waluta": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "daty.data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Daty",
+			          "ConceptualProperty": "Data"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Data": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "daty.okres_fiskalny": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Daty",
+			          "ConceptualProperty": "Okres fiskalny"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Okres fiskalny": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "struktura_bilansu.strona": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Struktura bilansu",
+			          "ConceptualProperty": "Strona"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Strona": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "struktura_bilansu.pozycja": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Struktura bilansu",
+			          "ConceptualProperty": "Pozycja"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Pozycja": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "pozycje_sprawozdania.pozycja": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Pozycje sprawozdania",
+			          "ConceptualProperty": "Pozycja"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Pozycja": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "składniki_mostu_ebit.pozycja": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Składniki mostu EBIT",
+			          "ConceptualProperty": "Pozycja"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Pozycja": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "publikacje.publication_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Publikacje",
+			          "ConceptualProperty": "publication_date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Data publikacji": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "publikacje.fiscal_year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Publikacje",
+			          "ConceptualProperty": "fiscal_year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rok obrotowy": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "publikacje.fiscal_quarter": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Publikacje",
+			          "ConceptualProperty": "fiscal_quarter"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kwartał": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "publikacje.zmiana_kursu_po_1_sesjach": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Publikacje",
+			          "ConceptualProperty": "Zmiana kursu po 1 sesjach"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "1 sesja": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "publikacje.zmiana_kursu_po_5_sesjach": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Publikacje",
+			          "ConceptualProperty": "Zmiana kursu po 5 sesjach"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "5 sesji": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "publikacje.zmiana_kursu_po_20_sesjach": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Publikacje",
+			          "ConceptualProperty": "Zmiana kursu po 20 sesjach"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "20 sesji": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "publikacje.p_e_na_publikacji_rocznej": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Publikacje",
+			          "ConceptualProperty": "P/E na publikacji rocznej"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "P/E na publikacji rocznej": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "publikacje.p_bv_na_publikacji_rocznej": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Publikacje",
+			          "ConceptualProperty": "P/BV na publikacji rocznej"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "P/BV na publikacji rocznej": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "horyzont_sesji.horyzont": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Horyzont sesji",
+			          "ConceptualProperty": "Horyzont"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Horyzont": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "notowania.kurs_zamknięcia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Notowania",
+			          "ConceptualProperty": "Kurs zamknięcia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kurs zamknięcia": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "notowania.zmiana_kursu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Notowania",
+			          "ConceptualProperty": "Zmiana kursu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Zmiana kursu": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "pochodzenie.metoda_analityczna": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Pochodzenie",
+			          "ConceptualProperty": "Metoda analityczna"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Metoda analityczna": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "pokrycie_miar.miara": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Pokrycie miar",
+			          "ConceptualProperty": "Miara"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Miara": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "pokrycie_miar.perspektywa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Pokrycie miar",
+			          "ConceptualProperty": "Perspektywa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Perspektywa": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "kontrola_danych.isin": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Kontrola danych",
+			          "ConceptualProperty": "ISIN"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ISIN": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "kontrola_danych.data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Kontrola danych",
+			          "ConceptualProperty": "Data"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Data": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "kontrola_danych.status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Kontrola danych",
+			          "ConceptualProperty": "Status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Status": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "kontrola_danych.metoda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Kontrola danych",
+			          "ConceptualProperty": "Metoda"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Identyfikator raportu": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "kontrola_danych.url_źródła": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Kontrola danych",
+			          "ConceptualProperty": "URL źródła"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "URL źródła": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json

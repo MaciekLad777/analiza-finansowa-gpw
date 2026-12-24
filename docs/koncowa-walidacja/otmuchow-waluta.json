@@ -1,0 +1,66 @@
+{
+  "oam": "OAM:6D65F8E1E5536426C125899F006D0480",
+  "gpw": "GPW:415366",
+  "checks": [
+    {
+      "metric": "revenue",
+      "currency": "PLN",
+      "oam": 258474000.0,
+      "gpw_candidates": [
+        252229000.0,
+        258474000.0
+      ],
+      "matching_value": 258474000.0
+    },
+    {
+      "metric": "operating_income",
+      "currency": "PLN",
+      "oam": -1999000.0,
+      "gpw_candidates": [
+        -4535000.0,
+        -1999000.0
+      ],
+      "matching_value": -1999000.0
+    },
+    {
+      "metric": "net_income",
+      "currency": "PLN",
+      "oam": -6305000.0,
+      "gpw_candidates": [
+        -9281000.0,
+        -6305000.0
+      ],
+      "matching_value": -6305000.0
+    },
+    {
+      "metric": "operating_cash_flow",
+      "currency": "PLN",
+      "oam": 16220000.0,
+      "gpw_candidates": [
+        16560000.0,
+        16220000.0
+      ],
+      "matching_value": 16220000.0
+    },
+    {
+      "metric": "assets",
+      "currency": "PLN",
+      "oam": 190718000.0,
+      "gpw_candidates": [
+        191644000.0,
+        190718000.0
+      ],
+      "matching_value": 190718000.0
+    },
+    {
+      "metric": "equity",
+      "currency": "PLN",
+      "oam": 102764000.0,
+      "gpw_candidates": [
+        95209000.0,
+        102764000.0
+      ],
+      "matching_value": 102764000.0
+    }
+  ]
+}

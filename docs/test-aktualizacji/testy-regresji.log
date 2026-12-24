@@ -1,0 +1,53 @@
+test_declared_comma_decimal_and_verified_form_grouping (test_rules.FinancialRules.test_declared_comma_decimal_and_verified_form_grouping) ... ok
+
+test_explicit_million_header_overrides_thousand_form (test_rules.FinancialRules.test_explicit_million_header_overrides_thousand_form) ... ok
+
+test_h1_period_inferred_from_balance_dates (test_rules.FinancialRules.test_h1_period_inferred_from_balance_dates) ... ok
+
+test_numeric_locale_and_nonadditive_metrics (test_rules.FinancialRules.test_numeric_locale_and_nonadditive_metrics) ... ok
+
+test_scale_migration_is_idempotent (test_rules.FinancialRules.test_scale_migration_is_idempotent) ... ok
+
+test_standalone_group_is_not_combined (test_rules.FinancialRules.test_standalone_group_is_not_combined) ... ok
+
+test_verified_filing_unit_override_is_specific (test_rules.FinancialRules.test_verified_filing_unit_override_is_specific) ... ok
+
+test_verified_xbrl_scale_preserves_other_units (test_rules.FinancialRules.test_verified_xbrl_scale_preserves_other_units) ... ok
+
+test_verified_yoy_formats_and_mixed_currencies (test_rules.FinancialRules.test_verified_yoy_formats_and_mixed_currencies) ... ok
+
+test_zero_prices_are_missing (test_rules.FinancialRules.test_zero_prices_are_missing) ... ok
+
+Brak pliku XLS dla 2026-12-22
+
+Brak pliku XLS dla 2026-12-21
+
+Brak pliku XLS dla 2026-12-18
+
+Brak pliku XLS dla 2026-12-17
+
+Brak pliku XLS dla 2026-12-16
+
+test_entire_week_without_session_files_is_a_failed_update (test_update.IncrementalUpdateTests.test_entire_week_without_session_files_is_a_failed_update) ... ok
+
+OAM QSr: network failure
+
+test_network_failure_stops_strict_oam_discovery_and_is_logged (test_update.IncrementalUpdateTests.test_network_failure_stops_strict_oam_discovery_and_is_logged) ... ok
+
+Sesja 2026-12-22: network failure
+
+test_network_failure_stops_strict_quote_update (test_update.IncrementalUpdateTests.test_network_failure_stops_strict_quote_update) ... ok
+
+test_publication_replay_does_not_duplicate_catalogue_entry (test_update.IncrementalUpdateTests.test_publication_replay_does_not_duplicate_catalogue_entry) ... ok
+
+test_quote_replay_is_idempotent_and_official_source_has_priority (test_update.IncrementalUpdateTests.test_quote_replay_is_idempotent_and_official_source_has_priority) ... ok
+
+
+
+----------------------------------------------------------------------
+
+Ran 15 tests in 0.078s
+
+
+
+OK

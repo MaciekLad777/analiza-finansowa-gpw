@@ -1,0 +1,48 @@
+table 'Kontrola danych'
+	lineageTag: dcf38a96-48f0-49a0-8db5-8097d63b1711
+
+	column ISIN
+		dataType: string
+		lineageTag: f1b89271-415e-4264-8cb3-2a2b41283f40
+		summarizeBy: none
+		sourceColumn: ISIN
+
+	column Data
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 24d59692-0023-4f2a-bb3b-46aa58f687f3
+		summarizeBy: none
+		sourceColumn: Data
+
+	column Status
+		dataType: string
+		lineageTag: d4159851-dc56-4f48-adea-13d9d74e8b9e
+		summarizeBy: none
+		sourceColumn: Status
+
+	column Metoda
+		dataType: string
+		lineageTag: 46fcd763-121c-47b5-a8e0-d952ead0344b
+		summarizeBy: none
+		sourceColumn: Metoda
+
+	column 'URL źródła'
+		dataType: string
+		lineageTag: aa2bb144-b0aa-4648-b13e-3220a8236981
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: URL źródła
+
+	partition 'Kontrola danych' = m
+		mode: import
+		source =
+				let
+				    Source = Table.PromoteHeaders(Csv.Document(File.Contents(#"Folder danych" & "/bilans_kontrola_analityczna.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv])),
+				    Reports = Table.SelectColumns(Table.PromoteHeaders(Csv.Document(File.Contents(#"Folder danych" & "/raporty.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv])),{"id","url"}),
+				    Selected = Table.SelectColumns(Source,{"isin","period_end","status","filings"}),
+				    Key = Table.AddColumn(Selected,"Key", each Text.Split([filings],"|"){0}, type text),
+				    Joined = Table.NestedJoin(Key,{"Key"},Reports,{"id"},"Raport",JoinKind.LeftOuter),
+				    Expanded = Table.ExpandTableColumn(Joined,"Raport",{"url"},{"URL źródła"}),
+				    Renamed = Table.RenameColumns(Table.RemoveColumns(Expanded,{"Key"}),{{"isin","ISIN"},{"period_end","Data"},{"status","Status"},{"filings","Metoda"}}),
+				    Typed = Table.TransformColumnTypes(Renamed,{{"Data",type date}},"en-US")
+				in Typed

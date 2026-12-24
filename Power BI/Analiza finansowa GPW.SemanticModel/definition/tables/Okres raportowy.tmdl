@@ -1,0 +1,25 @@
+table 'Okres raportowy'
+	lineageTag: b9d66a02-1882-48d2-8d7c-f22e3e6e9863
+
+	column Data
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 5d5e676e-834b-4dee-ba2c-eceda23c85a3
+		summarizeBy: none
+		sourceColumn: Data
+
+	column Perspektywa
+		dataType: string
+		lineageTag: 9ecebfce-a507-4758-8de2-ce1d17333e29
+		summarizeBy: none
+		sourceColumn: Perspektywa
+
+	partition 'Okres raportowy' = m
+		mode: import
+		source =
+				let
+				    Source = Table.PromoteHeaders(Csv.Document(File.Contents(#"Folder danych" & "/analiza_finansowa.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv])),
+				    Selected = Table.Distinct(Table.SelectColumns(Source, {"period_end", "perspective"})),
+				    Typed = Table.TransformColumnTypes(Selected, {{"period_end", type date}, {"perspective", type text}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"period_end","Data"},{"perspective","Perspektywa"}})
+				in Renamed

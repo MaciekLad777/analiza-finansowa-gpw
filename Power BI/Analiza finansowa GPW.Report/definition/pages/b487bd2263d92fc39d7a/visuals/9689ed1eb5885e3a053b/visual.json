@@ -1,0 +1,365 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "9689ed1eb5885e3a053b",
+  "position": {
+    "x": 32,
+    "y": 678,
+    "z": 67832,
+    "width": 1856,
+    "height": 355,
+    "tabOrder": 67832
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 1
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Macierz porównawcza wybranej branży'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 10,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Spółki"
+                    }
+                  },
+                  "Property": "Nazwa"
+                }
+              },
+              "queryRef": "Spółki.Nazwa",
+              "nativeQueryRef": "Nazwa",
+              "displayName": "Nazwa"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Spółki"
+                    }
+                  },
+                  "Property": "ISIN"
+                }
+              },
+              "queryRef": "Spółki.ISIN",
+              "nativeQueryRef": "ISIN",
+              "displayName": "ISIN"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Spółki"
+                    }
+                  },
+                  "Property": "Branża"
+                }
+              },
+              "queryRef": "Spółki.Branża",
+              "nativeQueryRef": "Branża",
+              "displayName": "Branża"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – Przychody"
+                }
+              },
+              "queryRef": "Finanse.Raport – Przychody",
+              "nativeQueryRef": "Raport – Przychody",
+              "displayName": "Przychody"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – Marża operacyjna"
+                }
+              },
+              "queryRef": "Finanse.Raport – Marża operacyjna",
+              "nativeQueryRef": "Raport – Marża operacyjna",
+              "displayName": "Marża operacyjna"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – Mediana branży – marża EBIT"
+                }
+              },
+              "queryRef": "Finanse.Raport – Mediana branży – marża EBIT",
+              "nativeQueryRef": "Raport – Mediana branży – marża EBIT",
+              "displayName": "Mediana EBIT (branża)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – Pozycja w branży – marża EBIT"
+                }
+              },
+              "queryRef": "Finanse.Raport – Pozycja w branży – marża EBIT",
+              "nativeQueryRef": "Raport – Pozycja w branży – marża EBIT",
+              "displayName": "Pozycja EBIT"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – ROE"
+                }
+              },
+              "queryRef": "Finanse.Raport – ROE",
+              "nativeQueryRef": "Raport – ROE",
+              "displayName": "ROE"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – Current Ratio"
+                }
+              },
+              "queryRef": "Finanse.Raport – Current Ratio",
+              "nativeQueryRef": "Raport – Current Ratio",
+              "displayName": "Current Ratio"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – Ogólne zadłużenie"
+                }
+              },
+              "queryRef": "Finanse.Raport – Ogólne zadłużenie",
+              "nativeQueryRef": "Raport – Ogólne zadłużenie",
+              "displayName": "Zadłużenie"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – Cash Conversion Ratio"
+                }
+              },
+              "queryRef": "Finanse.Raport – Cash Conversion Ratio",
+              "nativeQueryRef": "Raport – Cash Conversion Ratio",
+              "displayName": "Konwersja gotówki"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "autoSizeColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "label": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Agregat'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

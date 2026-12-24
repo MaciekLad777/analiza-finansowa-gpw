@@ -1,0 +1,93 @@
+[
+  {
+    "symbol": "FERRO",
+    "isin": "PLFERRO00016",
+    "period_end": "2023-12-31",
+    "source": "https://moam.knf.gov.pl/moam.nsf/0/ED27864D0A6964DCC1258AED005A8380",
+    "tolerance_pln": 0.01,
+    "values": {
+      "revenue": 803219000,
+      "operating_income": 100126000,
+      "net_income": 67381000,
+      "assets": 768897000,
+      "equity": 455937000
+    }
+  },
+  {
+    "symbol": "NPL Nova",
+    "isin": "PLPRGNK00017",
+    "period_end": "2023-12-31",
+    "source": "https://moam.knf.gov.pl/moam.nsf/0/DEC37CEBF7624F02C1258AEF005D7A4C",
+    "tolerance_pln": 0.01,
+    "values": {
+      "revenue": 4189910.06,
+      "operating_income": -783001.15,
+      "net_income": -1130608.85,
+      "assets": 73484658.96,
+      "equity": 22444826.69
+    }
+  },
+  {
+    "symbol": "KGHM",
+    "isin": "PLKGHM000017",
+    "period_end": "2023-12-31",
+    "source": "https://kghm.com/sites/default/files/2024-04/Skonsolidowane%20sprawozdanie%20finansowe%20KGHM%20SRR_2023.pdf",
+    "tolerance_pln": 500000,
+    "values": {
+      "revenue": 33467000000,
+      "net_income": -3691000000,
+      "assets": 51383000000
+    }
+  },
+  {
+    "symbol": "PGE",
+    "isin": "PLPGER000010",
+    "period_end": "2023-12-31",
+    "source": "https://raportzintegrowany2023.gkpge.pl/dzialalnosc-biznesowa/sprawozdanie-finansowe-i-noty/wybrane-skonsolidowane-dane-finansowe-grupy-kapitalowej-pge/",
+    "tolerance_pln": 500000,
+    "values": {
+      "revenue": 95964000000,
+      "operating_income": -3431000000,
+      "net_income": -4902000000,
+      "assets": 113443000000
+    }
+  },
+  {
+    "symbol": "LPP",
+    "isin": "PLLPP0000011",
+    "period_end": "2023-01-31",
+    "source": "https://www.lpp.com/relacje-inwestorskie/materialy-inwestorskie/informacje-finansowe/",
+    "tolerance_pln": 5000,
+    "values": {
+      "revenue": 15926500000,
+      "assets": 12921040000
+    },
+    "metric_tolerances_pln": {
+      "assets": 50000
+    },
+    "note": "Aktywa: nowsza kolumna porównawcza w raporcie OAM:4119A381F7248D3DC1258AED0003CF70 podaje 12 921,0 mln PLN, czyli dokładność do 0,1 mln PLN."
+  },
+  {
+    "symbol": "PKO BP",
+    "isin": "PLPKO0000016",
+    "period_end": "2023-12-31",
+    "source": "https://raportroczny2023.pkobp.pl/noty_objasniajace/wybrane-dane-finansowe-dotyczace-skonsolidowanego-sprawozdania-finansowego/",
+    "tolerance_pln": 500000,
+    "values": {
+      "net_income": 5505000000,
+      "net_income_parent": 5502000000,
+      "assets": 501516000000
+    }
+  },
+  {
+    "symbol": "Orange Polska",
+    "isin": "PLTLKPL00017",
+    "period_end": "2023-12-31",
+    "source": "https://www.orange.pl/medias/omni/lp/b2c/inne/csr/OrangeRaportPL.pdf#page=6",
+    "tolerance_pln": 5000000,
+    "values": {
+      "revenue": 12970000000,
+      "net_income": 818000000
+    }
+  }
+]

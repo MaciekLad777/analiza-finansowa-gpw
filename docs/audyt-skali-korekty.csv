@@ -1,0 +1,496 @@
+id;isin;symbol;spolka;rok;kwartal;zrodlo;rodzaj;regula;liczba_par_przed
+OAM:DEC37CEBF7624F02C1258AEF005D7A4C;PLPRGNK00017;PRAGMAINK;NPL NOVA SPÓŁKA AKCYJNA;2023;4;https://moam.knf.gov.pl/moam.nsf/0/DEC37CEBF7624F02C1258AEF005D7A4C;Jednostka formularza;('PLN', 1000);6
+OAM:3FB05FF643189A0BC1258AEF005D711B;PLPRGNK00017;PRAGMAINK;NPL NOVA SPÓŁKA AKCYJNA;2023;4;https://moam.knf.gov.pl/moam.nsf/0/3FB05FF643189A0BC1258AEF005D711B;Jednostka formularza;('PLN', 1000);0
+GPW:129844;PL4FNMD00013;DIGITANET;DIGITAL NETWORK SPÓŁKA AKCYJNA;2010;4;https://www.gpw.pl/komunikat?geru_id=129844;Jednostka formularza;('PLN', 1);1
+GPW:130222;PLMSTWS00019;MOSTALWAR;MOSTOSTAL WARSZAWA SPÓŁKA AKCYJNA;2010;4;https://www.gpw.pl/komunikat?geru_id=130222;Jednostka formularza;('PLN', 1);2
+GPW:208992;PLKLSTN00017;MIRACULUM;MIRACULUM SPÓŁKA AKCYJNA;2014;1;https://www.gpw.pl/komunikat?geru_id=208992;Jednostka formularza;('PLN', 1);1
+GPW:284255;PLLVTSF00010;TEXT;TEXT SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=284255;Jednostka formularza;('PLN', 1);4
+GPW:302872;PLPHN0000014;PHN;POLSKI HOLDING NIERUCHOMOŚCI SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=302872;Jednostka formularza;('PLN', 1000000);2
+GPW:371305;PLAMICA00010;AMICA;AMICA SPÓŁKA AKCYJNA;2020;4;https://www.gpw.pl/komunikat?geru_id=371305;Jednostka formularza;('PLN', 1000000);1
+OAM:1C07435A11F4AD00C1258B09005821AA;PLKGHM000017;KGHM;KGHM POLSKA MIEDŹ SPÓŁKA AKCYJNA;2023;4;https://moam.knf.gov.pl/moam.nsf/0/1C07435A11F4AD00C1258B09005821AA;Jednostka formularza;('PLN', 1000000);6
+OAM:8DBFDDDA983D3E97C1258C59005E5099;PLKGHM000017;KGHM;KGHM POLSKA MIEDŹ SPÓŁKA AKCYJNA;2024;4;https://moam.knf.gov.pl/moam.nsf/0/8DBFDDDA983D3E97C1258C59005E5099;Jednostka formularza;('PLN', 1000000);6
+OAM:9AF9C816E04F7BB6C125897A00601198;PLKGHM000017;KGHM;KGHM POLSKA MIEDŹ SPÓŁKA AKCYJNA;2022;4;https://moam.knf.gov.pl/moam.nsf/0/9AF9C816E04F7BB6C125897A00601198;Jednostka formularza;('PLN', 1000000);6
+OAM:F7ABB880CB699AAAC125880E006683CE;PLKGHM000017;KGHM;KGHM POLSKA MIEDŹ SPÓŁKA AKCYJNA;2021;4;https://moam.knf.gov.pl/moam.nsf/0/F7ABB880CB699AAAC125880E006683CE;Jednostka formularza;('PLN', 1000000);4
+OAM:396AD27497E64DF1C1258C6D00733EE0;PLPHN0000014;PHN;POLSKI HOLDING NIERUCHOMOŚCI SPÓŁKA AKCYJNA;2024;4;https://moam.knf.gov.pl/moam.nsf/0/396AD27497E64DF1C1258C6D00733EE0;Jednostka formularza;('PLN', 1000000);6
+OAM:C29C2D90E7797AEBC1258C6D001C8795;PLENERG00022;ENERGA;ENERGA SPÓŁKA AKCYJNA;2024;4;https://moam.knf.gov.pl/moam.nsf/0/C29C2D90E7797AEBC1258C6D001C8795;Jednostka formularza;('PLN', 1000000);6
+OAM:E45F590F1453EEABC1258DE80014FF0C;PLENERG00022;ENERGA;ENERGA SPÓŁKA AKCYJNA;2025;4;https://moam.knf.gov.pl/moam.nsf/0/E45F590F1453EEABC1258DE80014FF0C;Jednostka formularza;('PLN', 1000000);4
+OAM:1FBCD5C7F82A56F1C1258AD90000D033;PLPKO0000016;PKOBP;POWSZECHNA KASA OSZCZĘDNOŚCI BANK POLSKI SPÓŁKA AKCYJNA;2023;4;https://moam.knf.gov.pl/moam.nsf/0/1FBCD5C7F82A56F1C1258AD90000D033;Jednostka formularza;('PLN', 1000000);6
+OAM:72492BD9C40E1782C1258DA200812801;PLPEKAO00016;PEKAO;BANK POLSKA KASA OPIEKI SPÓŁKA AKCYJNA;2025;4;https://moam.knf.gov.pl/moam.nsf/0/72492BD9C40E1782C1258DA200812801;Jednostka formularza;('PLN', 1000000);4
+OAM:C1180630C9995CFFC1258C3E0000F919;PLPEKAO00016;PEKAO;BANK POLSKA KASA OPIEKI SPÓŁKA AKCYJNA;2024;4;https://moam.knf.gov.pl/moam.nsf/0/C1180630C9995CFFC1258C3E0000F919;Jednostka formularza;('PLN', 1000000);5
+OAM:CEAA22F3219832CBC1258832006A613B;PL4FNMD00013;DIGITANET;DIGITAL NETWORK SPÓŁKA AKCYJNA;2021;4;https://moam.knf.gov.pl/moam.nsf/0/CEAA22F3219832CBC1258832006A613B;Jednostka formularza;('PLN', 1);5
+OAM:785D064BABB430BEC1258DE20058B545;PLNNGRP00011;NANOGROUP;NANOGROUP SPÓŁKA AKCYJNA;2025;4;https://moam.knf.gov.pl/moam.nsf/0/785D064BABB430BEC1258DE20058B545;Jednostka formularza;('PLN', 1);4
+OAM:F31623D2CE77DD9BC1258C2200782CC7;PLNNGRP00011;NANOGROUP;NANOGROUP SPÓŁKA AKCYJNA;2024;4;https://moam.knf.gov.pl/moam.nsf/0/F31623D2CE77DD9BC1258C2200782CC7;Jednostka formularza;('PLN', 1);6
+OAM:03BAE303A23E225FC125899F0072ACB3;PLNNGRP00011;NANOGROUP;NANOGROUP SPÓŁKA AKCYJNA;2022;4;https://moam.knf.gov.pl/moam.nsf/0/03BAE303A23E225FC125899F0072ACB3;Jednostka formularza;('PLN', 1);8
+OAM:A98D72130299FB05C1258B0A007708E6;PLNNGRP00011;NANOGROUP;NANOGROUP SPÓŁKA AKCYJNA;2023;4;https://moam.knf.gov.pl/moam.nsf/0/A98D72130299FB05C1258B0A007708E6;Jednostka formularza;('PLN', 1);6
+OAM:6CF2219E05EFC8B4C1258DE90079F1C9;PLECMNG00019;NTCAPITAL;NEW TECH CAPITAL SPÓŁKA AKCYJNA;2025;4;https://moam.knf.gov.pl/moam.nsf/0/6CF2219E05EFC8B4C1258DE90079F1C9;Jednostka formularza;('PLN', 1);6
+OAM:9B714AA2FAB6CA51C1258DEF00748B1C;PLECMNG00019;NTCAPITAL;NEW TECH CAPITAL SPÓŁKA AKCYJNA;2025;4;https://moam.knf.gov.pl/moam.nsf/0/9B714AA2FAB6CA51C1258DEF00748B1C;Jednostka formularza;('PLN', 1);6
+GPW:162633;PLMEXPL00010;MEXPOLSKA;MEX POLSKA SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=162633;Jednostka formularza;('PLN', 1);3
+GPW:227958;PLCOMPR00010;COMPERIA;COMPERIA.PL SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=227958;Jednostka formularza;('PLN', 1);1
+GPW:251969;PL11BTS00015;11BIT;11 BIT STUDIOS SPÓŁKA AKCYJNA;2015;4;https://www.gpw.pl/komunikat?geru_id=251969;Jednostka formularza;('PLN', 1);1
+GPW:280212;PLCOMPR00010;COMPERIA;COMPERIA.PL SPÓŁKA AKCYJNA;2016;4;https://www.gpw.pl/komunikat?geru_id=280212;Jednostka formularza;('PLN', 1);1
+GPW:281720;PLCOMPR00010;COMPERIA;COMPERIA.PL SPÓŁKA AKCYJNA;2016;4;https://www.gpw.pl/komunikat?geru_id=281720;Jednostka formularza;('PLN', 1);1
+GPW:328393;PLNNGRP00011;NANOGROUP;NANOGROUP SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=328393;Jednostka formularza;('PLN', 1);3
+GPW:373313;PLJWWNT00018;JWWINVEST;JWW INVEST SPÓŁKA AKCYJNA;2020;4;https://www.gpw.pl/komunikat?geru_id=373313;Jednostka formularza;('PLN', 1);4
+GPW:38832;PLEURCH00011;EUROCASH;EUROCASH SPÓŁKA AKCYJNA;2006;4;https://www.gpw.pl/komunikat?geru_id=38832;Jednostka formularza;('PLN', 1);3
+GPW:41971;PLEURCH00011;EUROCASH;EUROCASH SPÓŁKA AKCYJNA;2006;4;https://www.gpw.pl/komunikat?geru_id=41971;Jednostka formularza;('PLN', 1);2
+GPW:49941;PLEURCH00011;EUROCASH;EUROCASH SPÓŁKA AKCYJNA;2007;2;https://www.gpw.pl/komunikat?geru_id=49941;Jednostka formularza;('PLN', 1);1
+GPW:395771;PLNNGRP00011;NANOGROUP;NANOGROUP SPÓŁKA AKCYJNA;2021;4;https://www.gpw.pl/komunikat?geru_id=395771;Jednostka formularza;('PLN', 1);5
+GPW:398717;PLNNGRP00011;NANOGROUP;NANOGROUP SPÓŁKA AKCYJNA;2021;4;https://www.gpw.pl/komunikat?geru_id=398717;Jednostka formularza;('PLN', 1);5
+GPW:276948;PLSARE000013;DIGITREE;DIGITREE GROUP SPÓŁKA AKCYJNA;2016;4;https://www.gpw.pl/komunikat?geru_id=276948;Jednostka formularza;('PLN', 1);2
+GPW:302443;PLPZU0000011;PZU;POWSZECHNY ZAKŁAD UBEZPIECZEŃ SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=302443;Jednostka formularza;('PLN', 1000000);1
+GPW:302444;PLPZU0000011;PZU;POWSZECHNY ZAKŁAD UBEZPIECZEŃ SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=302444;Jednostka formularza;('PLN', 1000000);1
+OAM:F7BF758A3F00E4E7C125899F002EEB97;PLELEKT00016;ELEKTROTI;ELEKTROTIM SPÓŁKA AKCYJNA;2022;4;https://moam.knf.gov.pl/moam.nsf/0/F7BF758A3F00E4E7C125899F002EEB97;Jednostka formularza;('PLN', 1);1
+OAM:822FD88B9960C664C1258DE9007A1573;PLECMNG00019;NTCAPITAL;NEW TECH CAPITAL SPÓŁKA AKCYJNA;2025;4;https://moam.knf.gov.pl/moam.nsf/0/822FD88B9960C664C1258DE9007A1573;Jednostka formularza;('PLN', 1);1
+OAM:2E2A0E6EAE060424C1258B0A00231785;PLJWWNT00018;JWWINVEST;JWW INVEST SPÓŁKA AKCYJNA;2023;4;https://moam.knf.gov.pl/moam.nsf/0/2E2A0E6EAE060424C1258B0A00231785;Jednostka formularza;('PLN', 1);1
+OAM:B48835CE56FC0ADEC125899E003186ED;PLJWWNT00018;JWWINVEST;JWW INVEST SPÓŁKA AKCYJNA;2022;4;https://moam.knf.gov.pl/moam.nsf/0/B48835CE56FC0ADEC125899E003186ED;Jednostka formularza;('PLN', 1000);1
+OAM:4119A381F7248D3DC1258AED0003CF70;PLLPP0000011;LPP;LPP SPÓŁKA AKCYJNA;2023;4;https://moam.knf.gov.pl/moam.nsf/0/4119A381F7248D3DC1258AED0003CF70;Jednostka formularza;('PLN', 1000000);1
+OAM:4FEFD69527D32641C1258AED0003D671;PLLPP0000011;LPP;LPP SPÓŁKA AKCYJNA;2023;4;https://moam.knf.gov.pl/moam.nsf/0/4FEFD69527D32641C1258AED0003D671;Jednostka formularza;('PLN', 1000000);1
+OAM:4E95A92B3BC718FDC125899D005B8CE2;PLLPP0000011;LPP;LPP SPÓŁKA AKCYJNA;2022;4;https://moam.knf.gov.pl/moam.nsf/0/4E95A92B3BC718FDC125899D005B8CE2;Jednostka formularza;('PLN', 1000);1
+OAM:EF5F0CEB849D7B6FC125899D005B934E;PLLPP0000011;LPP;LPP SPÓŁKA AKCYJNA;2022;4;https://moam.knf.gov.pl/moam.nsf/0/EF5F0CEB849D7B6FC125899D005B934E;Jednostka formularza;('PLN', 1000);1
+OAM:CB12DC4721C850D3C1258C6D001C93E4;PLENERG00022;ENERGA;ENERGA SPÓŁKA AKCYJNA;2024;4;https://moam.knf.gov.pl/moam.nsf/0/CB12DC4721C850D3C1258C6D001C93E4;Jednostka formularza;('PLN', 1000000);1
+OAM:DEEF913531BD018CC1258C59005E2E91;PLKGHM000017;KGHM;KGHM POLSKA MIEDŹ SPÓŁKA AKCYJNA;2024;4;https://moam.knf.gov.pl/moam.nsf/0/DEEF913531BD018CC1258C59005E2E91;Jednostka formularza;('PLN', 1000000);1
+GPW:252144;PLCOMPR00010;COMPERIA;COMPERIA.PL SPÓŁKA AKCYJNA;2015;4;https://www.gpw.pl/komunikat?geru_id=252144;Jednostka formularza;('PLN', 1);0
+GPW:324946;PLPZU0000011;PZU;POWSZECHNY ZAKŁAD UBEZPIECZEŃ SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=324946;Jednostka formularza;('PLN', 1000000);0
+GPW:324949;PLPZU0000011;PZU;POWSZECHNY ZAKŁAD UBEZPIECZEŃ SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=324949;Jednostka formularza;('PLN', 1000000);0
+GPW:325162;PLPZU0000011;PZU;POWSZECHNY ZAKŁAD UBEZPIECZEŃ SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=325162;Jednostka formularza;('PLN', 1000000);0
+GPW:324947;PLPZU0000011;PZU;POWSZECHNY ZAKŁAD UBEZPIECZEŃ SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=324947;Jednostka formularza;('PLN', 1000000);0
+GPW:325163;PLPZU0000011;PZU;POWSZECHNY ZAKŁAD UBEZPIECZEŃ SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=325163;Jednostka formularza;('PLN', 1000000);0
+OAM:0F6534DCFFF9A4F2C1258833001B1857;PLELEKT00016;ELEKTROTI;ELEKTROTIM SPÓŁKA AKCYJNA;2021;4;https://moam.knf.gov.pl/moam.nsf/0/0F6534DCFFF9A4F2C1258833001B1857;Jednostka formularza;('PLN', 1);0
+OAM:13E60D0E1FBB5056C1258DEF00748EB7;PLECMNG00019;NTCAPITAL;NEW TECH CAPITAL SPÓŁKA AKCYJNA;2025;4;https://moam.knf.gov.pl/moam.nsf/0/13E60D0E1FBB5056C1258DEF00748EB7;Jednostka formularza;('PLN', 1);0
+OAM:50F7E14887D81BA7C1258C7A00231F64;PLJWWNT00018;JWWINVEST;JWW INVEST SPÓŁKA AKCYJNA;2024;4;https://moam.knf.gov.pl/moam.nsf/0/50F7E14887D81BA7C1258C7A00231F64;Jednostka formularza;('PLN', 1);0
+OAM:3FAAAEDEEFA62827C1258B0900584A2D;PLKGHM000017;KGHM;KGHM POLSKA MIEDŹ SPÓŁKA AKCYJNA;2023;4;https://moam.knf.gov.pl/moam.nsf/0/3FAAAEDEEFA62827C1258B0900584A2D;Jednostka formularza;('PLN', 1000000);0
+OAM:78E3391835A2582AC1258C610015F06B;PLLPP0000011;LPP;LPP SPÓŁKA AKCYJNA;2024;4;https://moam.knf.gov.pl/moam.nsf/0/78E3391835A2582AC1258C610015F06B;Jednostka formularza;('PLN', 1000000);0
+OAM:49BE71BBCB3A59B9C1258DE80014F621;PLENERG00022;ENERGA;ENERGA SPÓŁKA AKCYJNA;2025;4;https://moam.knf.gov.pl/moam.nsf/0/49BE71BBCB3A59B9C1258DE80014F621;Jednostka formularza;('PLN', 1000000);0
+OAM:5762D022BA93EF2BC1258C610018C6CE;PLLPP0000011;LPP;LPP SPÓŁKA AKCYJNA;2024;4;https://moam.knf.gov.pl/moam.nsf/0/5762D022BA93EF2BC1258C610018C6CE;Jednostka formularza;('PLN', 1000000);0
+GPW:347750;PLPZU0000011;PZU;POWSZECHNY ZAKŁAD UBEZPIECZEŃ SPÓŁKA AKCYJNA;2019;4;https://www.gpw.pl/komunikat?geru_id=347750;Jednostka formularza;('PLN', 1000000);0
+OAM:12F23A087CB63F50C1258DC500801994;PLLPP0000011;LPP;LPP SPÓŁKA AKCYJNA;2025;4;https://moam.knf.gov.pl/moam.nsf/0/12F23A087CB63F50C1258DC500801994;Jednostka formularza;('PLN', 1000000);0
+OAM:DF2623BCFAAEF760C125897A005D1D81;PLKGHM000017;KGHM;KGHM POLSKA MIEDŹ SPÓŁKA AKCYJNA;2022;4;https://moam.knf.gov.pl/moam.nsf/0/DF2623BCFAAEF760C125897A005D1D81;Jednostka formularza;('PLN', 1000000);0
+OAM:75653A80107FE52AC1258DE600203BC0;PLJWWNT00018;JWWINVEST;JWW INVEST SPÓŁKA AKCYJNA;2025;4;https://moam.knf.gov.pl/moam.nsf/0/75653A80107FE52AC1258DE600203BC0;Jednostka formularza;('PLN', 1);0
+OAM:5DBC9820F5234584C1258DC50082E654;PLLPP0000011;LPP;LPP SPÓŁKA AKCYJNA;2025;4;https://moam.knf.gov.pl/moam.nsf/0/5DBC9820F5234584C1258DC50082E654;Jednostka formularza;('PLN', 1000000);0
+OAM:00FF4AC528C1CEE8C125880E0066714F;PLKGHM000017;KGHM;KGHM POLSKA MIEDŹ SPÓŁKA AKCYJNA;2021;4;https://moam.knf.gov.pl/moam.nsf/0/00FF4AC528C1CEE8C125880E0066714F;Jednostka formularza;('PLN', 1000000);0
+OAM:DEC37CEBF7624F02C1258AEF005D7A4C;PLPRGNK00017;PRAGMAINK;NPL NOVA SPÓŁKA AKCYJNA;2023;4;https://moam.knf.gov.pl/moam.nsf/0/DEC37CEBF7624F02C1258AEF005D7A4C;Skala ESEF;(3, 0);6
+OAM:ED27864D0A6964DCC1258AED005A8380;PLFERRO00016;FERRO;FERRO SPÓŁKA AKCYJNA;2023;4;https://moam.knf.gov.pl/moam.nsf/0/ED27864D0A6964DCC1258AED005A8380;Skala ESEF;(0, 3);6
+OAM:E8DC099E9C583FB1C12589820057D733;PLFERRO00016;FERRO;FERRO SPÓŁKA AKCYJNA;2022;4;https://moam.knf.gov.pl/moam.nsf/0/E8DC099E9C583FB1C12589820057D733;Skala ESEF;(0, 3);6
+OAM:FD2BB03153C31F6BC1258815005D8B8D;PLFERRO00016;FERRO;FERRO SPÓŁKA AKCYJNA;2021;4;https://moam.knf.gov.pl/moam.nsf/0/FD2BB03153C31F6BC1258815005D8B8D;Skala ESEF;(0, 3);4
+OAM:AE7780A2617C9F5EC1258833001B2FD0;PLDELKO00019;DELKO;DELKO SPÓŁKA AKCYJNA;2021;4;https://moam.knf.gov.pl/moam.nsf/0/AE7780A2617C9F5EC1258833001B2FD0;Skala ESEF;(0, 3);6
+OAM:B172424BDC67FF3DC1258B0B0023105B;PLSPRSF00011;SPYROSOFT;SPYROSOFT SPÓŁKA AKCYJNA;2023;4;https://moam.knf.gov.pl/moam.nsf/0/B172424BDC67FF3DC1258B0B0023105B;Skala ESEF;(0, 3);6
+OAM:5E77C168599CF8D2C125881000231CF7;PLAGORA00067;AGORA;AGORA SPÓŁKA AKCYJNA;2021;4;https://moam.knf.gov.pl/moam.nsf/0/5E77C168599CF8D2C125881000231CF7;Skala ESEF;(0, 3);4
+OAM:8FE578C47480EFCBC125880800710A7A;PLATAL000046;ATAL;ATAL SPÓŁKA AKCYJNA;2021;4;https://moam.knf.gov.pl/moam.nsf/0/8FE578C47480EFCBC125880800710A7A;Skala ESEF;(0, 3);6
+GPW:101465;PLDGA0000019;DGA;DGA SPÓŁKA AKCYJNA;2009;3;https://www.gpw.pl/komunikat?geru_id=101465;Separator formularza;kropka;0
+GPW:101875;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2009;3;https://www.gpw.pl/komunikat?geru_id=101875;Separator formularza;kropka;0
+GPW:101886;PLARTPR00012;ARCTIC;ARCTIC PAPER SPÓŁKA AKCYJNA;2009;3;https://www.gpw.pl/komunikat?geru_id=101886;Separator formularza;kropka;0
+GPW:106336;PLPLSEP00013;PEP;POLENERGIA SPÓŁKA AKCYJNA;2009;4;https://www.gpw.pl/komunikat?geru_id=106336;Separator formularza;przecinek;1
+GPW:107167;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2009;;https://www.gpw.pl/komunikat?geru_id=107167;Separator formularza;kropka;0
+GPW:107284;PLARTPR00012;ARCTIC;ARCTIC PAPER SPÓŁKA AKCYJNA;2009;4;https://www.gpw.pl/komunikat?geru_id=107284;Separator formularza;kropka;0
+GPW:108051;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2009;4;https://www.gpw.pl/komunikat?geru_id=108051;Separator formularza;kropka;0
+GPW:108191;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2009;4;https://www.gpw.pl/komunikat?geru_id=108191;Separator formularza;przecinek;1
+GPW:110706;PLARTPR00012;ARCTIC;ARCTIC PAPER SPÓŁKA AKCYJNA;2009;4;https://www.gpw.pl/komunikat?geru_id=110706;Separator formularza;kropka;1
+GPW:110721;PLARTPR00012;ARCTIC;ARCTIC PAPER SPÓŁKA AKCYJNA;2009;4;https://www.gpw.pl/komunikat?geru_id=110721;Separator formularza;kropka;0
+GPW:110804;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2009;4;https://www.gpw.pl/komunikat?geru_id=110804;Separator formularza;kropka;1
+GPW:111050;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2009;4;https://www.gpw.pl/komunikat?geru_id=111050;Separator formularza;kropka;5
+GPW:112050;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2010;;https://www.gpw.pl/komunikat?geru_id=112050;Separator formularza;kropka;0
+GPW:112186;PLARTPR00012;ARCTIC;ARCTIC PAPER SPÓŁKA AKCYJNA;2010;1;https://www.gpw.pl/komunikat?geru_id=112186;Separator formularza;kropka;0
+GPW:112290;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2009;4;https://www.gpw.pl/komunikat?geru_id=112290;Separator formularza;przecinek;1
+GPW:112309;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2010;1;https://www.gpw.pl/komunikat?geru_id=112309;Separator formularza;kropka;0
+GPW:11646;PLAPATR00018;APATOR;APATOR SPÓŁKA AKCYJNA;2005;2;https://www.gpw.pl/komunikat?geru_id=11646;Separator formularza;kropka;0
+GPW:11748;PLAPATR00018;APATOR;APATOR SPÓŁKA AKCYJNA;2005;2;https://www.gpw.pl/komunikat?geru_id=11748;Separator formularza;kropka;0
+GPW:118976;PLZAPUL00057;PULAWY;GRUPA AZOTY ZAKŁADY AZOTOWE PUŁAWY SPÓŁKA AKCYJNA;2010;4;https://www.gpw.pl/komunikat?geru_id=118976;Separator formularza;kropka;0
+GPW:122701;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2010;3;https://www.gpw.pl/komunikat?geru_id=122701;Separator formularza;kropka;0
+GPW:122718;PLZAPUL00057;PULAWY;GRUPA AZOTY ZAKŁADY AZOTOWE PUŁAWY SPÓŁKA AKCYJNA;2010;1;https://www.gpw.pl/komunikat?geru_id=122718;Separator formularza;kropka;0
+GPW:129966;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2010;4;https://www.gpw.pl/komunikat?geru_id=129966;Separator formularza;przecinek;0
+GPW:130167;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2010;4;https://www.gpw.pl/komunikat?geru_id=130167;Separator formularza;kropka;0
+GPW:130281;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2010;4;https://www.gpw.pl/komunikat?geru_id=130281;Separator formularza;kropka;0
+GPW:130294;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2010;4;https://www.gpw.pl/komunikat?geru_id=130294;Separator formularza;kropka;0
+GPW:131514;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2010;4;https://www.gpw.pl/komunikat?geru_id=131514;Separator formularza;kropka;0
+GPW:133054;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2010;4;https://www.gpw.pl/komunikat?geru_id=133054;Separator formularza;kropka;0
+GPW:133635;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2011;1;https://www.gpw.pl/komunikat?geru_id=133635;Separator formularza;kropka;0
+GPW:133800;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2011;1;https://www.gpw.pl/komunikat?geru_id=133800;Separator formularza;kropka;0
+GPW:134112;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2011;1;https://www.gpw.pl/komunikat?geru_id=134112;Separator formularza;kropka;0
+GPW:134265;PLZAPUL00057;PULAWY;GRUPA AZOTY ZAKŁADY AZOTOWE PUŁAWY SPÓŁKA AKCYJNA;2010;3;https://www.gpw.pl/komunikat?geru_id=134265;Separator formularza;kropka;0
+GPW:134318;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2011;1;https://www.gpw.pl/komunikat?geru_id=134318;Separator formularza;kropka;0
+GPW:134384;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2011;1;https://www.gpw.pl/komunikat?geru_id=134384;Separator formularza;kropka;0
+GPW:134428;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2011;1;https://www.gpw.pl/komunikat?geru_id=134428;Separator formularza;kropka;0
+GPW:134511;PLLBT0000013;LIBET;LIBET SPÓŁKA AKCYJNA;2011;1;https://www.gpw.pl/komunikat?geru_id=134511;Separator formularza;kropka;0
+GPW:141664;PLZAPUL00057;PULAWY;GRUPA AZOTY ZAKŁADY AZOTOWE PUŁAWY SPÓŁKA AKCYJNA;2010;4;https://www.gpw.pl/komunikat?geru_id=141664;Separator formularza;kropka;0
+GPW:145385;PLZAPUL00057;PULAWY;GRUPA AZOTY ZAKŁADY AZOTOWE PUŁAWY SPÓŁKA AKCYJNA;2010;4;https://www.gpw.pl/komunikat?geru_id=145385;Separator formularza;kropka;0
+GPW:145752;PLZAPUL00057;PULAWY;GRUPA AZOTY ZAKŁADY AZOTOWE PUŁAWY SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=145752;Separator formularza;kropka;0
+GPW:145775;PLZAPUL00057;PULAWY;GRUPA AZOTY ZAKŁADY AZOTOWE PUŁAWY SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=145775;Separator formularza;kropka;0
+GPW:146243;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2011;3;https://www.gpw.pl/komunikat?geru_id=146243;Separator formularza;kropka;0
+GPW:146502;PLTSGS000019;TESGAS;TESGAS SPÓŁKA AKCYJNA;2011;3;https://www.gpw.pl/komunikat?geru_id=146502;Separator formularza;kropka;0
+GPW:146520;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2011;3;https://www.gpw.pl/komunikat?geru_id=146520;Separator formularza;kropka;0
+GPW:146590;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2011;3;https://www.gpw.pl/komunikat?geru_id=146590;Separator formularza;kropka;0
+GPW:146604;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2011;;https://www.gpw.pl/komunikat?geru_id=146604;Separator formularza;kropka;0
+GPW:146710;PLZAPUL00057;PULAWY;GRUPA AZOTY ZAKŁADY AZOTOWE PUŁAWY SPÓŁKA AKCYJNA;2011;1;https://www.gpw.pl/komunikat?geru_id=146710;Separator formularza;kropka;0
+GPW:153418;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2011;;https://www.gpw.pl/komunikat?geru_id=153418;Separator formularza;kropka;0
+GPW:153566;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=153566;Separator formularza;kropka;0
+GPW:153896;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=153896;Separator formularza;kropka;1
+GPW:15426;PLAPATR00018;APATOR;APATOR SPÓŁKA AKCYJNA;2005;3;https://www.gpw.pl/komunikat?geru_id=15426;Separator formularza;kropka;0
+GPW:154303;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=154303;Separator formularza;kropka;0
+GPW:154311;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=154311;Separator formularza;kropka;0
+GPW:154826;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=154826;Separator formularza;kropka;0
+GPW:154838;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=154838;Separator formularza;kropka;0
+GPW:154862;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=154862;Separator formularza;kropka;2
+GPW:155077;PLTSGS000019;TESGAS;TESGAS SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=155077;Separator formularza;kropka;2
+GPW:155084;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=155084;Separator formularza;kropka;0
+GPW:158009;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=158009;Separator formularza;kropka;1
+GPW:158057;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=158057;Separator formularza;kropka;0
+GPW:158072;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=158072;Separator formularza;kropka;1
+GPW:158105;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=158105;Separator formularza;kropka;0
+GPW:158123;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=158123;Separator formularza;kropka;0
+GPW:158140;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=158140;Separator formularza;kropka;0
+GPW:158380;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2012;1;https://www.gpw.pl/komunikat?geru_id=158380;Separator formularza;kropka;0
+GPW:159081;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2012;1;https://www.gpw.pl/komunikat?geru_id=159081;Separator formularza;kropka;0
+GPW:159177;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2012;1;https://www.gpw.pl/komunikat?geru_id=159177;Separator formularza;kropka;0
+GPW:159217;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2012;1;https://www.gpw.pl/komunikat?geru_id=159217;Separator formularza;kropka;0
+GPW:159235;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2012;1;https://www.gpw.pl/komunikat?geru_id=159235;Separator formularza;kropka;0
+GPW:159363;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2012;1;https://www.gpw.pl/komunikat?geru_id=159363;Separator formularza;kropka;0
+GPW:159401;PLZAPUL00057;PULAWY;GRUPA AZOTY ZAKŁADY AZOTOWE PUŁAWY SPÓŁKA AKCYJNA;2011;3;https://www.gpw.pl/komunikat?geru_id=159401;Separator formularza;kropka;0
+GPW:159444;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2012;1;https://www.gpw.pl/komunikat?geru_id=159444;Separator formularza;kropka;0
+GPW:166819;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2012;2;https://www.gpw.pl/komunikat?geru_id=166819;Separator formularza;kropka;0
+GPW:166840;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2012;2;https://www.gpw.pl/komunikat?geru_id=166840;Separator formularza;kropka;0
+GPW:166929;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2012;2;https://www.gpw.pl/komunikat?geru_id=166929;Separator formularza;kropka;0
+GPW:167164;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2012;2;https://www.gpw.pl/komunikat?geru_id=167164;Separator formularza;kropka;0
+GPW:167244;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2012;2;https://www.gpw.pl/komunikat?geru_id=167244;Separator formularza;kropka;0
+GPW:168267;PLZAPUL00057;PULAWY;GRUPA AZOTY ZAKŁADY AZOTOWE PUŁAWY SPÓŁKA AKCYJNA;2012;4;https://www.gpw.pl/komunikat?geru_id=168267;Separator formularza;kropka;1
+GPW:168330;PLZAPUL00057;PULAWY;GRUPA AZOTY ZAKŁADY AZOTOWE PUŁAWY SPÓŁKA AKCYJNA;2012;4;https://www.gpw.pl/komunikat?geru_id=168330;Separator formularza;kropka;0
+GPW:171689;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2012;3;https://www.gpw.pl/komunikat?geru_id=171689;Separator formularza;kropka;0
+GPW:171698;PLZAPUL00057;PULAWY;GRUPA AZOTY ZAKŁADY AZOTOWE PUŁAWY SPÓŁKA AKCYJNA;2012;1;https://www.gpw.pl/komunikat?geru_id=171698;Separator formularza;kropka;0
+GPW:171746;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2012;;https://www.gpw.pl/komunikat?geru_id=171746;Separator formularza;kropka;0
+GPW:171791;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2012;3;https://www.gpw.pl/komunikat?geru_id=171791;Separator formularza;kropka;0
+GPW:171901;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2012;3;https://www.gpw.pl/komunikat?geru_id=171901;Separator formularza;kropka;0
+GPW:171965;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2012;3;https://www.gpw.pl/komunikat?geru_id=171965;Separator formularza;kropka;0
+GPW:176184;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2011;4;https://www.gpw.pl/komunikat?geru_id=176184;Separator formularza;kropka;0
+GPW:178662;PLZAPUL00057;PULAWY;GRUPA AZOTY ZAKŁADY AZOTOWE PUŁAWY SPÓŁKA AKCYJNA;2012;2;https://www.gpw.pl/komunikat?geru_id=178662;Separator formularza;kropka;0
+GPW:178785;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2012;4;https://www.gpw.pl/komunikat?geru_id=178785;Separator formularza;kropka;0
+GPW:178890;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2012;;https://www.gpw.pl/komunikat?geru_id=178890;Separator formularza;kropka;0
+GPW:179471;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2012;4;https://www.gpw.pl/komunikat?geru_id=179471;Separator formularza;kropka;0
+GPW:179486;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2012;4;https://www.gpw.pl/komunikat?geru_id=179486;Separator formularza;kropka;0
+GPW:180005;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2012;4;https://www.gpw.pl/komunikat?geru_id=180005;Separator formularza;kropka;0
+GPW:180029;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2012;4;https://www.gpw.pl/komunikat?geru_id=180029;Separator formularza;kropka;0
+GPW:180128;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2012;4;https://www.gpw.pl/komunikat?geru_id=180128;Separator formularza;kropka;0
+GPW:180204;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2012;4;https://www.gpw.pl/komunikat?geru_id=180204;Separator formularza;kropka;0
+GPW:183396;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2012;4;https://www.gpw.pl/komunikat?geru_id=183396;Separator formularza;kropka;0
+GPW:183404;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2012;4;https://www.gpw.pl/komunikat?geru_id=183404;Separator formularza;kropka;0
+GPW:183467;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2012;4;https://www.gpw.pl/komunikat?geru_id=183467;Separator formularza;kropka;0
+GPW:183594;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2012;4;https://www.gpw.pl/komunikat?geru_id=183594;Separator formularza;kropka;0
+GPW:184255;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2013;1;https://www.gpw.pl/komunikat?geru_id=184255;Separator formularza;kropka;0
+GPW:184391;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2013;1;https://www.gpw.pl/komunikat?geru_id=184391;Separator formularza;kropka;0
+GPW:184578;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2013;1;https://www.gpw.pl/komunikat?geru_id=184578;Separator formularza;kropka;0
+GPW:184675;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2013;1;https://www.gpw.pl/komunikat?geru_id=184675;Separator formularza;kropka;0
+GPW:184708;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2013;1;https://www.gpw.pl/komunikat?geru_id=184708;Separator formularza;kropka;0
+GPW:184747;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2013;1;https://www.gpw.pl/komunikat?geru_id=184747;Separator formularza;kropka;0
+GPW:191807;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2013;2;https://www.gpw.pl/komunikat?geru_id=191807;Separator formularza;kropka;0
+GPW:191858;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2013;2;https://www.gpw.pl/komunikat?geru_id=191858;Separator formularza;kropka;0
+GPW:191892;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2013;2;https://www.gpw.pl/komunikat?geru_id=191892;Separator formularza;kropka;0
+GPW:191919;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2013;2;https://www.gpw.pl/komunikat?geru_id=191919;Separator formularza;kropka;0
+GPW:192207;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2013;2;https://www.gpw.pl/komunikat?geru_id=192207;Separator formularza;kropka;0
+GPW:192211;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2013;2;https://www.gpw.pl/komunikat?geru_id=192211;Separator formularza;kropka;0
+GPW:192240;PLNFI0700018;IMPERIO;IMPERIO ALTERNATYWNA SPÓŁKA INWESTYCYJNA SPÓŁKA AKCYJNA;2013;2;https://www.gpw.pl/komunikat?geru_id=192240;Separator formularza;kropka;0
+GPW:196383;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2013;3;https://www.gpw.pl/komunikat?geru_id=196383;Separator formularza;kropka;0
+GPW:196501;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2013;3;https://www.gpw.pl/komunikat?geru_id=196501;Separator formularza;kropka;0
+GPW:196654;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2013;3;https://www.gpw.pl/komunikat?geru_id=196654;Separator formularza;kropka;0
+GPW:196754;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2013;3;https://www.gpw.pl/komunikat?geru_id=196754;Separator formularza;kropka;0
+GPW:196788;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2013;3;https://www.gpw.pl/komunikat?geru_id=196788;Separator formularza;kropka;0
+GPW:197046;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2013;3;https://www.gpw.pl/komunikat?geru_id=197046;Separator formularza;kropka;0
+GPW:19823;PLRELPL00014;RELPOL;RELPOL SPÓŁKA AKCYJNA;2005;4;https://www.gpw.pl/komunikat?geru_id=19823;Separator formularza;kropka;1
+GPW:203050;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2013;4;https://www.gpw.pl/komunikat?geru_id=203050;Separator formularza;kropka;0
+GPW:203063;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2013;4;https://www.gpw.pl/komunikat?geru_id=203063;Separator formularza;kropka;1
+GPW:203160;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2013;4;https://www.gpw.pl/komunikat?geru_id=203160;Separator formularza;kropka;0
+GPW:204310;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2013;4;https://www.gpw.pl/komunikat?geru_id=204310;Separator formularza;kropka;0
+GPW:204322;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2013;4;https://www.gpw.pl/komunikat?geru_id=204322;Separator formularza;kropka;0
+GPW:204374;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;;4;https://www.gpw.pl/komunikat?geru_id=204374;Separator formularza;kropka;0
+GPW:204467;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;;4;https://www.gpw.pl/komunikat?geru_id=204467;Separator formularza;kropka;0
+GPW:204563;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2013;4;https://www.gpw.pl/komunikat?geru_id=204563;Separator formularza;kropka;0
+GPW:204686;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2013;4;https://www.gpw.pl/komunikat?geru_id=204686;Separator formularza;kropka;0
+GPW:206655;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2013;4;https://www.gpw.pl/komunikat?geru_id=206655;Separator formularza;kropka;0
+GPW:206672;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=206672;Separator formularza;kropka;0
+GPW:208601;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2014;1;https://www.gpw.pl/komunikat?geru_id=208601;Separator formularza;kropka;0
+GPW:208608;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2014;1;https://www.gpw.pl/komunikat?geru_id=208608;Separator formularza;kropka;0
+GPW:208712;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2014;1;https://www.gpw.pl/komunikat?geru_id=208712;Separator formularza;kropka;0
+GPW:208819;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2014;1;https://www.gpw.pl/komunikat?geru_id=208819;Separator formularza;kropka;0
+GPW:208908;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2014;1;https://www.gpw.pl/komunikat?geru_id=208908;Separator formularza;kropka;0
+GPW:208960;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2014;;https://www.gpw.pl/komunikat?geru_id=208960;Separator formularza;kropka;0
+GPW:216054;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2014;2;https://www.gpw.pl/komunikat?geru_id=216054;Separator formularza;kropka;0
+GPW:216118;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2014;2;https://www.gpw.pl/komunikat?geru_id=216118;Separator formularza;kropka;0
+GPW:216231;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2014;2;https://www.gpw.pl/komunikat?geru_id=216231;Separator formularza;kropka;0
+GPW:216437;PLCRWTR00022;CZTOREBKA;CZERWONA TOREBKA SPÓŁKA AKCYJNA;2014;2;https://www.gpw.pl/komunikat?geru_id=216437;Separator formularza;kropka;0
+GPW:216514;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2014;2;https://www.gpw.pl/komunikat?geru_id=216514;Separator formularza;kropka;0
+GPW:216562;PLBOWM000019;BOWIM;BOWIM SPÓŁKA AKCYJNA;2014;2;https://www.gpw.pl/komunikat?geru_id=216562;Separator formularza;kropka;0
+GPW:220452;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2014;3;https://www.gpw.pl/komunikat?geru_id=220452;Separator formularza;kropka;0
+GPW:220502;PLINTMS00019;IMS;IMS SPÓŁKA AKCYJNA;2014;3;https://www.gpw.pl/komunikat?geru_id=220502;Separator formularza;kropka;0
+GPW:220526;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2014;3;https://www.gpw.pl/komunikat?geru_id=220526;Separator formularza;kropka;0
+GPW:220573;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2014;3;https://www.gpw.pl/komunikat?geru_id=220573;Separator formularza;kropka;0
+GPW:220866;PLBOWM000019;BOWIM;BOWIM SPÓŁKA AKCYJNA;2014;3;https://www.gpw.pl/komunikat?geru_id=220866;Separator formularza;kropka;0
+GPW:220888;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2014;;https://www.gpw.pl/komunikat?geru_id=220888;Separator formularza;kropka;0
+GPW:221312;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2014;3;https://www.gpw.pl/komunikat?geru_id=221312;Separator formularza;kropka;0
+GPW:226039;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=226039;Separator formularza;kropka;0
+GPW:226107;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=226107;Separator formularza;przecinek;1
+GPW:226447;PLINTMS00019;IMS;IMS SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=226447;Separator formularza;kropka;4
+GPW:227795;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=227795;Separator formularza;kropka;0
+GPW:227879;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=227879;Separator formularza;kropka;0
+GPW:228036;PLMFO0000013;MFO;MFO SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=228036;Separator formularza;kropka;0
+GPW:228273;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=228273;Separator formularza;przecinek;1
+GPW:228301;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=228301;Separator formularza;kropka;0
+GPW:228322;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=228322;Separator formularza;kropka;1
+GPW:22856;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2005;4;https://www.gpw.pl/komunikat?geru_id=22856;Separator formularza;kropka;3
+GPW:22894;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2005;4;https://www.gpw.pl/komunikat?geru_id=22894;Separator formularza;kropka;0
+GPW:229140;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=229140;Separator formularza;kropka;0
+GPW:229155;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=229155;Separator formularza;kropka;0
+GPW:229171;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2014;4;https://www.gpw.pl/komunikat?geru_id=229171;Separator formularza;kropka;0
+GPW:232082;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2015;1;https://www.gpw.pl/komunikat?geru_id=232082;Separator formularza;kropka;0
+GPW:232123;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2015;1;https://www.gpw.pl/komunikat?geru_id=232123;Separator formularza;kropka;0
+GPW:232130;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2015;1;https://www.gpw.pl/komunikat?geru_id=232130;Separator formularza;kropka;0
+GPW:232146;PLZEPAK00012;ZEPAK;ZE PAK SPÓŁKA AKCYJNA;2015;1;https://www.gpw.pl/komunikat?geru_id=232146;Separator formularza;kropka;0
+GPW:232173;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2015;1;https://www.gpw.pl/komunikat?geru_id=232173;Separator formularza;kropka;0
+GPW:232519;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2015;;https://www.gpw.pl/komunikat?geru_id=232519;Separator formularza;kropka;0
+GPW:239229;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2015;2;https://www.gpw.pl/komunikat?geru_id=239229;Separator formularza;kropka;0
+GPW:239230;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2015;2;https://www.gpw.pl/komunikat?geru_id=239230;Separator formularza;kropka;0
+GPW:239298;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2015;2;https://www.gpw.pl/komunikat?geru_id=239298;Separator formularza;kropka;0
+GPW:239477;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2015;2;https://www.gpw.pl/komunikat?geru_id=239477;Separator formularza;kropka;0
+GPW:239542;PLCRWTR00022;CZTOREBKA;CZERWONA TOREBKA SPÓŁKA AKCYJNA;2015;2;https://www.gpw.pl/komunikat?geru_id=239542;Separator formularza;kropka;0
+GPW:239722;PLCRWTR00022;CZTOREBKA;CZERWONA TOREBKA SPÓŁKA AKCYJNA;2015;2;https://www.gpw.pl/komunikat?geru_id=239722;Separator formularza;kropka;0
+GPW:243685;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2015;3;https://www.gpw.pl/komunikat?geru_id=243685;Separator formularza;kropka;0
+GPW:243743;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2015;3;https://www.gpw.pl/komunikat?geru_id=243743;Separator formularza;kropka;0
+GPW:243938;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2015;;https://www.gpw.pl/komunikat?geru_id=243938;Separator formularza;kropka;0
+GPW:244039;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2015;3;https://www.gpw.pl/komunikat?geru_id=244039;Separator formularza;kropka;0
+GPW:249865;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2015;4;https://www.gpw.pl/komunikat?geru_id=249865;Separator formularza;przecinek;0
+GPW:251643;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2015;4;https://www.gpw.pl/komunikat?geru_id=251643;Separator formularza;kropka;0
+GPW:251692;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2015;4;https://www.gpw.pl/komunikat?geru_id=251692;Separator formularza;kropka;0
+GPW:252060;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2015;4;https://www.gpw.pl/komunikat?geru_id=252060;Separator formularza;kropka;0
+GPW:252133;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2015;4;https://www.gpw.pl/komunikat?geru_id=252133;Separator formularza;kropka;0
+GPW:252165;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2015;4;https://www.gpw.pl/komunikat?geru_id=252165;Separator formularza;kropka;0
+GPW:252199;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2015;4;https://www.gpw.pl/komunikat?geru_id=252199;Separator formularza;kropka;0
+GPW:255939;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2016;1;https://www.gpw.pl/komunikat?geru_id=255939;Separator formularza;kropka;0
+GPW:256163;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2016;1;https://www.gpw.pl/komunikat?geru_id=256163;Separator formularza;kropka;0
+GPW:256203;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2016;1;https://www.gpw.pl/komunikat?geru_id=256203;Separator formularza;kropka;0
+GPW:256217;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2016;1;https://www.gpw.pl/komunikat?geru_id=256217;Separator formularza;kropka;0
+GPW:256613;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2016;;https://www.gpw.pl/komunikat?geru_id=256613;Separator formularza;kropka;0
+GPW:256648;PLZEPAK00012;ZEPAK;ZE PAK SPÓŁKA AKCYJNA;2016;1;https://www.gpw.pl/komunikat?geru_id=256648;Separator formularza;kropka;0
+GPW:256705;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2016;;https://www.gpw.pl/komunikat?geru_id=256705;Separator formularza;kropka;0
+GPW:263975;PLZTKMA00017;MANGATA;MANGATA HOLDING SPÓŁKA AKCYJNA;2016;2;https://www.gpw.pl/komunikat?geru_id=263975;Separator formularza;kropka;0
+GPW:264049;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2016;2;https://www.gpw.pl/komunikat?geru_id=264049;Separator formularza;kropka;0
+GPW:264061;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2016;2;https://www.gpw.pl/komunikat?geru_id=264061;Separator formularza;kropka;0
+GPW:264069;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2016;2;https://www.gpw.pl/komunikat?geru_id=264069;Separator formularza;kropka;0
+GPW:264187;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2016;2;https://www.gpw.pl/komunikat?geru_id=264187;Separator formularza;kropka;0
+GPW:268110;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2016;3;https://www.gpw.pl/komunikat?geru_id=268110;Separator formularza;kropka;0
+GPW:268472;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2016;;https://www.gpw.pl/komunikat?geru_id=268472;Separator formularza;kropka;0
+GPW:268496;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2016;3;https://www.gpw.pl/komunikat?geru_id=268496;Separator formularza;kropka;0
+GPW:268681;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2016;;https://www.gpw.pl/komunikat?geru_id=268681;Separator formularza;kropka;0
+GPW:275776;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2016;4;https://www.gpw.pl/komunikat?geru_id=275776;Separator formularza;przecinek;0
+GPW:276819;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2016;4;https://www.gpw.pl/komunikat?geru_id=276819;Separator formularza;kropka;0
+GPW:276886;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2016;4;https://www.gpw.pl/komunikat?geru_id=276886;Separator formularza;kropka;0
+GPW:278035;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2016;4;https://www.gpw.pl/komunikat?geru_id=278035;Separator formularza;kropka;0
+GPW:278062;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2016;4;https://www.gpw.pl/komunikat?geru_id=278062;Separator formularza;kropka;0
+GPW:278076;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2016;4;https://www.gpw.pl/komunikat?geru_id=278076;Separator formularza;kropka;0
+GPW:278582;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2016;4;https://www.gpw.pl/komunikat?geru_id=278582;Separator formularza;kropka;0
+GPW:278636;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2016;4;https://www.gpw.pl/komunikat?geru_id=278636;Separator formularza;kropka;0
+GPW:281165;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2017;1;https://www.gpw.pl/komunikat?geru_id=281165;Separator formularza;kropka;0
+GPW:281347;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2017;;https://www.gpw.pl/komunikat?geru_id=281347;Separator formularza;kropka;0
+GPW:281516;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2017;1;https://www.gpw.pl/komunikat?geru_id=281516;Separator formularza;kropka;0
+GPW:281622;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2017;1;https://www.gpw.pl/komunikat?geru_id=281622;Separator formularza;kropka;0
+GPW:282810;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2017;;https://www.gpw.pl/komunikat?geru_id=282810;Separator formularza;kropka;0
+GPW:288694;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2017;2;https://www.gpw.pl/komunikat?geru_id=288694;Separator formularza;kropka;0
+GPW:289736;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2017;2;https://www.gpw.pl/komunikat?geru_id=289736;Separator formularza;kropka;0
+GPW:290430;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2017;2;https://www.gpw.pl/komunikat?geru_id=290430;Separator formularza;kropka;0
+GPW:290437;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2017;2;https://www.gpw.pl/komunikat?geru_id=290437;Separator formularza;kropka;0
+GPW:290900;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2017;2;https://www.gpw.pl/komunikat?geru_id=290900;Separator formularza;kropka;0
+GPW:294774;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2017;3;https://www.gpw.pl/komunikat?geru_id=294774;Separator formularza;kropka;0
+GPW:295047;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2017;3;https://www.gpw.pl/komunikat?geru_id=295047;Separator formularza;kropka;0
+GPW:295256;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2017;;https://www.gpw.pl/komunikat?geru_id=295256;Separator formularza;kropka;0
+GPW:295630;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2017;3;https://www.gpw.pl/komunikat?geru_id=295630;Separator formularza;kropka;0
+GPW:295815;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2017;3;https://www.gpw.pl/komunikat?geru_id=295815;Separator formularza;kropka;0
+GPW:299502;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2017;3;https://www.gpw.pl/komunikat?geru_id=299502;Separator formularza;kropka;0
+GPW:302008;PLPGER000010;PGE;PGE POLSKA GRUPA ENERGETYCZNA SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=302008;Separator formularza;przecinek;1
+GPW:302804;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=302804;Separator formularza;kropka;0
+GPW:302806;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=302806;Separator formularza;kropka;1
+GPW:302922;PLBUDMX00013;BUDIMEX;BUDIMEX SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=302922;Separator formularza;kropka;1
+GPW:302923;PLBUDMX00013;BUDIMEX;BUDIMEX SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=302923;Separator formularza;kropka;0
+GPW:303034;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=303034;Separator formularza;kropka;0
+GPW:303035;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=303035;Separator formularza;kropka;0
+GPW:303432;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=303432;Separator formularza;kropka;0
+GPW:303435;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=303435;Separator formularza;kropka;0
+GPW:304705;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=304705;Separator formularza;kropka;0
+GPW:304706;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=304706;Separator formularza;kropka;0
+GPW:305781;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=305781;Separator formularza;kropka;0
+GPW:305785;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=305785;Separator formularza;kropka;1
+GPW:305799;PLBUDMX00013;BUDIMEX;BUDIMEX SPÓŁKA AKCYJNA;2018;1;https://www.gpw.pl/komunikat?geru_id=305799;Separator formularza;kropka;0
+GPW:306055;PLGRNKT00019;3RGAMES;3R GAMES SPÓŁKA AKCYJNA;2017;4;https://www.gpw.pl/komunikat?geru_id=306055;Separator formularza;przecinek;1
+GPW:306751;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2018;1;https://www.gpw.pl/komunikat?geru_id=306751;Separator formularza;kropka;0
+GPW:30681;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2006;2;https://www.gpw.pl/komunikat?geru_id=30681;Separator formularza;kropka;2
+GPW:307550;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2018;1;https://www.gpw.pl/komunikat?geru_id=307550;Separator formularza;kropka;0
+GPW:307666;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2018;1;https://www.gpw.pl/komunikat?geru_id=307666;Separator formularza;kropka;0
+GPW:308713;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2018;1;https://www.gpw.pl/komunikat?geru_id=308713;Separator formularza;kropka;0
+GPW:313985;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2018;2;https://www.gpw.pl/komunikat?geru_id=313985;Separator formularza;kropka;0
+GPW:314323;PLBUDMX00013;BUDIMEX;BUDIMEX SPÓŁKA AKCYJNA;2018;2;https://www.gpw.pl/komunikat?geru_id=314323;Separator formularza;kropka;0
+GPW:315067;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2018;2;https://www.gpw.pl/komunikat?geru_id=315067;Separator formularza;kropka;0
+GPW:315441;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2018;2;https://www.gpw.pl/komunikat?geru_id=315441;Separator formularza;kropka;0
+GPW:315443;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2018;1;https://www.gpw.pl/komunikat?geru_id=315443;Separator formularza;kropka;0
+GPW:315494;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2018;2;https://www.gpw.pl/komunikat?geru_id=315494;Separator formularza;kropka;0
+GPW:316421;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2018;2;https://www.gpw.pl/komunikat?geru_id=316421;Separator formularza;kropka;0
+GPW:316439;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2018;2;https://www.gpw.pl/komunikat?geru_id=316439;Separator formularza;kropka;0
+GPW:317829;PLBUDMX00013;BUDIMEX;BUDIMEX SPÓŁKA AKCYJNA;2018;3;https://www.gpw.pl/komunikat?geru_id=317829;Separator formularza;kropka;0
+GPW:318722;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2018;3;https://www.gpw.pl/komunikat?geru_id=318722;Separator formularza;kropka;0
+GPW:318938;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2018;3;https://www.gpw.pl/komunikat?geru_id=318938;Separator formularza;kropka;0
+GPW:319257;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2018;3;https://www.gpw.pl/komunikat?geru_id=319257;Separator formularza;kropka;0
+GPW:319792;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2018;3;https://www.gpw.pl/komunikat?geru_id=319792;Separator formularza;kropka;0
+GPW:319826;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2018;;https://www.gpw.pl/komunikat?geru_id=319826;Separator formularza;kropka;0
+GPW:325390;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=325390;Separator formularza;kropka;0
+GPW:325391;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=325391;Separator formularza;kropka;0
+GPW:325656;PLBUDMX00013;BUDIMEX;BUDIMEX SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=325656;Separator formularza;kropka;1
+GPW:325657;PLBUDMX00013;BUDIMEX;BUDIMEX SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=325657;Separator formularza;kropka;0
+GPW:327708;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=327708;Separator formularza;kropka;0
+GPW:327710;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=327710;Separator formularza;kropka;0
+GPW:328107;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=328107;Separator formularza;kropka;0
+GPW:328108;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=328108;Separator formularza;kropka;0
+GPW:328153;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=328153;Separator formularza;kropka;0
+GPW:328154;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=328154;Separator formularza;kropka;0
+GPW:328411;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=328411;Separator formularza;kropka;0
+GPW:328412;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=328412;Separator formularza;kropka;0
+GPW:328824;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=328824;Separator formularza;kropka;0
+GPW:328828;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2018;4;https://www.gpw.pl/komunikat?geru_id=328828;Separator formularza;kropka;0
+GPW:329139;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2019;1;https://www.gpw.pl/komunikat?geru_id=329139;Separator formularza;kropka;0
+GPW:329622;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2019;1;https://www.gpw.pl/komunikat?geru_id=329622;Separator formularza;kropka;0
+GPW:329642;PLAB00000019;ABPL;AB SPÓŁKA AKCYJNA;2018;3;https://www.gpw.pl/komunikat?geru_id=329642;Separator formularza;kropka;0
+GPW:330057;PLAB00000019;ABPL;AB SPÓŁKA AKCYJNA;2018;3;https://www.gpw.pl/komunikat?geru_id=330057;Separator formularza;kropka;0
+GPW:330258;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2019;1;https://www.gpw.pl/komunikat?geru_id=330258;Separator formularza;kropka;0
+GPW:330564;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2019;1;https://www.gpw.pl/komunikat?geru_id=330564;Separator formularza;kropka;0
+GPW:330749;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2019;;https://www.gpw.pl/komunikat?geru_id=330749;Separator formularza;kropka;0
+GPW:336968;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2019;2;https://www.gpw.pl/komunikat?geru_id=336968;Separator formularza;kropka;0
+GPW:338262;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2019;2;https://www.gpw.pl/komunikat?geru_id=338262;Separator formularza;kropka;0
+GPW:338384;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2019;2;https://www.gpw.pl/komunikat?geru_id=338384;Separator formularza;kropka;0
+GPW:339054;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2019;2;https://www.gpw.pl/komunikat?geru_id=339054;Separator formularza;kropka;0
+GPW:339100;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2019;2;https://www.gpw.pl/komunikat?geru_id=339100;Separator formularza;kropka;0
+GPW:341322;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2019;3;https://www.gpw.pl/komunikat?geru_id=341322;Separator formularza;kropka;0
+GPW:341795;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2019;3;https://www.gpw.pl/komunikat?geru_id=341795;Separator formularza;kropka;0
+GPW:342070;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2019;3;https://www.gpw.pl/komunikat?geru_id=342070;Separator formularza;kropka;0
+GPW:342358;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2019;;https://www.gpw.pl/komunikat?geru_id=342358;Separator formularza;kropka;0
+GPW:342388;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2019;3;https://www.gpw.pl/komunikat?geru_id=342388;Separator formularza;kropka;0
+GPW:348166;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2019;4;https://www.gpw.pl/komunikat?geru_id=348166;Separator formularza;kropka;0
+GPW:348167;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2019;4;https://www.gpw.pl/komunikat?geru_id=348167;Separator formularza;kropka;0
+GPW:351004;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2019;4;https://www.gpw.pl/komunikat?geru_id=351004;Separator formularza;kropka;0
+GPW:351008;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2019;4;https://www.gpw.pl/komunikat?geru_id=351008;Separator formularza;kropka;0
+GPW:351020;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2019;4;https://www.gpw.pl/komunikat?geru_id=351020;Separator formularza;kropka;0
+GPW:351022;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2019;4;https://www.gpw.pl/komunikat?geru_id=351022;Separator formularza;kropka;0
+GPW:352218;PLAB00000019;ABPL;AB SPÓŁKA AKCYJNA;2019;3;https://www.gpw.pl/komunikat?geru_id=352218;Separator formularza;kropka;0
+GPW:352307;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2020;1;https://www.gpw.pl/komunikat?geru_id=352307;Separator formularza;kropka;0
+GPW:352452;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2019;4;https://www.gpw.pl/komunikat?geru_id=352452;Separator formularza;kropka;0
+GPW:352453;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2019;4;https://www.gpw.pl/komunikat?geru_id=352453;Separator formularza;kropka;0
+GPW:352540;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2019;4;https://www.gpw.pl/komunikat?geru_id=352540;Separator formularza;kropka;0
+GPW:352541;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2019;4;https://www.gpw.pl/komunikat?geru_id=352541;Separator formularza;kropka;0
+GPW:353857;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2020;1;https://www.gpw.pl/komunikat?geru_id=353857;Separator formularza;kropka;0
+GPW:354345;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2020;1;https://www.gpw.pl/komunikat?geru_id=354345;Separator formularza;kropka;0
+GPW:356985;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2020;1;https://www.gpw.pl/komunikat?geru_id=356985;Separator formularza;kropka;0
+GPW:358286;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2020;2;https://www.gpw.pl/komunikat?geru_id=358286;Separator formularza;kropka;0
+GPW:359840;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2019;4;https://www.gpw.pl/komunikat?geru_id=359840;Separator formularza;kropka;0
+GPW:359841;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2019;4;https://www.gpw.pl/komunikat?geru_id=359841;Separator formularza;kropka;0
+GPW:360048;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2020;2;https://www.gpw.pl/komunikat?geru_id=360048;Separator formularza;kropka;0
+GPW:360709;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2020;2;https://www.gpw.pl/komunikat?geru_id=360709;Separator formularza;kropka;0
+GPW:360944;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2020;2;https://www.gpw.pl/komunikat?geru_id=360944;Separator formularza;kropka;0
+GPW:361079;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2020;2;https://www.gpw.pl/komunikat?geru_id=361079;Separator formularza;kropka;0
+GPW:361119;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2020;2;https://www.gpw.pl/komunikat?geru_id=361119;Separator formularza;kropka;0
+GPW:363876;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2020;3;https://www.gpw.pl/komunikat?geru_id=363876;Separator formularza;kropka;0
+GPW:364121;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2020;3;https://www.gpw.pl/komunikat?geru_id=364121;Separator formularza;kropka;0
+GPW:364217;PLAB00000019;ABPL;AB SPÓŁKA AKCYJNA;2020;1;https://www.gpw.pl/komunikat?geru_id=364217;Separator formularza;kropka;0
+GPW:364329;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2020;3;https://www.gpw.pl/komunikat?geru_id=364329;Separator formularza;kropka;0
+GPW:364553;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2020;3;https://www.gpw.pl/komunikat?geru_id=364553;Separator formularza;kropka;0
+GPW:372547;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2021;1;https://www.gpw.pl/komunikat?geru_id=372547;Separator formularza;kropka;0
+GPW:372548;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2021;1;https://www.gpw.pl/komunikat?geru_id=372548;Separator formularza;kropka;0
+GPW:372861;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2020;4;https://www.gpw.pl/komunikat?geru_id=372861;Separator formularza;kropka;0
+GPW:372862;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2020;4;https://www.gpw.pl/komunikat?geru_id=372862;Separator formularza;kropka;2
+GPW:373558;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2020;4;https://www.gpw.pl/komunikat?geru_id=373558;Separator formularza;kropka;2
+GPW:373559;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2020;4;https://www.gpw.pl/komunikat?geru_id=373559;Separator formularza;kropka;0
+GPW:374206;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2021;1;https://www.gpw.pl/komunikat?geru_id=374206;Separator formularza;kropka;0
+GPW:374725;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2021;1;https://www.gpw.pl/komunikat?geru_id=374725;Separator formularza;kropka;0
+GPW:374985;PLAB00000019;ABPL;AB SPÓŁKA AKCYJNA;2020;3;https://www.gpw.pl/komunikat?geru_id=374985;Separator formularza;kropka;0
+GPW:375388;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2021;1;https://www.gpw.pl/komunikat?geru_id=375388;Separator formularza;kropka;0
+GPW:375567;PLDEKPL00032;DEKPOL;DEKPOL SPÓŁKA AKCYJNA;2020;4;https://www.gpw.pl/komunikat?geru_id=375567;Separator formularza;kropka;6
+GPW:375568;PLDEKPL00032;DEKPOL;DEKPOL SPÓŁKA AKCYJNA;2020;4;https://www.gpw.pl/komunikat?geru_id=375568;Separator formularza;kropka;0
+GPW:379544;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2021;2;https://www.gpw.pl/komunikat?geru_id=379544;Separator formularza;kropka;0
+GPW:379547;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2021;2;https://www.gpw.pl/komunikat?geru_id=379547;Separator formularza;kropka;0
+GPW:380968;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2021;2;https://www.gpw.pl/komunikat?geru_id=380968;Separator formularza;kropka;0
+GPW:382332;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2021;2;https://www.gpw.pl/komunikat?geru_id=382332;Separator formularza;kropka;0
+GPW:382591;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2021;2;https://www.gpw.pl/komunikat?geru_id=382591;Separator formularza;kropka;0
+GPW:382976;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2021;2;https://www.gpw.pl/komunikat?geru_id=382976;Separator formularza;kropka;0
+GPW:384151;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2021;3;https://www.gpw.pl/komunikat?geru_id=384151;Separator formularza;kropka;0
+GPW:384153;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2021;3;https://www.gpw.pl/komunikat?geru_id=384153;Separator formularza;kropka;0
+GPW:385717;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2021;3;https://www.gpw.pl/komunikat?geru_id=385717;Separator formularza;kropka;0
+GPW:386126;PLAB00000019;ABPL;AB SPÓŁKA AKCYJNA;2021;1;https://www.gpw.pl/komunikat?geru_id=386126;Separator formularza;kropka;0
+GPW:386186;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2021;3;https://www.gpw.pl/komunikat?geru_id=386186;Separator formularza;kropka;0
+GPW:386462;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2021;3;https://www.gpw.pl/komunikat?geru_id=386462;Separator formularza;kropka;0
+GPW:386581;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2021;;https://www.gpw.pl/komunikat?geru_id=386581;Separator formularza;kropka;0
+GPW:396800;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2022;1;https://www.gpw.pl/komunikat?geru_id=396800;Separator formularza;kropka;0
+GPW:397793;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2022;1;https://www.gpw.pl/komunikat?geru_id=397793;Separator formularza;kropka;0
+GPW:401626;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2022;2;https://www.gpw.pl/komunikat?geru_id=401626;Separator formularza;kropka;0
+GPW:401628;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2022;2;https://www.gpw.pl/komunikat?geru_id=401628;Separator formularza;kropka;0
+GPW:405129;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2022;2;https://www.gpw.pl/komunikat?geru_id=405129;Separator formularza;kropka;0
+GPW:406206;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2022;3;https://www.gpw.pl/komunikat?geru_id=406206;Separator formularza;kropka;0
+GPW:406207;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2022;3;https://www.gpw.pl/komunikat?geru_id=406207;Separator formularza;kropka;0
+GPW:407258;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2022;3;https://www.gpw.pl/komunikat?geru_id=407258;Separator formularza;kropka;0
+GPW:408064;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2022;3;https://www.gpw.pl/komunikat?geru_id=408064;Separator formularza;kropka;0
+GPW:420987;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2023;1;https://www.gpw.pl/komunikat?geru_id=420987;Separator formularza;kropka;0
+GPW:424744;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2023;2;https://www.gpw.pl/komunikat?geru_id=424744;Separator formularza;kropka;0
+GPW:424746;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2023;2;https://www.gpw.pl/komunikat?geru_id=424746;Separator formularza;kropka;0
+GPW:42747;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2006;4;https://www.gpw.pl/komunikat?geru_id=42747;Separator formularza;kropka;4
+GPW:427726;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2023;2;https://www.gpw.pl/komunikat?geru_id=427726;Separator formularza;kropka;0
+GPW:42828;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2006;4;https://www.gpw.pl/komunikat?geru_id=42828;Separator formularza;kropka;0
+GPW:429733;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2023;3;https://www.gpw.pl/komunikat?geru_id=429733;Separator formularza;kropka;0
+GPW:429734;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2023;3;https://www.gpw.pl/komunikat?geru_id=429734;Separator formularza;kropka;0
+GPW:431621;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2023;3;https://www.gpw.pl/komunikat?geru_id=431621;Separator formularza;kropka;0
+GPW:431627;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2023;;https://www.gpw.pl/komunikat?geru_id=431627;Separator formularza;kropka;0
+GPW:43773;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2006;4;https://www.gpw.pl/komunikat?geru_id=43773;Separator formularza;kropka;4
+GPW:439184;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2024;1;https://www.gpw.pl/komunikat?geru_id=439184;Separator formularza;kropka;0
+GPW:439185;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2024;1;https://www.gpw.pl/komunikat?geru_id=439185;Separator formularza;kropka;0
+GPW:442088;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2024;1;https://www.gpw.pl/komunikat?geru_id=442088;Separator formularza;kropka;0
+GPW:449568;PLENTER00017;ENTER;ENTER AIR SPÓŁKA AKCYJNA;2018;2;https://www.gpw.pl/komunikat?geru_id=449568;Separator formularza;kropka;0
+GPW:453209;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2024;2;https://www.gpw.pl/komunikat?geru_id=453209;Separator formularza;kropka;0
+GPW:456296;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2024;3;https://www.gpw.pl/komunikat?geru_id=456296;Separator formularza;kropka;0
+GPW:464549;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2025;1;https://www.gpw.pl/komunikat?geru_id=464549;Separator formularza;kropka;0
+GPW:467362;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2025;1;https://www.gpw.pl/komunikat?geru_id=467362;Separator formularza;kropka;0
+GPW:477761;PLPRGNK00017;PRAGMAINK;NPL NOVA SPÓŁKA AKCYJNA;2025;3;https://www.gpw.pl/komunikat?geru_id=477761;Separator formularza;kropka;0
+GPW:52380;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2007;2;https://www.gpw.pl/komunikat?geru_id=52380;Separator formularza;kropka;2
+GPW:66428;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2007;4;https://www.gpw.pl/komunikat?geru_id=66428;Separator formularza;kropka;0
+GPW:66490;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2007;4;https://www.gpw.pl/komunikat?geru_id=66490;Separator formularza;kropka;4
+GPW:69010;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2007;4;https://www.gpw.pl/komunikat?geru_id=69010;Separator formularza;kropka;0
+GPW:69046;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2007;4;https://www.gpw.pl/komunikat?geru_id=69046;Separator formularza;kropka;0
+GPW:73249;PLPLSEP00013;PEP;POLENERGIA SPÓŁKA AKCYJNA;2008;2;https://www.gpw.pl/komunikat?geru_id=73249;Separator formularza;przecinek;2
+GPW:76306;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2008;2;https://www.gpw.pl/komunikat?geru_id=76306;Separator formularza;kropka;0
+GPW:76307;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2008;2;https://www.gpw.pl/komunikat?geru_id=76307;Separator formularza;kropka;4
+GPW:76443;PLKMPTR00012;KOMPUTRON;KOMPUTRONIK SPÓŁKA AKCYJNA;2008;2;https://www.gpw.pl/komunikat?geru_id=76443;Separator formularza;kropka;0
+GPW:78584;PLKMPTR00012;KOMPUTRON;KOMPUTRONIK SPÓŁKA AKCYJNA;2008;2;https://www.gpw.pl/komunikat?geru_id=78584;Separator formularza;kropka;1
+GPW:78670;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2008;3;https://www.gpw.pl/komunikat?geru_id=78670;Separator formularza;kropka;0
+GPW:79490;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2008;;https://www.gpw.pl/komunikat?geru_id=79490;Separator formularza;kropka;0
+GPW:84789;PLPLSEP00013;PEP;POLENERGIA SPÓŁKA AKCYJNA;2008;4;https://www.gpw.pl/komunikat?geru_id=84789;Separator formularza;przecinek;3
+GPW:84837;PLPLSEP00013;PEP;POLENERGIA SPÓŁKA AKCYJNA;2008;4;https://www.gpw.pl/komunikat?geru_id=84837;Separator formularza;przecinek;2
+GPW:85085;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2008;4;https://www.gpw.pl/komunikat?geru_id=85085;Separator formularza;kropka;0
+GPW:86315;PLBEST000010;BEST;BEST SPÓŁKA AKCYJNA;2008;4;https://www.gpw.pl/komunikat?geru_id=86315;Separator formularza;kropka;0
+GPW:87763;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2008;4;https://www.gpw.pl/komunikat?geru_id=87763;Separator formularza;kropka;1
+GPW:87811;PLCFRPT00013;CYFRPLSAT;CYFROWY POLSAT SPÓŁKA AKCYJNA;2008;4;https://www.gpw.pl/komunikat?geru_id=87811;Separator formularza;kropka;0
+GPW:90223;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2008;4;https://www.gpw.pl/komunikat?geru_id=90223;Separator formularza;kropka;3
+GPW:90274;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2008;4;https://www.gpw.pl/komunikat?geru_id=90274;Separator formularza;kropka;0
+GPW:90620;PLZBMZC00019;ZREMB;ZAKŁAD BUDOWY MASZYN ZREMB-CHOJNICE SPÓŁKA AKCYJNA;2009;1;https://www.gpw.pl/komunikat?geru_id=90620;Separator formularza;kropka;0
+OAM:04F8B37EBF16BB21C12587570057A17C;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2021;2;https://moam.knf.gov.pl/moam.nsf/0/04F8B37EBF16BB21C12587570057A17C;Separator formularza;kropka;0
+OAM:1564E97CBE9CF834C1258796005DF920;PLPEKPL00010;PMPG;PMPG POLSKIE MEDIA SPÓŁKA AKCYJNA;2021;3;https://moam.knf.gov.pl/moam.nsf/0/1564E97CBE9CF834C1258796005DF920;Separator formularza;kropka;0
+OAM:1E40D8F0B7B0BD3EC125875A005C37CE;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2021;2;https://moam.knf.gov.pl/moam.nsf/0/1E40D8F0B7B0BD3EC125875A005C37CE;Separator formularza;kropka;0
+OAM:20F584FAC974F0CFC1258799005DDB24;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2021;3;https://moam.knf.gov.pl/moam.nsf/0/20F584FAC974F0CFC1258799005DDB24;Separator formularza;kropka;0
+OAM:283006F46BC75347C1258C9900636576;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2025;1;https://moam.knf.gov.pl/moam.nsf/0/283006F46BC75347C1258C9900636576;Separator formularza;kropka;0
+OAM:2AEC1A18726FFC1DC12587790057B8FD;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2021;3;https://moam.knf.gov.pl/moam.nsf/0/2AEC1A18726FFC1DC12587790057B8FD;Separator formularza;kropka;0
+OAM:340FC98881846620C12587950083AAC0;PLAB00000019;ABPL;AB SPÓŁKA AKCYJNA;2021;1;https://moam.knf.gov.pl/moam.nsf/0/340FC98881846620C12587950083AAC0;Separator formularza;kropka;0
+OAM:509F3851AB445E3CC1258A76005CAA1E;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2023;3;https://moam.knf.gov.pl/moam.nsf/0/509F3851AB445E3CC1258A76005CAA1E;Separator formularza;kropka;0
+OAM:585517117A5C2DD7C1258B0800588513;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2024;1;https://moam.knf.gov.pl/moam.nsf/0/585517117A5C2DD7C1258B0800588513;Separator formularza;kropka;0
+OAM:5D8E70176A7DE6C3C1258909005C3BC3;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2022;3;https://moam.knf.gov.pl/moam.nsf/0/5D8E70176A7DE6C3C1258909005C3BC3;Separator formularza;kropka;0
+OAM:77FD33393FD069B9C1258A510057B471;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2023;3;https://moam.knf.gov.pl/moam.nsf/0/77FD33393FD069B9C1258A510057B471;Separator formularza;kropka;0
+OAM:82A2BAAA012B9790C1258A38005B06AD;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2023;2;https://moam.knf.gov.pl/moam.nsf/0/82A2BAAA012B9790C1258A38005B06AD;Separator formularza;kropka;0
+OAM:8D5FBD203601A141C1258847001EF09A;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2022;1;https://moam.knf.gov.pl/moam.nsf/0/8D5FBD203601A141C1258847001EF09A;Separator formularza;kropka;0
+OAM:9AA38552613D8597C1258BA5005DD092;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2024;2;https://moam.knf.gov.pl/moam.nsf/0/9AA38552613D8597C1258BA5005DD092;Separator formularza;kropka;0
+OAM:9ABAF6832D6F3932C1258BE30070D9DE;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2024;3;https://moam.knf.gov.pl/moam.nsf/0/9ABAF6832D6F3932C1258BE30070D9DE;Separator formularza;kropka;0
+OAM:AD8DB6E945C2F9D7C1258C7500589773;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2025;1;https://moam.knf.gov.pl/moam.nsf/0/AD8DB6E945C2F9D7C1258C7500589773;Separator formularza;kropka;0
+OAM:B7C305A807B6B902C12589BE006F53B7;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2023;1;https://moam.knf.gov.pl/moam.nsf/0/B7C305A807B6B902C12589BE006F53B7;Separator formularza;kropka;0
+OAM:D08B6146354A47D2C125885200577A3F;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2022;1;https://moam.knf.gov.pl/moam.nsf/0/D08B6146354A47D2C125885200577A3F;Separator formularza;kropka;0
+OAM:DEB7B6716EEF154EC1258B2B00631E52;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2024;1;https://moam.knf.gov.pl/moam.nsf/0/DEB7B6716EEF154EC1258B2B00631E52;Separator formularza;kropka;0
+OAM:E0C82FA942A96452C12588E500582B9E;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2022;3;https://moam.knf.gov.pl/moam.nsf/0/E0C82FA942A96452C12588E500582B9E;Separator formularza;kropka;0
+OAM:EABC9F4381560E94C125888C005C478B;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2022;2;https://moam.knf.gov.pl/moam.nsf/0/EABC9F4381560E94C125888C005C478B;Separator formularza;kropka;0
+OAM:EF5C050CE5C44351C12588CD0056DC6A;PLATM0000021;ATMGRUPA;ATM GRUPA SPÓŁKA AKCYJNA;2022;2;https://moam.knf.gov.pl/moam.nsf/0/EF5C050CE5C44351C12588CD0056DC6A;Separator formularza;kropka;0
+OAM:EFC69156C7452D82C125878F00224159;PLGTC0000037;GTC;GLOBE TRADE CENTRE SPÓŁKA AKCYJNA;2021;3;https://moam.knf.gov.pl/moam.nsf/0/EFC69156C7452D82C125878F00224159;Separator formularza;kropka;0
+OAM:F5A2BD649703A3A4C1258D50005E4913;PLPRGNK00017;PRAGMAINK;NPL NOVA SPÓŁKA AKCYJNA;2025;3;https://moam.knf.gov.pl/moam.nsf/0/F5A2BD649703A3A4C1258D50005E4913;Separator formularza;kropka;0
+OAM:F637933A8E64F20BC12589F700573FCE;PLTLKPL00017;ORANGEPL;ORANGE POLSKA SPÓŁKA AKCYJNA;2023;2;https://moam.knf.gov.pl/moam.nsf/0/F637933A8E64F20BC12589F700573FCE;Separator formularza;kropka;0
+OAM:E8DC099E9C583FB1C12589820057D733;PLFERRO00016;FERRO;FERRO SPÓŁKA AKCYJNA;2022;4;https://moam.knf.gov.pl/moam.nsf/0/E8DC099E9C583FB1C12589820057D733;Początek okresu;"2022-01-10 → 2022-01-01; kontekst ESEF i kwota przychodów zgodne z pełnym rokiem";6

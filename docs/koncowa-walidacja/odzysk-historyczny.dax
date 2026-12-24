@@ -1,0 +1,23 @@
+EVALUATE SELECTCOLUMNS(FILTER('Finanse',
+('Finanse'[isin]="PLKLNR000017" && 'Finanse'[period_end]=DATE(2022,6,30) && 'Finanse'[perspective]="Narastająco") ||
+('Finanse'[isin]="PLLENTX00010" && 'Finanse'[period_end]=DATE(2018,6,30) && 'Finanse'[perspective]="Narastająco") ||
+('Finanse'[isin]="PLLENTX00010" && 'Finanse'[period_end]=DATE(2022,6,30) && 'Finanse'[perspective]="Narastająco") ||
+('Finanse'[isin]="PLLWBGD00016" && 'Finanse'[period_end]=DATE(2010,6,30) && 'Finanse'[perspective]="Narastająco") ||
+('Finanse'[isin]="PLPZU0000011" && 'Finanse'[period_end]=DATE(2018,6,30) && 'Finanse'[perspective]="Narastająco") ||
+('Finanse'[isin]="PLPZU0000011" && 'Finanse'[period_end]=DATE(2020,6,30) && 'Finanse'[perspective]="Narastająco") ||
+('Finanse'[isin]="PLSLVCR00029" && 'Finanse'[period_end]=DATE(2020,6,30) && 'Finanse'[perspective]="Narastająco") ||
+('Finanse'[isin]="PLZATRM00012" && 'Finanse'[period_end]=DATE(2018,6,30) && 'Finanse'[perspective]="Narastająco") ||
+('Finanse'[isin]="PLZATRM00012" && 'Finanse'[period_end]=DATE(2020,6,30) && 'Finanse'[perspective]="Narastająco") ||
+('Finanse'[isin]="PLZPCOT00018" && 'Finanse'[period_end]=DATE(2022,12,31) && 'Finanse'[perspective]="Rok") ||
+('Finanse'[isin]="PLZUE0000015" && 'Finanse'[period_end]=DATE(2011,6,30) && 'Finanse'[perspective]="Narastająco")),
+"isin",'Finanse'[isin],
+"period_end",'Finanse'[period_end],
+"perspective",'Finanse'[perspective],
+"scope",'Finanse'[scope],
+"currency",'Finanse'[currency],
+"revenue",'Finanse'[revenue],
+"operating_income",'Finanse'[operating_income],
+"net_income",'Finanse'[net_income],
+"assets",'Finanse'[assets],
+"equity",'Finanse'[equity],
+"operating_cash_flow",'Finanse'[operating_cash_flow])

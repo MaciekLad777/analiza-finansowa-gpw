@@ -1,0 +1,267 @@
+[
+  {
+    "id": "OAM:DD7D474592572B34C12577900017537B",
+    "title": "LUBELSKI WĘGIEL BOGDANKA SPÓŁKA AKCYJNA",
+    "url": "https://moam.knf.gov.pl/moam.nsf/0/DD7D474592572B34C12577900017537B",
+    "package_url": "https://moam.knf.gov.pl/mOAM/2010/20100831/hyopezs0c2_Raport.zip",
+    "report_type": "PSr",
+    "publication_date": "2010-08-31",
+    "attempts": 3,
+    "error": "404 Client Error: Not Found for url: https://moam.knf.gov.pl/mOAM/2010/20100831/hyopezs0c2_Raport.zip",
+    "url_response": {
+      "status": 200,
+      "type": "text/html",
+      "size": 8198,
+      "magic": "3c21444f43545950452068746d6c3e0a3c68746d",
+      "links": [
+        [
+          "AppForm?readForm&rok=2010&kat=20100831&plik=hyopezs0c2_Raport.zip",
+          "hyopezs0c2_Raport.zip"
+        ]
+      ],
+      "text": "Komisja Nadzoru Finansowego Zwiększ czcionkę Wersja: KONTRASTOWA Kontakt wg emitenta wg daty odebrania wszystko wg emitenta wg daty odebrania wszystko Szukaj Emitent: LUBELSKI WĘGIEL BOGDANKA SPÓŁKA AKCYJNA Nazwa raportu: PSr Tytuł raportu: Data odebrania: 08/31/2010 12:05:12 AM Kancelaria: PUBLICZNA Rok: Kwartał: Miesiąc: Podstawa prawna: Numer w roku: Plik raportu: hyopezs0c2_Raport.zip Korekta: Nie Data obowiązywania: 08/31/2010 12:05:12 AM Strona główna © 2013 Komisja Nadzoru Finansowego Kon"
+    },
+    "package_url_response": {
+      "status": 404,
+      "type": "text/html",
+      "size": 159,
+      "magic": "3c48544d4c3e3c484541443e3c5449544c453e55",
+      "links": [],
+      "text": "Unable to Process RequestHttp Status Code: 404Reason: File not found or unable to read file"
+    }
+  },
+  {
+    "id": "OAM:647DE6CE7BBA2A79C12578FE0020F7F0",
+    "title": "ZUE SPÓŁKA AKCYJNA",
+    "url": "https://moam.knf.gov.pl/moam.nsf/0/647DE6CE7BBA2A79C12578FE0020F7F0",
+    "package_url": "https://moam.knf.gov.pl/mOAM/2011/20110831/vzqrt9kbn2_Raport.zip",
+    "report_type": "PSr",
+    "publication_date": "2011-08-31",
+    "attempts": 3,
+    "error": "404 Client Error: Not Found for url: https://moam.knf.gov.pl/mOAM/2011/20110831/vzqrt9kbn2_Raport.zip",
+    "url_response": {
+      "status": 200,
+      "type": "text/html",
+      "size": 8176,
+      "magic": "3c21444f43545950452068746d6c3e0a3c68746d",
+      "links": [
+        [
+          "AppForm?readForm&rok=2011&kat=20110831&plik=vzqrt9kbn2_Raport.zip",
+          "vzqrt9kbn2_Raport.zip"
+        ]
+      ],
+      "text": "Komisja Nadzoru Finansowego Zwiększ czcionkę Wersja: KONTRASTOWA Kontakt wg emitenta wg daty odebrania wszystko wg emitenta wg daty odebrania wszystko Szukaj Emitent: ZUE SPÓŁKA AKCYJNA Nazwa raportu: PSr Tytuł raportu: Data odebrania: 08/31/2011 09:25:58 PM Kancelaria: PUBLICZNA Rok: Kwartał: Miesiąc: Podstawa prawna: Numer w roku: Plik raportu: vzqrt9kbn2_Raport.zip Korekta: Nie Data obowiązywania: 08/31/2011 09:25:58 PM Strona główna © 2013 Komisja Nadzoru Finansowego Kontakt Polityka prywatn"
+    },
+    "package_url_response": {
+      "status": 404,
+      "type": "text/html",
+      "size": 159,
+      "magic": "3c48544d4c3e3c484541443e3c5449544c453e55",
+      "links": [],
+      "text": "Unable to Process RequestHttp Status Code: 404Reason: File not found or unable to read file"
+    }
+  },
+  {
+    "id": "OAM:54EAA7963000E9ABC12585DF001F27ED",
+    "title": "POWSZECHNY ZAKŁAD UBEZPIECZEŃ SPÓŁKA AKCYJNA",
+    "url": "https://moam.knf.gov.pl/moam.nsf/0/54EAA7963000E9ABC12585DF001F27ED",
+    "package_url": "https://moam.knf.gov.pl/mOAM/2020/20200910/rt9xm7pm01_Raport.zip",
+    "report_type": "PSr",
+    "publication_date": "2020-09-10",
+    "attempts": 3,
+    "error": "404 Client Error: Not Found for url: https://moam.knf.gov.pl/mOAM/2020/20200910/rt9xm7pm01_Raport.zip",
+    "url_response": {
+      "status": 200,
+      "type": "text/html",
+      "size": 8368,
+      "magic": "3c21444f43545950452068746d6c3e0a3c68746d",
+      "links": [
+        [
+          "AppForm?readForm&rok=2020&kat=20200910&plik=rt9xm7pm01_Raport.zip",
+          "rt9xm7pm01_Raport.zip"
+        ],
+        [
+          "0/FB57599495E5A022C12582F9001F6037",
+          "Raport korygowany"
+        ]
+      ],
+      "text": "Komisja Nadzoru Finansowego Zwiększ czcionkę Wersja: KONTRASTOWA Kontakt wg emitenta wg daty odebrania wszystko wg emitenta wg daty odebrania wszystko Szukaj Emitent: POWSZECHNY ZAKŁAD UBEZPIECZEŃ SPÓŁKA AKCYJNA Nazwa raportu: PSr Tytuł raportu: Data odebrania: 09/10/2020 07:00:01 AM Kancelaria: PUBLICZNA Rok: Kwartał: Miesiąc: Podstawa prawna: Numer w roku: Plik raportu: rt9xm7pm01_Raport.zip Korekta: Tak Data obowiązywania: 09/10/2020 07:00:01 AM Dotyczy raportu: Raport korygowany Strona główn"
+    },
+    "package_url_response": {
+      "status": 404,
+      "type": "text/html",
+      "size": 159,
+      "magic": "3c48544d4c3e3c484541443e3c5449544c453e55",
+      "links": [],
+      "text": "Unable to Process RequestHttp Status Code: 404Reason: File not found or unable to read file"
+    }
+  },
+  {
+    "id": "OAM:9CC074DF58E4C946C12585DF001F280E",
+    "title": "SELVITA SPÓŁKA AKCYJNA",
+    "url": "https://moam.knf.gov.pl/moam.nsf/0/9CC074DF58E4C946C12585DF001F280E",
+    "package_url": "https://moam.knf.gov.pl/mOAM/2020/20200910/jhe5bxpml1_Raport.zip",
+    "report_type": "PSr",
+    "publication_date": "2020-09-10",
+    "attempts": 3,
+    "error": "File is not a zip file",
+    "url_response": {
+      "status": 200,
+      "type": "text/html",
+      "size": 9057,
+      "magic": "3c21444f43545950452068746d6c3e0a3c68746d",
+      "links": [
+        [
+          "AppForm?readForm&rok=2020&kat=20200910&plik=jhe5bxpml1_Raport.zip",
+          "jhe5bxpml1_Raport.zip"
+        ]
+      ],
+      "text": "Komisja Nadzoru Finansowego Zwiększ czcionkę Wersja: KONTRASTOWA Kontakt wg emitenta wg daty odebrania wszystko wg emitenta wg daty odebrania wszystko Szukaj Emitent: SELVITA SPÓŁKA AKCYJNA Nazwa raportu: PSr Tytuł raportu: Data odebrania: 09/10/2020 07:00:43 AM Kancelaria: PUBLICZNA Rok: Kwartał: Miesiąc: Podstawa prawna: Numer w roku: Plik raportu: jhe5bxpml1_Raport.zip Korekta: Nie Data obowiązywania: 09/10/2020 07:00:43 AM Lista korekt dla raportu: 1.PSr 2021-09-22 07:00:512.PSr 2022-09-14 0"
+    },
+    "package_url_response": {
+      "status": 200,
+      "type": "application/x-zip",
+      "size": 2818048,
+      "magic": "504b030414000808080013382a51000000000000",
+      "zip_error": "File is not a zip file"
+    }
+  },
+  {
+    "id": "OAM:0C2C6D2ECCC4F37DC12585DF001F213B",
+    "title": "GRUPA AZOTY SPÓŁKA AKCYJNA",
+    "url": "https://moam.knf.gov.pl/moam.nsf/0/0C2C6D2ECCC4F37DC12585DF001F213B",
+    "package_url": "https://moam.knf.gov.pl/mOAM/2020/20200910/m7ff2mp9q1_Raport.zip",
+    "report_type": "PSr",
+    "publication_date": "2020-09-10",
+    "attempts": 3,
+    "error": "404 Client Error: Not Found for url: https://moam.knf.gov.pl/mOAM/2020/20200910/m7ff2mp9q1_Raport.zip",
+    "url_response": {
+      "status": 200,
+      "type": "text/html",
+      "size": 8348,
+      "magic": "3c21444f43545950452068746d6c3e0a3c68746d",
+      "links": [
+        [
+          "AppForm?readForm&rok=2020&kat=20200910&plik=m7ff2mp9q1_Raport.zip",
+          "m7ff2mp9q1_Raport.zip"
+        ],
+        [
+          "0/1C96365F9635407BC12582F8000AF182",
+          "Raport korygowany"
+        ]
+      ],
+      "text": "Komisja Nadzoru Finansowego Zwiększ czcionkę Wersja: KONTRASTOWA Kontakt wg emitenta wg daty odebrania wszystko wg emitenta wg daty odebrania wszystko Szukaj Emitent: GRUPA AZOTY SPÓŁKA AKCYJNA Nazwa raportu: PSr Tytuł raportu: Data odebrania: 09/10/2020 06:45:17 AM Kancelaria: PUBLICZNA Rok: Kwartał: Miesiąc: Podstawa prawna: Numer w roku: Plik raportu: m7ff2mp9q1_Raport.zip Korekta: Tak Data obowiązywania: 09/10/2020 06:45:17 AM Dotyczy raportu: Raport korygowany Strona główna © 2013 Komisja N"
+    },
+    "package_url_response": {
+      "status": 404,
+      "type": "text/html",
+      "size": 159,
+      "magic": "3c48544d4c3e3c484541443e3c5449544c453e55",
+      "links": [],
+      "text": "Unable to Process RequestHttp Status Code: 404Reason: File not found or unable to read file"
+    }
+  },
+  {
+    "id": "OAM:6488F9D7867049D3C12588AA002183CA",
+    "title": "RAWLPLUG SA",
+    "url": "https://moam.knf.gov.pl/moam.nsf/0/6488F9D7867049D3C12588AA002183CA",
+    "package_url": "https://moam.knf.gov.pl/mOAM/2022/20220826/metxezrkl1_Raport.zip",
+    "report_type": "PSr",
+    "publication_date": "2022-08-26",
+    "attempts": 3,
+    "error": "File is not a zip file",
+    "url_response": {
+      "status": 200,
+      "type": "text/html",
+      "size": 8331,
+      "magic": "3c21444f43545950452068746d6c3e0a3c68746d",
+      "links": [
+        [
+          "AppForm?readForm&rok=2022&kat=20220826&plik=metxezrkl1_Raport.zip",
+          "metxezrkl1_Raport.zip"
+        ],
+        [
+          "0/7990D75E258CB426C12582FA0033E453",
+          "Raport korygowany"
+        ]
+      ],
+      "text": "Komisja Nadzoru Finansowego Zwiększ czcionkę Wersja: KONTRASTOWA Kontakt wg emitenta wg daty odebrania wszystko wg emitenta wg daty odebrania wszystko Szukaj Emitent: RAWLPLUG SA Nazwa raportu: PSr Tytuł raportu: Data odebrania: 08/26/2022 07:27:06 AM Kancelaria: PUBLICZNA Rok: Kwartał: Miesiąc: Podstawa prawna: Numer w roku: Plik raportu: metxezrkl1_Raport.zip Korekta: Tak Data obowiązywania: 08/26/2022 07:27:06 AM Dotyczy raportu: Raport korygowany Strona główna © 2013 Komisja Nadzoru Finansow"
+    },
+    "package_url_response": {
+      "status": 200,
+      "type": "application/x-zip",
+      "size": 19202048,
+      "magic": "504b03041400080808007a3a1a55000000000000",
+      "zip_error": "File is not a zip file"
+    }
+  },
+  {
+    "id": "OAM:ECD14B2C293772D8C12588AA002183C3",
+    "title": "LENTEX SA",
+    "url": "https://moam.knf.gov.pl/moam.nsf/0/ECD14B2C293772D8C12588AA002183C3",
+    "package_url": "https://moam.knf.gov.pl/mOAM/2022/20220826/u32drxri11_Raport.zip",
+    "report_type": "PSr",
+    "publication_date": "2022-08-26",
+    "attempts": 3,
+    "error": "404 Client Error: Not Found for url: https://moam.knf.gov.pl/mOAM/2022/20220826/u32drxri11_Raport.zip",
+    "url_response": {
+      "status": 200,
+      "type": "text/html",
+      "size": 8329,
+      "magic": "3c21444f43545950452068746d6c3e0a3c68746d",
+      "links": [
+        [
+          "AppForm?readForm&rok=2022&kat=20220826&plik=u32drxri11_Raport.zip",
+          "u32drxri11_Raport.zip"
+        ],
+        [
+          "0/22DAFB9FECB20CE9C12582FA0033EC86",
+          "Raport korygowany"
+        ]
+      ],
+      "text": "Komisja Nadzoru Finansowego Zwiększ czcionkę Wersja: KONTRASTOWA Kontakt wg emitenta wg daty odebrania wszystko wg emitenta wg daty odebrania wszystko Szukaj Emitent: LENTEX SA Nazwa raportu: PSr Tytuł raportu: Data odebrania: 08/26/2022 07:24:02 AM Kancelaria: PUBLICZNA Rok: Kwartał: Miesiąc: Podstawa prawna: Numer w roku: Plik raportu: u32drxri11_Raport.zip Korekta: Tak Data obowiązywania: 08/26/2022 07:24:02 AM Dotyczy raportu: Raport korygowany Strona główna © 2013 Komisja Nadzoru Finansoweg"
+    },
+    "package_url_response": {
+      "status": 404,
+      "type": "text/html",
+      "size": 159,
+      "magic": "3c48544d4c3e3c484541443e3c5449544c453e55",
+      "links": [],
+      "text": "Unable to Process RequestHttp Status Code: 404Reason: File not found or unable to read file"
+    }
+  },
+  {
+    "id": "OAM:6D65F8E1E5536426C125899F006D0480",
+    "title": "ZAKŁADY PRZEMYSŁU CUKIERNICZEGO OTMUCHÓW SPÓŁKA AKCYJNA",
+    "url": "https://moam.knf.gov.pl/moam.nsf/0/6D65F8E1E5536426C125899F006D0480",
+    "package_url": "https://moam.knf.gov.pl/mOAM/2023/20230428/u7zuj43kr1_Raport.zip",
+    "report_type": "RR",
+    "publication_date": "2023-04-28",
+    "attempts": 3,
+    "error": "CRC check failed",
+    "url_response": {
+      "status": 200,
+      "type": "text/html",
+      "size": 8254,
+      "magic": "3c21444f43545950452068746d6c3e0a3c68746d",
+      "links": [
+        [
+          "AppForm?readForm&rok=2023&kat=20230428&plik=u7zuj43kr1_Raport.zip",
+          "u7zuj43kr1_Raport.zip"
+        ]
+      ],
+      "text": "Komisja Nadzoru Finansowego Zwiększ czcionkę Wersja: KONTRASTOWA Kontakt wg emitenta wg daty odebrania wszystko wg emitenta wg daty odebrania wszystko Szukaj Emitent: ZAKŁADY PRZEMYSŁU CUKIERNICZEGO OTMUCHÓW SPÓŁKA AKCYJNA Nazwa raportu: RR Tytuł raportu: Data odebrania: 04/28/2023 07:56:06 PM Kancelaria: PUBLICZNA Rok: 2022 Kwartał: Miesiąc: Podstawa prawna: Numer w roku: Plik raportu: u7zuj43kr1_Raport.zip Korekta: Nie Data obowiązywania: 04/28/2023 07:56:06 PM Strona główna © 2013 Komisja Nad"
+    },
+    "package_url_response": {
+      "status": 200,
+      "type": "application/x-zip",
+      "size": 20373921,
+      "magic": "504b0304140008080800579e9c56000000000000",
+      "zip_entries": [
+        "authorize.xml",
+        "RR_2022.rap"
+      ],
+      "bad_entry": null
+    }
+  }
+]

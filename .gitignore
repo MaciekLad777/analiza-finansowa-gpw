@@ -1,0 +1,36 @@
+# Local Python and editor state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.env
+.env.*
+
+# Source datasets, exports and downloaded reports
+data/
+data.przed-przeniesieniem/
+logs/
+*.sqlite3
+*.sqlite3-*
+*.sqlite3.gz
+*.abf
+*.pbix
+*.zip
+*.tmp
+*.pid
+*.lock
+
+# Power BI local cache and per-user settings
+**/.pbi/
+**/localSettings.json
+**/cache.abf
+
+# Locally generated reconciliation output; curated evidence is committed explicitly.
+docs/**/wyniki-dax-*.csv
+docs/**/wyniki-historyczne-*.csv
+docs/**/material-zrodlowy.json
+docs/**/dokumenty-*.json
+docs/**/material-pdf.json

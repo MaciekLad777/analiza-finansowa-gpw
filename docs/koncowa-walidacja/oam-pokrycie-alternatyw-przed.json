@@ -1,0 +1,58 @@
+[
+  {
+    "oam_missing": "OAM:DD7D474592572B34C12577900017537B",
+    "available_source": "GPW:118842",
+    "period_end": "2010-06-30",
+    "matching_analytical_contexts": 1,
+    "nonblank_metrics": 4
+  },
+  {
+    "oam_missing": "OAM:647DE6CE7BBA2A79C12578FE0020F7F0",
+    "available_source": "GPW:141806",
+    "period_end": "2011-06-30",
+    "matching_analytical_contexts": 1,
+    "nonblank_metrics": 6
+  },
+  {
+    "oam_missing": "OAM:54EAA7963000E9ABC12585DF001F27ED",
+    "available_source": "GPW:359780",
+    "period_end": "2020-06-30",
+    "matching_analytical_contexts": 1,
+    "nonblank_metrics": 2
+  },
+  {
+    "oam_missing": "OAM:54EAA7963000E9ABC12585DF001F27ED",
+    "available_source": "OAM:FB57599495E5A022C12582F9001F6037",
+    "period_end": "2018-06-30",
+    "matching_analytical_contexts": 1,
+    "nonblank_metrics": 2
+  },
+  {
+    "oam_missing": "OAM:0C2C6D2ECCC4F37DC12585DF001F213B",
+    "available_source": "GPW:359777",
+    "period_end": "2020-06-30",
+    "matching_analytical_contexts": 0,
+    "nonblank_metrics": 0
+  },
+  {
+    "oam_missing": "OAM:0C2C6D2ECCC4F37DC12585DF001F213B",
+    "available_source": "OAM:1C96365F9635407BC12582F8000AF182",
+    "period_end": "2018-06-30",
+    "matching_analytical_contexts": 0,
+    "nonblank_metrics": 0
+  },
+  {
+    "oam_missing": "OAM:ECD14B2C293772D8C12588AA002183C3",
+    "available_source": "GPW:403314",
+    "period_end": "2022-06-30",
+    "matching_analytical_contexts": 0,
+    "nonblank_metrics": 0
+  },
+  {
+    "oam_missing": "OAM:ECD14B2C293772D8C12588AA002183C3",
+    "available_source": "OAM:22DAFB9FECB20CE9C12582FA0033EC86",
+    "period_end": "2018-06-30",
+    "matching_analytical_contexts": 1,
+    "nonblank_metrics": 4
+  }
+]

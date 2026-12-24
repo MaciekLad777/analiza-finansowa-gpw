@@ -1,0 +1,262 @@
+[
+  {
+    "id": "OAM:DD7D474592572B34C12577900017537B",
+    "issuer": "LUBELSKI WĘGIEL BOGDANKA SPÓŁKA AKCYJNA",
+    "status": "error",
+    "warning_or_error": "404 Client Error: Not Found for url: https://moam.knf.gov.pl/mOAM/2010/20100831/hyopezs0c2_Raport.zip",
+    "fact_count": 0,
+    "period_end": null,
+    "alternatives": [
+      {
+        "id": "GPW:118842",
+        "source": "GPW",
+        "publication_date": "2010-08-31",
+        "period_end": "2010-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 168,
+        "url": "https://www.gpw.pl/komunikat?geru_id=118842"
+      }
+    ]
+  },
+  {
+    "id": "OAM:647DE6CE7BBA2A79C12578FE0020F7F0",
+    "issuer": "ZUE SPÓŁKA AKCYJNA",
+    "status": "error",
+    "warning_or_error": "404 Client Error: Not Found for url: https://moam.knf.gov.pl/mOAM/2011/20110831/vzqrt9kbn2_Raport.zip",
+    "fact_count": 0,
+    "period_end": null,
+    "alternatives": [
+      {
+        "id": "GPW:141806",
+        "source": "GPW",
+        "publication_date": "2011-08-31",
+        "period_end": "2011-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 140,
+        "url": "https://www.gpw.pl/komunikat?geru_id=141806"
+      }
+    ]
+  },
+  {
+    "id": "OAM:54EAA7963000E9ABC12585DF001F27ED",
+    "issuer": "POWSZECHNY ZAKŁAD UBEZPIECZEŃ SPÓŁKA AKCYJNA",
+    "status": "error",
+    "warning_or_error": "404 Client Error: Not Found for url: https://moam.knf.gov.pl/mOAM/2020/20200910/rt9xm7pm01_Raport.zip",
+    "fact_count": 0,
+    "period_end": null,
+    "alternatives": [
+      {
+        "id": "GPW:359780",
+        "source": "GPW",
+        "publication_date": "2020-09-10",
+        "period_end": "2020-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 114,
+        "url": "https://www.gpw.pl/komunikat?geru_id=359780"
+      },
+      {
+        "id": "OAM:FB57599495E5A022C12582F9001F6037",
+        "source": "OAM",
+        "publication_date": "2018-08-30",
+        "period_end": "2018-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 128,
+        "url": "https://moam.knf.gov.pl/moam.nsf/0/FB57599495E5A022C12582F9001F6037"
+      }
+    ]
+  },
+  {
+    "id": "OAM:9CC074DF58E4C946C12585DF001F280E",
+    "issuer": "SELVITA SPÓŁKA AKCYJNA",
+    "status": "ok",
+    "warning_or_error": "Uszkodzony pakiet KNF: odzyskano wyłącznie kompletne elementy z potwierdzonym CRC; dalsza część pakietu niedostępna.",
+    "fact_count": 186,
+    "period_end": "2020-06-30",
+    "alternatives": [
+      {
+        "id": "GPW:359781",
+        "source": "GPW",
+        "publication_date": "2020-09-10",
+        "period_end": "2020-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 186,
+        "url": "https://www.gpw.pl/komunikat?geru_id=359781"
+      },
+      {
+        "id": "OAM:E903E79E22D18EB3C1258758001CC305",
+        "source": "OAM",
+        "publication_date": "2021-09-22",
+        "period_end": "2021-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 232,
+        "url": "https://moam.knf.gov.pl/moam.nsf/0/E903E79E22D18EB3C1258758001CC305"
+      },
+      {
+        "id": "OAM:9DA53CD19B67CA10C12588BD002717CF",
+        "source": "OAM",
+        "publication_date": "2022-09-14",
+        "period_end": "2022-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 232,
+        "url": "https://moam.knf.gov.pl/moam.nsf/0/9DA53CD19B67CA10C12588BD002717CF"
+      },
+      {
+        "id": "OAM:C1CC74BE0CF2BC3FC12588DA005F80B8",
+        "source": "OAM",
+        "publication_date": "2022-10-13",
+        "period_end": "2022-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 232,
+        "url": "https://moam.knf.gov.pl/moam.nsf/0/C1CC74BE0CF2BC3FC12588DA005F80B8"
+      },
+      {
+        "id": "OAM:014F7C910B1DB69EC1258A3700309E8D",
+        "source": "OAM",
+        "publication_date": "2023-09-27",
+        "period_end": "2023-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 232,
+        "url": "https://moam.knf.gov.pl/moam.nsf/0/014F7C910B1DB69EC1258A3700309E8D"
+      },
+      {
+        "id": "OAM:6ABBD297A001A10BC1258A40005DB8C7",
+        "source": "OAM",
+        "publication_date": "2023-10-06",
+        "period_end": null,
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 232,
+        "url": "https://moam.knf.gov.pl/moam.nsf/0/6ABBD297A001A10BC1258A40005DB8C7"
+      },
+      {
+        "id": "OAM:C37A31F22F1D75D6C1258BA1007C7A49",
+        "source": "OAM",
+        "publication_date": "2024-09-24",
+        "period_end": "2024-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 232,
+        "url": "https://moam.knf.gov.pl/moam.nsf/0/C37A31F22F1D75D6C1258BA1007C7A49"
+      }
+    ]
+  },
+  {
+    "id": "OAM:0C2C6D2ECCC4F37DC12585DF001F213B",
+    "issuer": "GRUPA AZOTY SPÓŁKA AKCYJNA",
+    "status": "error",
+    "warning_or_error": "404 Client Error: Not Found for url: https://moam.knf.gov.pl/mOAM/2020/20200910/m7ff2mp9q1_Raport.zip",
+    "fact_count": 0,
+    "period_end": null,
+    "alternatives": [
+      {
+        "id": "GPW:359777",
+        "source": "GPW",
+        "publication_date": "2020-09-10",
+        "period_end": "2020-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 138,
+        "url": "https://www.gpw.pl/komunikat?geru_id=359777"
+      },
+      {
+        "id": "OAM:1C96365F9635407BC12582F8000AF182",
+        "source": "OAM",
+        "publication_date": "2018-08-28",
+        "period_end": "2018-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 156,
+        "url": "https://moam.knf.gov.pl/moam.nsf/0/1C96365F9635407BC12582F8000AF182"
+      }
+    ]
+  },
+  {
+    "id": "OAM:6488F9D7867049D3C12588AA002183CA",
+    "issuer": "RAWLPLUG SA",
+    "status": "ok",
+    "warning_or_error": "Uszkodzony pakiet KNF: odzyskano wyłącznie kompletne elementy z potwierdzonym CRC; dalsza część pakietu niedostępna.",
+    "fact_count": 140,
+    "period_end": "2022-06-30",
+    "alternatives": [
+      {
+        "id": "GPW:403315",
+        "source": "GPW",
+        "publication_date": "2022-08-26",
+        "period_end": "2022-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 124,
+        "url": "https://www.gpw.pl/komunikat?geru_id=403315"
+      },
+      {
+        "id": "OAM:7990D75E258CB426C12582FA0033E453",
+        "source": "OAM",
+        "publication_date": "2018-08-31",
+        "period_end": "2018-06-30",
+        "scope": "consolidated",
+        "currency": "EUR",
+        "fact_count": 144,
+        "url": "https://moam.knf.gov.pl/moam.nsf/0/7990D75E258CB426C12582FA0033E453"
+      }
+    ]
+  },
+  {
+    "id": "OAM:ECD14B2C293772D8C12588AA002183C3",
+    "issuer": "LENTEX SA",
+    "status": "error",
+    "warning_or_error": "404 Client Error: Not Found for url: https://moam.knf.gov.pl/mOAM/2022/20220826/u32drxri11_Raport.zip",
+    "fact_count": 0,
+    "period_end": null,
+    "alternatives": [
+      {
+        "id": "GPW:403314",
+        "source": "GPW",
+        "publication_date": "2022-08-26",
+        "period_end": "2022-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 90,
+        "url": "https://www.gpw.pl/komunikat?geru_id=403314"
+      },
+      {
+        "id": "OAM:22DAFB9FECB20CE9C12582FA0033EC86",
+        "source": "OAM",
+        "publication_date": "2018-08-31",
+        "period_end": "2018-06-30",
+        "scope": "consolidated",
+        "currency": "PLN",
+        "fact_count": 100,
+        "url": "https://moam.knf.gov.pl/moam.nsf/0/22DAFB9FECB20CE9C12582FA0033EC86"
+      }
+    ]
+  },
+  {
+    "id": "OAM:6D65F8E1E5536426C125899F006D0480",
+    "issuer": "ZAKŁADY PRZEMYSŁU CUKIERNICZEGO OTMUCHÓW SPÓŁKA AKCYJNA",
+    "status": "ok",
+    "warning_or_error": "Uszkodzony załącznik KNF: pominięto plik z błędem CRC gzip; zachowano niezależnie zweryfikowane formularze i załączniki.",
+    "fact_count": 76,
+    "period_end": "2022-12-31",
+    "alternatives": [
+      {
+        "id": "OAM:D7B5479C6CB20043C125899F00724175",
+        "source": "OAM",
+        "publication_date": "2023-04-28",
+        "period_end": "2022-12-31",
+        "scope": "consolidated",
+        "currency": "EUR",
+        "fact_count": 76,
+        "url": "https://moam.knf.gov.pl/moam.nsf/0/D7B5479C6CB20043C125899F00724175"
+      }
+    ]
+  }
+]

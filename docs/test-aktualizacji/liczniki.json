@@ -1,0 +1,21 @@
+{
+  "expected": {
+    "Spolki": 359,
+    "Finanse": 54757,
+    "Notowania": 1614146,
+    "Publikacje": 23602,
+    "Pochodzenie": 738449,
+    "Pokrycie": 71,
+    "KontekstyPokrycia": 426
+  },
+  "actual": {
+    "Spolki": 359,
+    "Finanse": 54757,
+    "Notowania": 1614146,
+    "Publikacje": 23602,
+    "Pochodzenie": 738449,
+    "Pokrycie": 71,
+    "KontekstyPokrycia": 426
+  },
+  "mismatches": []
+}

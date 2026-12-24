@@ -1,0 +1,72 @@
+﻿miara;grupa;przed;po;zmiana
+Przychody;Sprawozdania finansowe;42016;43813;1797
+EBIT;Sprawozdania finansowe;41813;43980;2167
+Zysk netto;Sprawozdania finansowe;37738;39742;2004
+Zysk netto jednostki dominującej;Sprawozdania finansowe;18526;19411;885
+Zysk przed opodatkowaniem;Sprawozdania finansowe;40361;42472;2111
+Aktywa;Sprawozdania finansowe;31977;33495;1518
+Aktywa obrotowe;Sprawozdania finansowe;13477;15277;1800
+Aktywa trwałe;Sprawozdania finansowe;13319;14696;1377
+Kapitał własny;Sprawozdania finansowe;30568;32426;1858
+Zobowiązania;Sprawozdania finansowe;30990;32944;1954
+Zobowiązania krótkoterminowe;Sprawozdania finansowe;29817;31601;1784
+Zobowiązania długoterminowe;Sprawozdania finansowe;28451;30299;1848
+Środki pieniężne;Sprawozdania finansowe;7215;8927;1712
+Zapasy;Sprawozdania finansowe;4424;6216;1792
+CFO;Sprawozdania finansowe;42272;45284;3012
+CFI;Sprawozdania finansowe;37128;41673;4545
+CFF;Sprawozdania finansowe;39062;43155;4093
+Wynik EBITDA;Sprawozdania finansowe;4250;4438;188
+Dynamika przychodów r/r;Wyniki;32327;34302;1975
+Dynamika EBIT r/r;Wyniki;25483;27404;1921
+Dynamika zysku netto r/r;Wyniki;21181;22772;1591
+Marża operacyjna;Rentowność;34603;36533;1930
+Marża netto;Rentowność;29717;31536;1819
+Marża EBITDA;Rentowność;3585;3705;120
+Marża przepływów operacyjnych;Rentowność;34234;36775;2541
+ROA;Efektywność kapitału;18310;19802;1492
+ROE;Efektywność kapitału;17848;19604;1756
+Rotacja aktywów;Efektywność kapitału;21321;22564;1243
+Mnożnik kapitałowy;Efektywność kapitału;18611;20358;1747
+ROE DuPonta;Efektywność kapitału;13610;14933;1323
+Mediana branży – marża EBIT;Porównanie branżowe;43403;44968;1565
+Pozycja w branży – marża EBIT;Porównanie branżowe;34603;36533;1930
+Wpływ zmiany przychodów na EBIT;Dekompozycja EBIT;28256;30449;2193
+Wpływ zmiany marży na EBIT;Dekompozycja EBIT;28256;30449;2193
+Zmiana EBIT – porównywalna próba;Dekompozycja EBIT;28256;30449;2193
+Current Ratio;Płynność;11371;13189;1818
+Quick Ratio;Płynność;4078;5533;1455
+Cash Ratio;Płynność;5673;7241;1568
+Kapitał obrotowy netto;Płynność;11838;13707;1869
+DSO;Kapitał obrotowy;789;1057;268
+DIO;Kapitał obrotowy;1712;1978;266
+DPO;Kapitał obrotowy;592;684;92
+CCC;Kapitał obrotowy;328;396;68
+Ogólne zadłużenie;Finansowanie;27435;29219;1784
+Udział kapitału własnego;Finansowanie;26007;27860;1853
+Dług finansowy – kredyty i pożyczki;Finansowanie;1663;1810;147
+Dług netto;Finansowanie;1422;1553;131
+Debt to Equity;Finansowanie;1391;1572;181
+Net Debt / EBITDA;Finansowanie;120;130;10
+Pokrycie odsetek;Finansowanie;36;36;0
+Nakłady inwestycyjne (CAPEX);Gotówka i inwestycje;2283;2884;601
+FCF;Gotówka i inwestycje;2265;2833;568
+Cash Conversion Ratio;Gotówka i inwestycje;24453;26477;2024
+Intensywność inwestycji;Gotówka i inwestycje;2132;2651;519
+Odsetek rentownych spółek;Monitor zmian;37738;39742;2004
+Odsetek dodatniego CFO;Monitor zmian;42272;45284;3012
+Przejście do straty;Monitor zmian;27760;29967;2207
+Zysk dodatni i CFO ujemne;Monitor zmian;33145;35802;2657
+Wzrost sprzedaży i spadek EBIT;Monitor zmian;28660;30862;2202
+Spółki z danymi;Pokrycie;53431;54695;1264
+Pokrycie przychodów;Pokrycie;42016;43813;1797
+Pokrycie zysku netto;Pokrycie;37738;39742;2004
+Pokrycie CFO;Pokrycie;42272;45284;3012
+Pokrycie CAPEX;Pokrycie;2283;2884;601
+Kurs zamknięcia;Notowania;1611110;1611110;0
+Zmiana kursu;Notowania;1610751;1610751;0
+Zmiana kursu po 1 sesjach;Reakcja na wyniki;23407;23600;193
+Zmiana kursu po 5 sesjach;Reakcja na wyniki;23404;23597;193
+Zmiana kursu po 20 sesjach;Reakcja na wyniki;23240;23433;193
+P/E na publikacji rocznej;Wycena;2916;3034;118
+P/BV na publikacji rocznej;Wycena;2753;2904;151

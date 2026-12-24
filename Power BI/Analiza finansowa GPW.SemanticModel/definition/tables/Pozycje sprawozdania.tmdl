@@ -1,0 +1,12 @@
+table 'Pozycje sprawozdania'
+	lineageTag: 84746093-29a3-43dc-bcb9-a36bf7221f9c
+
+	column Pozycja
+		dataType: string
+		lineageTag: 80e30feb-da94-49c8-9176-796b4998d87d
+		summarizeBy: none
+		sourceColumn: Pozycja
+
+	partition 'Pozycje sprawozdania' = m
+		mode: import
+		source = #table(type table [Pozycja = text], {{"Przychody"}, {"EBIT"}, {"Zysk netto"}, {"Aktywa"}, {"Aktywa obrotowe"}, {"Aktywa trwałe"}, {"Kapitał własny"}, {"Zobowiązania"}, {"Zobowiązania krótkoterminowe"}, {"Zobowiązania długoterminowe"}, {"Środki pieniężne"}, {"CFO"}, {"CFI"}, {"CFF"}, {"Nakłady inwestycyjne (CAPEX)"}, {"FCF"}})

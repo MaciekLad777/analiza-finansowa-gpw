@@ -1,0 +1,18 @@
+table 'Struktura bilansu'
+	lineageTag: 33b5ff69-052b-4e45-986a-82089d42dfd7
+
+	column Strona
+		dataType: string
+		lineageTag: d60d2944-9fef-47c8-80de-403c186978fa
+		summarizeBy: none
+		sourceColumn: Strona
+
+	column Pozycja
+		dataType: string
+		lineageTag: c201bb16-a92b-47bb-8bb5-63b453caf9e2
+		summarizeBy: none
+		sourceColumn: Pozycja
+
+	partition 'Struktura bilansu' = m
+		mode: import
+		source = #table(type table [Strona=text, Pozycja=text], {{"Aktywa","Aktywa obrotowe"},{"Aktywa","Aktywa trwałe"},{"Finansowanie","Kapitał własny"},{"Finansowanie","Zobowiązania"}})

@@ -1,0 +1,43 @@
+table Spółki
+	lineageTag: 6d022492-5dfc-4c0d-83e4-dfa1a8928498
+
+	column ISIN
+		dataType: string
+		lineageTag: 2017c72d-ea6a-44e5-bafd-46b4153070bd
+		summarizeBy: none
+		sourceColumn: isin
+
+	column Symbol
+		dataType: string
+		lineageTag: 7bf86db3-1d41-4ccc-98eb-30f7566b93ed
+		summarizeBy: none
+		sourceColumn: symbol
+
+	column Nazwa
+		dataType: string
+		lineageTag: b6d90bb3-9684-4000-93ae-ee6a01ab7c2b
+		summarizeBy: none
+		sourceColumn: name
+
+	column Branża
+		dataType: string
+		lineageTag: 542eb1a4-b335-4928-a8c5-3abcd33372d0
+		summarizeBy: none
+		sourceColumn: sector
+
+	column 'Grupa działalności'
+		dataType: string
+		lineageTag: a7a3e6b2-1681-46a6-8727-62984b42416f
+		summarizeBy: none
+		sourceColumn: group
+
+	partition Spółki = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(#"Folder danych" & "/spolki_analityczne.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Selected = Table.SelectColumns(Headers, {"isin", "symbol", "name", "sector", "group"}),
+				    Nulls = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Nulls, {{"isin", type text}, {"symbol", type text}, {"name", type text}, {"sector", type text}, {"group", type text}}, "en-US")
+				in Typed

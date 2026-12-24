@@ -1,0 +1,2072 @@
+{
+  "forms": [
+    {
+      "filing_id": "GPW:101271",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:110607",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:112172",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:122853",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:128861",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:158709",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:165758",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": 1000
+    },
+    {
+      "filing_id": "GPW:167895",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": 1000
+    },
+    {
+      "filing_id": "GPW:171343",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:191400",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": 1000
+    },
+    {
+      "filing_id": "GPW:196485",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": 1000
+    },
+    {
+      "filing_id": "GPW:208708",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:215962",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:215985",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:231506",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:252075",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:256118",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:256328",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:263867",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:268066",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:268471",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:268618",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:268935",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:276937",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:280209",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:280889",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:281933",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:281977",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:28522",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:287572",
+      "separator": ",",
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:288233",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:290347",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:294756",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:295453",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:296175",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:296178",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:296312",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:307104",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:308681",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:31949",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:319596",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:32709",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:327902",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:328388",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:330071",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:330711",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:330740",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:338794",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:341898",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:342393",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:352430",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:355335",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:357072",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:360191",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:361044",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:364002",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:364549",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:364651",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:375555",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:382163",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:386399",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:395770",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:396604",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:397066",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:397517",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:403894",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:407554",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:407834",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:407960",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:41958",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:420854",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:427346",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:427573",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:430477",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:431070",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:43337",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:439906",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:441240",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:442475",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:443133",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:450713",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:452370",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:452993",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:453116",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:455448",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:455449",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:455601",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:455999",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:456116",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:466590",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:466836",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:467493",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:468423",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:471915",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:473418",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:474544",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:476730",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:477091",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:477112",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:477290",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:477777",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:477788",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:487631",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:489177",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:490287",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:490459",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:490637",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:491790",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:500610",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:500759",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:500912",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:501250",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:65282",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:69266",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:78262",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:89684",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:91002",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:91020",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:97393",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:02E8E0E5328C6D38C1257CD90016308B",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:0329938D7C16A847C1258A31005AA2BB",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:0AB43FDB118CAB54C12581E70028B3BB",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:0AF583D4ECCB4E64C1257D4100165860",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:0CB7045C9690569BC12577DE001B8D7B",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:11B0F6B516EA98DFC12584BA0060C8A8",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:1236807C8A530A79C12584B9005D04B2",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:170F1C0FD790D3FFC1258B2400174FFD",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:177E44DAD6345078C12589090029BEF4",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:19CCAC1A341D59E0C12581D20028CA72",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:1CCDB6CD9A529BCCC125884B00584133",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:1FB18523E6939E26C1257EAF001644BE",
+      "separator": ".",
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:202F4B6D94E2779DC1257C23001BB175",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": 1000
+    },
+    {
+      "filing_id": "OAM:28E36450F20A254BC1257E4600166823",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:2C6E2E16527788C5C12575B50037781B",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:2F4F5A249D8E71CBC12586DB00572D3F",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:33070A84441BF7E9C1258B0F001534DA",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:34A5EEF2C50308BFC1257C24001BFAE8",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:353B3A0EFF333797C12580650068B668",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:427BBA4EF893A3A8C1257D4400170FC5",
+      "separator": ".",
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:45643BE693A37DA5C1258D47005E91CD",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:465040E9739026C9C125800B0016360D",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:4C9D661782FC768BC1258BD40076E540",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:4D1D141BFB87AEA1C1257FB1001642E8",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:4E3568842927518CC1258A61005EB03C",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:53D646D5FEB77D14C1258D49005E5FA7",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:5697EEDA0D3D75A0C125828E005F5CF6",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:57AA60D8F5778570C1258B730017672C",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:63FE50485FDBEFE8C125811D00633343",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:6691C5B707FEBFF4C1257A000016667F",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:67C2F72C00AA0A7EC12577270016310C",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:6BDA97F5CFC0A048C12581D10061D72C",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:764BFFB94C7F8150C1257D91001BF78F",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:76B2BD2ED0A04B63C1258B2E0063C468",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:7DBB41F21719C36BC125847A0057B258",
+      "separator": ".",
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:841BAAD681076101C125800D00164C18",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:86C85DF3552CD2B7C1258625005DDBCE",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:8A29C9C182C1D334C1257FB2001668E2",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:8B4C356301A2DD85C1257F00001BE3DA",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:8BA924D1B2B9FF65C1258B3A006E1AA2",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:8DD7D32AC722FA4CC12588B600258813",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:8E1D3B63E87FA510C1258D40007AD6CE",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:9092209637B07E4AC125807200480327",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:91B9523553659B6EC1258CDF00183CA6",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:9A2DF66BB9DD464BC1257619001D6DF2",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:9CC81D67FCF410C8C1258EB200206905",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:A59E8E67F3B1B35BC1258404005AE8EF",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:A87D20F4FD27F0FDC125862D0062B808",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:ACC7A817E3F16D7CC12586260074D2E2",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:AFE2CC8BA3272271C125806B005D677D",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:BCEA472D52ABFE5FC1258BD40076EDCA",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:BEDC1C09F971ACC2C12585B400610CF8",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:C2ECD91F3886CC0CC1257BCC0016058B",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": 1000
+    },
+    {
+      "filing_id": "OAM:C3F7883475FFEB35C1257FB30016A5E4",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:C791CA9BC74A5E04C12585F100578717",
+      "separator": ".",
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:CE2A456D267746EEC1257A6C0017058B",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:CEB106CD0625A8BCC12577DE001B8C30",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:D26DEDEED973DA31C125816B000D201C",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:D462741008A2FBF7C1257CD8001656D6",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:D61F9DF8A72318E6C1257482004989D7",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:D8F9AF337E9ABAA2C125789300170D0C",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:DB047FB311F98F71C1257E3E00162130",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:DC5D6359935DA7ACC12585F400479A72",
+      "separator": ".",
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:E2210DA34EB64544C1258BA300583DB9",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:E2811E25138EB453C1257A770016299A",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": 1000
+    },
+    {
+      "filing_id": "OAM:E29445975E6E858DC1258CA70020D565",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:E33452D3070201E0C1257D90001BAEDF",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:E3778C5B85E67A07C1257949001DB44B",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:E46F868A2DF596A2C1258C910057DCFD",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:E74E3C0B59559ECFC1257A5500163253",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": 1000
+    },
+    {
+      "filing_id": "OAM:EBBD114C5F8FEC12C12584C1005F58D5",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:F1C77A7DBAED05E9C1257728001618C0",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:F31B25523863610CC12575B50037762D",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:F6F572B0FA0B3BDFC1258DE8007CCC5F",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:FD1B7A23615D71A1C125816A005B3C3A",
+      "separator": ",",
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:397516",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:404313",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:220680",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:243702",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:252070",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:282655",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:9D9FACD6D20647ECC12581300062BE34",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:291484",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:23480",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:256563",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:264280",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:269525",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:375682",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:382932",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:386588",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:397800",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:405126",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:408103",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:421138",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:428001",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:431623",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:442285",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:453089",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:456446",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:432372",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:474215",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:2C8358F0D33BA265C1258D100053D8D3",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:491249",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:F1E338BF51CDCF33C1258E130055DFD1",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:465174",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:0D964A0D34151449C1258C7C0017AD78",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:2279F86C02A43E9AC1257EB000168D33",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:A68DCC37A410FC1EC1257EFD001BEB86",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:6BEF5DF411E451B8C12580200016D628",
+      "separator": ".",
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:4790026AEA918EF9C125806B005D8103",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:134C633A08BD7889C12581240059C542",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:D797C30900AB6E2BC125816B00130F98",
+      "separator": ".",
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:12242BAD2DD914D9C12581DE005D8A4A",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:5CBEC1EEB025A669C125829500266C00",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:D85DF9B68105DCBCC125830C005906AF",
+      "separator": ".",
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:0CE44DB7D730F1D7C125834C005EF252",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:6CF1999E479F39EDC12584000057E89E",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:0CA2D3B652B9DF83C125856F0057FC16",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:220505",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:71CCF582661CE589C1257D8F001BB709",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:239663",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:789CD0E0A99C21BBC1257EC70046BDA1",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:243415",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:8D7993C3429EC650C1257EF9001BAD8B",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:263100",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:263170",
+      "separator": ",",
+      "correct_currency": null,
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:497200",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:256420",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:264104",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:208814",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:8081A174DF1EFB2EC1257CDA001713C9",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:4064089174D692B1C1258EB3005E4F1B",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:184740",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:4F97A5FD72BCE463C1257B6D0016DDED",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:191156",
+      "separator": ".",
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:B0BFA50379D14F34C1257BC60016077F",
+      "separator": ".",
+      "correct_currency": "PLN",
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:196114",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:2418FE9C9FA8A3D9C1257C1B001BA603",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:203719",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:203746",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:216248",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:220867",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:20826FD9CCA0245CC1257D91001C4E14",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:227767",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:232276",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:21C45354DD989A10C1257E470016E335",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:238553",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:244082",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:3BB5BFDCADE102BEC1257F00001BE4FD",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:252029",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:251995",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:280225",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:306036",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:306033",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:328381",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:328378",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:352127",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:352126",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:373529",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:373530",
+      "separator": ".",
+      "correct_currency": null,
+      "unit_multiplier": 1000,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:208624",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:210813",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:216467",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:216428",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:216579",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:216655",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:220645",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "OAM:127E1BEFAB9386E4C1257D91001BF61B",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:227990",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:231924",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:239396",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:239438",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:239296",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    },
+    {
+      "filing_id": "GPW:240097",
+      "separator": null,
+      "correct_currency": "PLN",
+      "unit_multiplier": 1,
+      "eur_multiplier": null
+    }
+  ],
+  "pdf_grouping": {
+    "OAM:02E8E0E5328C6D38C1257CD90016308B": ".",
+    "OAM:0A1C0CC0B9432483C1257B6D00165F3C": ".",
+    "OAM:10C8010301311BEEC1257BD80016EAFC": ".",
+    "OAM:1B94DD8C84199154C1257E1C00162953": ".",
+    "OAM:1E1D0B025E1B0E04C1257AB7001BE3F6": ".",
+    "OAM:1FB18523E6939E26C1257EAF001644BE": ".",
+    "OAM:34A5EEF2C50308BFC1257C24001BFAE8": ".",
+    "OAM:6691C5B707FEBFF4C1257A000016667F": ".",
+    "OAM:7735638D9EB49404C125802000163BBB": ".",
+    "OAM:8B4C356301A2DD85C1257F00001BE3DA": ".",
+    "OAM:90B5306156D53601C1257E4600163AEA": ".",
+    "OAM:B8445EDC8F791728C1258065002DD9EE": ".",
+    "OAM:CE2A456D267746EEC1257A6C0017058B": ".",
+    "OAM:DBF36E9BED98D5A2C12578FE001856C8": ".",
+    "OAM:E3778C5B85E67A07C1257949001DB44B": "."
+  }
+}

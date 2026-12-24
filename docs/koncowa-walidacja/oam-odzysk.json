@@ -1,0 +1,98 @@
+[
+  {
+    "id": "OAM:6488F9D7867049D3C12588AA002183CA",
+    "original_sha256": "507d34ae25f30814d5512e932107d3e043a23724407892f1310ed9adad40012c",
+    "original_bytes": 19202048,
+    "verified_members": [
+      "FORM-INF/form.xml",
+      "E-forms/",
+      "Attachment/",
+      "E-forms/4lxpm42571.zip",
+      "E-forms/t6xhk325i1.zip",
+      "E-forms/zpz59q25s1.zip",
+      "E-forms/j6c77k2641.zip",
+      "E-forms/2g510p26f1.zip",
+      "FORM_EXT/",
+      "FORM_EXT/if7d5qswx1.xsd",
+      "FORM_EXT/extensions.xml",
+      "Attachment/j6c77k2641/GK Rawlplug_SSF_2022Q2_sig.pdf"
+    ],
+    "omitted_members": [
+      "Attachment/j6c77k2641/GK Rawlplug_SZ_2022Q2_sig.pdf"
+    ],
+    "warning": "Uszkodzony pakiet KNF: odzyskano wyłącznie kompletne elementy z potwierdzonym CRC; dalsza część pakietu niedostępna.",
+    "facts": 140,
+    "xbrl": 0,
+    "pdf_rows": 390,
+    "period_end": "2022-06-30",
+    "scope": "consolidated",
+    "currency": "PLN",
+    "unit_multiplier": 1000
+  },
+  {
+    "id": "OAM:6D65F8E1E5536426C125899F006D0480",
+    "original_sha256": "be33b7cfcd538efb609132e14258ff2e8f1155b699fea0dd0e818dd4e665607a",
+    "original_bytes": 20373921,
+    "verified_members": [
+      "FORM-INF/form.xml",
+      "E-forms/",
+      "Attachment/",
+      "E-forms/9rjysf2mp1.zip",
+      "E-forms/vp90bj2n41.zip",
+      "E-forms/gbwsox2nh1.zip",
+      "E-forms/9fvxxa2np1.zip",
+      "FORM_EXT/",
+      "FORM_EXT/eq5wthuu91.xsd",
+      "FORM_EXT/extensions.xml",
+      "Attachment/9fvxxa2np1/ZPC_ListP_2022-12-31_pl.xhtml",
+      "Attachment/9fvxxa2np1/ZPC_ListP_2022-12-31_pl.xhtml.xades",
+      "Attachment/9fvxxa2np1/ZPC_JSF_2022-12-31_pl.xhtml.xades",
+      "Attachment/9fvxxa2np1/ZPC_SZzD_2022-12-31_pl.xhtml",
+      "Attachment/9fvxxa2np1/ZPC_SZzD_2022-12-31_pl.xhtml.xades",
+      "Attachment/9fvxxa2np1/ZPC_OcenaRN_RJ_2022-12-31_pl.xhtml",
+      "Attachment/9fvxxa2np1/ZPC_OswRN_RJ_2022-12-31_pl.xhtml",
+      "Attachment/9fvxxa2np1/ZPC_SzB_MSR_PL_2022-12-31.xhtml",
+      "Attachment/9fvxxa2np1/ZPC_SzB_MSR_PL_2022-12-31.xhtml.xades"
+    ],
+    "omitted_members": [
+      "Attachment/9fvxxa2np1/ZPC_JSF_2022-12-31_pl.xhtml"
+    ],
+    "warning": "Uszkodzony załącznik KNF: pominięto plik z błędem CRC gzip; zachowano niezależnie zweryfikowane formularze i załączniki.",
+    "facts": 76,
+    "xbrl": 0,
+    "pdf_rows": 0,
+    "period_end": "2022-12-31",
+    "scope": "standalone",
+    "currency": "PLN",
+    "unit_multiplier": 1000
+  },
+  {
+    "id": "OAM:9CC074DF58E4C946C12585DF001F280E",
+    "original_sha256": "a31876bb6f06cb54ccd05e93654eecf8b2a9e23c212676e41f77cd0ddca11e0a",
+    "original_bytes": 2818048,
+    "verified_members": [
+      "FORM-INF/form.xml",
+      "E-forms/",
+      "Attachment/",
+      "E-forms/4lxpm42571.zip",
+      "E-forms/t6xhk325i1.zip",
+      "E-forms/zpz59q25s1.zip",
+      "E-forms/j6c77k2641.zip",
+      "E-forms/2g510p26f1.zip",
+      "FORM_EXT/",
+      "FORM_EXT/i508gkj7i1.xsd",
+      "FORM_EXT/extensions.xml"
+    ],
+    "omitted_members": [
+      "Attachment/j6c77k2641/Skonsolid_Sprawozdania_MSSF_wg_UE_30 06 2020.pdf"
+    ],
+    "warning": "Uszkodzony pakiet KNF: odzyskano wyłącznie kompletne elementy z potwierdzonym CRC; dalsza część pakietu niedostępna.",
+    "facts": 186,
+    "xbrl": 0,
+    "pdf_rows": 0,
+    "period_end": "2020-06-30",
+    "scope": "consolidated",
+    "currency": "PLN",
+    "unit_multiplier": 1000
+  }
+]

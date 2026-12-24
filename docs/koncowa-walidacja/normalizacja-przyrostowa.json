@@ -1,0 +1,30 @@
+[
+  {
+    "id": "GPW:403315",
+    "currency": "PLN",
+    "unit_multiplier": 1000,
+    "percentage_cells_cleared": 0,
+    "minority_equity_reclassified": 0
+  },
+  {
+    "id": "OAM:6488F9D7867049D3C12588AA002183CA",
+    "currency": "PLN",
+    "unit_multiplier": 1000,
+    "percentage_cells_cleared": 0,
+    "minority_equity_reclassified": 0
+  },
+  {
+    "id": "GPW:359781",
+    "currency": "PLN",
+    "unit_multiplier": 1000,
+    "percentage_cells_cleared": 0,
+    "minority_equity_reclassified": 0
+  },
+  {
+    "id": "OAM:9CC074DF58E4C946C12585DF001F280E",
+    "currency": "PLN",
+    "unit_multiplier": 1000,
+    "percentage_cells_cleared": 0,
+    "minority_equity_reclassified": 0
+  }
+]

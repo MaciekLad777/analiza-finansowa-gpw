@@ -1,0 +1,195 @@
+[
+  {
+    "id": "OAM:DD7D474592572B34C12577900017537B",
+    "variants": [
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2010/20100831/hyopezs0c2_Raport.zip?download=1",
+        "status": 404,
+        "bytes": 159,
+        "headers": {
+          "Content-Length": "159",
+          "Accept-Ranges": null,
+          "Content-Range": null,
+          "ETag": null
+        }
+      },
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2010/20100831/hyopezs0c2_Raport.zip?raw=1",
+        "status": 404,
+        "bytes": 159,
+        "headers": {
+          "Content-Length": "159",
+          "Accept-Ranges": null,
+          "Content-Range": null,
+          "ETag": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "OAM:647DE6CE7BBA2A79C12578FE0020F7F0",
+    "variants": [
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2011/20110831/vzqrt9kbn2_Raport.zip?download=1",
+        "status": 404,
+        "bytes": 159,
+        "headers": {
+          "Content-Length": "159",
+          "Accept-Ranges": null,
+          "Content-Range": null,
+          "ETag": null
+        }
+      },
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2011/20110831/vzqrt9kbn2_Raport.zip?raw=1",
+        "status": 404,
+        "bytes": 159,
+        "headers": {
+          "Content-Length": "159",
+          "Accept-Ranges": null,
+          "Content-Range": null,
+          "ETag": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "OAM:54EAA7963000E9ABC12585DF001F27ED",
+    "variants": [
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2020/20200910/rt9xm7pm01_Raport.zip?download=1",
+        "status": 404,
+        "bytes": 159,
+        "headers": {
+          "Content-Length": "159",
+          "Accept-Ranges": null,
+          "Content-Range": null,
+          "ETag": null
+        }
+      },
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2020/20200910/rt9xm7pm01_Raport.zip?raw=1",
+        "status": 404,
+        "bytes": 159,
+        "headers": {
+          "Content-Length": "159",
+          "Accept-Ranges": null,
+          "Content-Range": null,
+          "ETag": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "OAM:9CC074DF58E4C946C12585DF001F280E",
+    "variants": [
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2020/20200910/jhe5bxpml1_Raport.zip?download=1",
+        "status": 200,
+        "bytes": 2818048,
+        "headers": {
+          "Content-Length": "2818048",
+          "Accept-Ranges": "bytes",
+          "Content-Range": null,
+          "ETag": null
+        },
+        "error": "File is not a zip file"
+      },
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2020/20200910/jhe5bxpml1_Raport.zip?raw=1",
+        "status": 200,
+        "bytes": 2818048,
+        "headers": {
+          "Content-Length": "2818048",
+          "Accept-Ranges": "bytes",
+          "Content-Range": null,
+          "ETag": null
+        },
+        "error": "File is not a zip file"
+      }
+    ]
+  },
+  {
+    "id": "OAM:0C2C6D2ECCC4F37DC12585DF001F213B",
+    "variants": [
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2020/20200910/m7ff2mp9q1_Raport.zip?download=1",
+        "status": 404,
+        "bytes": 159,
+        "headers": {
+          "Content-Length": "159",
+          "Accept-Ranges": null,
+          "Content-Range": null,
+          "ETag": null
+        }
+      },
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2020/20200910/m7ff2mp9q1_Raport.zip?raw=1",
+        "status": 404,
+        "bytes": 159,
+        "headers": {
+          "Content-Length": "159",
+          "Accept-Ranges": null,
+          "Content-Range": null,
+          "ETag": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "OAM:6488F9D7867049D3C12588AA002183CA",
+    "variants": [
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2022/20220826/metxezrkl1_Raport.zip?download=1",
+        "status": 200,
+        "bytes": 19202048,
+        "headers": {
+          "Content-Length": "19202048",
+          "Accept-Ranges": "bytes",
+          "Content-Range": null,
+          "ETag": null
+        },
+        "error": "File is not a zip file"
+      },
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2022/20220826/metxezrkl1_Raport.zip?raw=1",
+        "status": 200,
+        "bytes": 19202048,
+        "headers": {
+          "Content-Length": "19202048",
+          "Accept-Ranges": "bytes",
+          "Content-Range": null,
+          "ETag": null
+        },
+        "error": "File is not a zip file"
+      }
+    ]
+  },
+  {
+    "id": "OAM:ECD14B2C293772D8C12588AA002183C3",
+    "variants": [
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2022/20220826/u32drxri11_Raport.zip?download=1",
+        "status": 404,
+        "bytes": 159,
+        "headers": {
+          "Content-Length": "159",
+          "Accept-Ranges": null,
+          "Content-Range": null,
+          "ETag": null
+        }
+      },
+      {
+        "url": "https://moam.knf.gov.pl/mOAM/2022/20220826/u32drxri11_Raport.zip?raw=1",
+        "status": 404,
+        "bytes": 159,
+        "headers": {
+          "Content-Length": "159",
+          "Accept-Ranges": null,
+          "Content-Range": null,
+          "ETag": null
+        }
+      }
+    ]
+  }
+]

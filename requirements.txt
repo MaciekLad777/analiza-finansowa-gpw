@@ -1,0 +1,6 @@
+requests>=2.31,<3
+lxml>=5,<7
+xlrd>=2,<3
+pypdf>=5,<8
+tzdata>=2024.1
+pymupdf==1.28.2

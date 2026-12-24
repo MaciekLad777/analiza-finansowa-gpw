@@ -1,0 +1,63 @@
+23:12:29 [INF] Starting File command
+
+Exporting to file...
+
+23:12:30 [INF] Command Complete, writing output file
+
+23:12:30 [INF] Query 1 Completed (1 row returned)
+
+23:12:30 [INF] Query results written to file
+
+23:12:30 [INF] liczniki.csv saved
+
+23:12:30 [INF] Finished FILE command
+
+{"expected": {"Spolki": 359, "Finanse": 54769, "Notowania": 1614146, "Publikacje": 23602, "Pochodzenie": 738872, "Pokrycie": 71, "KontekstyPokrycia": 426}, "actual": {"Spolki": 359, "Finanse": 54769, "Notowania": 1614146, "Publikacje": 23602, "Pochodzenie": 738872, "Pokrycie": 71, "KontekstyPokrycia": 426}, "mismatches": []}
+
+23:12:38 [INF] Starting File command
+
+Exporting to file...
+
+23:12:40 [INF] Command Complete, writing output file
+
+23:12:41 [INF] Query 1 Completed (1 103 rows returned)
+
+23:12:41 [INF] Query results written to file
+
+23:12:41 [INF] wyniki-dax-finanse.csv saved
+
+23:12:41 [INF] Finished FILE command
+
+23:12:42 [INF] Starting File command
+
+Exporting to file...
+
+23:12:43 [INF] Command Complete, writing output file
+
+23:12:43 [INF] Query 1 Completed (359 rows returned)
+
+23:12:43 [INF] Query results written to file
+
+23:12:43 [INF] wyniki-dax-rynek.csv saved
+
+23:12:43 [INF] Finished FILE command
+
+Porównane wyniki: 73105 Rozbieżności: 0 Brakujące rekordy: 0
+
+23:12:45 [INF] Starting File command
+
+Exporting to file...
+
+23:12:46 [INF] Command Complete, writing output file
+
+23:12:46 [INF] Query 1 Completed (7 rows returned)
+
+23:12:46 [INF] Query results written to file
+
+23:12:46 [INF] wyniki-dax-zrodla.csv saved
+
+23:12:46 [INF] Finished FILE command
+
+Emitenci: 7; pozycje: 24; rozbieżności: 0
+
+Local model validated. Save the project in Power BI Desktop to persist its refreshed cache.

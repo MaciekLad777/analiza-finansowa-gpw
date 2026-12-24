@@ -1,0 +1,54 @@
+table Pochodzenie
+	lineageTag: 42c2735a-37ae-4370-8710-c7fc55e2c921
+
+	column period_id
+		dataType: string
+		lineageTag: e160c37b-01bb-4ea1-884c-0f3300bb8493
+		summarizeBy: none
+		sourceColumn: period_id
+
+	column metric
+		dataType: string
+		lineageTag: a7a631c9-bef7-41f9-ac07-617ea302f181
+		summarizeBy: none
+		sourceColumn: metric
+
+	column method
+		dataType: string
+		lineageTag: 9e73a0c2-0846-4ba3-a906-553cd6498ea3
+		summarizeBy: none
+		sourceColumn: method
+
+	column filings
+		dataType: string
+		lineageTag: eb8ee65c-4783-48ea-ab5e-863177201f0e
+		summarizeBy: none
+		sourceColumn: filings
+
+	column 'Metoda analityczna'
+		dataType: string
+		lineageTag: 78116b50-5d70-4aad-b248-d23d259f9b70
+		summarizeBy: none
+		sourceColumn: Metoda analityczna
+
+	partition Pochodzenie = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(#"Folder danych" & "/pochodzenie_danych.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Selected = Table.SelectColumns(Headers, {"period_id", "metric", "method", "filings"}),
+				    Nulls = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Nulls, {{"period_id", type text}, {"metric", type text}, {"method", type text}, {"filings", type text}}, "en-US"),
+				    Methods = Table.AddColumn(Typed,"Metoda analityczna", each
+				        if [method] = null then "Brak oznaczenia"
+				        else if Text.StartsWith([method],"raport_bieżący") then "Raport bieżący"
+				        else if Text.StartsWith([method],"kolumna_porównawcza") then "Kolumna porównawcza"
+				        else if Text.Contains([method],"XBRL") then "Kontekst XBRL"
+				        else if Text.StartsWith([method],"PDF") then "Ekstrakcja PDF"
+				        else if Text.Contains([method],"różnica") or Text.Contains([method],"FY+YTD") then "Rekonstrukcja z danych narastających"
+				        else if Text.Contains([method],"TTM") or Text.Contains([method],"suma_4") then "Rekonstrukcja TTM"
+				        else if Text.Contains([method],"konsolidacji") then "Rozdzielenie konsolidacji"
+				        else if Text.Contains([method],"kwartał") or Text.Contains([method],"okres_odtworzony") then "Odtworzenie okresu"
+				        else "Pozostałe przekształcenia", type text)
+				in Methods

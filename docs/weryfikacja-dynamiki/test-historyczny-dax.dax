@@ -1,0 +1,32 @@
+EVALUATE
+FILTER(SUMMARIZECOLUMNS(
+    'Finanse'[period_id], 'Spółki'[ISIN],
+    TREATAS({"PL11BTS00015", "PLADVPL00029", "PLAMICA00010", "PLARTFX00011", "PLATM0000021", "PLBEST000010", "PLBOWM000019", "PLCFRPT00013", "PLCOMPR00010", "PLDINPL00011", "PLDMDVL00012", "PLDRG0000013", "PLEURCH00011", "PLFEERM00018", "PLFSTFC00012", "PLGPW0000017", "PLHRDEX00021", "PLIDMSA00044", "PLLPP0000011", "PLLUBAW00013", "PLMBION00016", "PLMOBRK00013", "PLMWTRD00013", "PLNNGRP00011", "PLONCTH00011", "PLOPTTC00011", "PLPEKAO00016", "PLPEKPL00010", "PLPGER000010", "PLPHN0000014", "PLPLSEP00013", "PLR220000018", "PLSARE000013", "PLSOFTB00016", "PLTSQGM00016", "PLTWRNV00013", "PLVNTIN00011", "PLVRCM000016", "PLWRTPL00027"}, 'Spółki'[ISIN]),
+    "_rows", COUNTROWS('Finanse'),
+    "Przychody", [Przychody],
+    "EBIT", [EBIT],
+    "Zysk netto", [Zysk netto],
+    "Zysk netto jednostki dominującej", [Zysk netto jednostki dominującej],
+    "Zysk przed opodatkowaniem", [Zysk przed opodatkowaniem],
+    "Aktywa", [Aktywa],
+    "Aktywa obrotowe", [Aktywa obrotowe],
+    "Aktywa trwałe", [Aktywa trwałe],
+    "Kapitał własny", [Kapitał własny],
+    "Zobowiązania", [Zobowiązania],
+    "Zobowiązania krótkoterminowe", [Zobowiązania krótkoterminowe],
+    "Zobowiązania długoterminowe", [Zobowiązania długoterminowe],
+    "Środki pieniężne", [Środki pieniężne],
+    "Zapasy", [Zapasy],
+    "CFO", [CFO],
+    "CFI", [CFI],
+    "CFF", [CFF],
+    "Marża operacyjna", [Marża operacyjna],
+    "Marża netto", [Marża netto],
+    "ROA", [ROA],
+    "ROE", [ROE],
+    "Current Ratio", [Current Ratio],
+    "Ogólne zadłużenie", [Ogólne zadłużenie],
+    "Cash Conversion Ratio", [Cash Conversion Ratio],
+    "FCF", [FCF]
+), [_rows] > 0)
+ORDER BY 'Finanse'[period_id]

@@ -1,0 +1,36 @@
+{
+  "quick_check": "ok",
+  "foreign_key_violations": 0,
+  "companies": 359,
+  "quotes": 1614146,
+  "filings": 43451,
+  "latest_quote": "2026-12-22",
+  "latest_filing": "2026-12-23",
+  "filing_status": [
+    [
+      "GPW",
+      "no_numeric_data",
+      1956
+    ],
+    [
+      "GPW",
+      "ok",
+      26909
+    ],
+    [
+      "OAM",
+      "error",
+      8
+    ],
+    [
+      "OAM",
+      "no_numeric_data",
+      24
+    ],
+    [
+      "OAM",
+      "ok",
+      14554
+    ]
+  ]
+}

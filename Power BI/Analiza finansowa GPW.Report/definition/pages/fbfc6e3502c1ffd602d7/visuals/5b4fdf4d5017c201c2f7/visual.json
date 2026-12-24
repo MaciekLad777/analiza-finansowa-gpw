@@ -1,0 +1,365 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "5b4fdf4d5017c201c2f7",
+  "position": {
+    "x": 32,
+    "y": 678,
+    "z": 67832,
+    "width": 1856,
+    "height": 355,
+    "tabOrder": 67832
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 1
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Kapitał obrotowy – porównanie spółek'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 10,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Spółki"
+                    }
+                  },
+                  "Property": "Nazwa"
+                }
+              },
+              "queryRef": "Spółki.Nazwa",
+              "nativeQueryRef": "Nazwa",
+              "displayName": "Nazwa"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Spółki"
+                    }
+                  },
+                  "Property": "ISIN"
+                }
+              },
+              "queryRef": "Spółki.ISIN",
+              "nativeQueryRef": "ISIN",
+              "displayName": "ISIN"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – Aktywa obrotowe"
+                }
+              },
+              "queryRef": "Finanse.Raport – Aktywa obrotowe",
+              "nativeQueryRef": "Raport – Aktywa obrotowe",
+              "displayName": "Aktywa obrotowe"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – Zobowiązania krótkoterminowe"
+                }
+              },
+              "queryRef": "Finanse.Raport – Zobowiązania krótkoterminowe",
+              "nativeQueryRef": "Raport – Zobowiązania krótkoterminowe",
+              "displayName": "Zobowiązania krótkoterminowe"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – Kapitał obrotowy netto"
+                }
+              },
+              "queryRef": "Finanse.Raport – Kapitał obrotowy netto",
+              "nativeQueryRef": "Raport – Kapitał obrotowy netto",
+              "displayName": "Kapitał obrotowy netto"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – Current Ratio"
+                }
+              },
+              "queryRef": "Finanse.Raport – Current Ratio",
+              "nativeQueryRef": "Raport – Current Ratio",
+              "displayName": "Current Ratio"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – Quick Ratio"
+                }
+              },
+              "queryRef": "Finanse.Raport – Quick Ratio",
+              "nativeQueryRef": "Raport – Quick Ratio",
+              "displayName": "Quick Ratio"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – DSO"
+                }
+              },
+              "queryRef": "Finanse.Raport – DSO",
+              "nativeQueryRef": "Raport – DSO",
+              "displayName": "DSO"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – DIO"
+                }
+              },
+              "queryRef": "Finanse.Raport – DIO",
+              "nativeQueryRef": "Raport – DIO",
+              "displayName": "DIO"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – DPO"
+                }
+              },
+              "queryRef": "Finanse.Raport – DPO",
+              "nativeQueryRef": "Raport – DPO",
+              "displayName": "DPO"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Finanse"
+                    }
+                  },
+                  "Property": "Raport – CCC"
+                }
+              },
+              "queryRef": "Finanse.Raport – CCC",
+              "nativeQueryRef": "Raport – CCC",
+              "displayName": "CCC"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "autoSizeColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "label": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Agregat'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+table 'Horyzont sesji'
+	lineageTag: 415c7b73-483d-4deb-bdb8-1105e00c54e6
+
+	column Horyzont
+		dataType: string
+		lineageTag: 284109c7-613c-407e-a194-2ce2290b5c5e
+		summarizeBy: none
+		sourceColumn: Horyzont
+
+	partition 'Horyzont sesji' = m
+		mode: import
+		source = #table(type table [Horyzont = text], {{"01 sesja"}, {"05 sesji"}, {"20 sesji"}})

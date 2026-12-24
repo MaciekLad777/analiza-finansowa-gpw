@@ -1,0 +1,100 @@
+[
+  {
+    "id": "GPW:359777",
+    "old_currency": "EUR",
+    "new_currency": "PLN",
+    "multiplier": 1000,
+    "source_revenue_pln": 5372618000,
+    "values_pln": [
+      5372618000.0,
+      825156000.0
+    ],
+    "source": "https://www.bankier.pl/static/att/emitent/2020-09/Selected_financial_data_H12020_202009101509320914.pdf#page=2",
+    "facts": 138
+  },
+  {
+    "id": "OAM:1C96365F9635407BC12582F8000AF182",
+    "old_currency": "EUR",
+    "new_currency": "PLN",
+    "multiplier": 1000,
+    "source_revenue_pln": 4877029000,
+    "values_pln": [
+      4877029000.0,
+      906538000.0
+    ],
+    "source": "https://financialfilings.com/filings/grupaazoty/interim-quarterly-report/2018/6365692/",
+    "facts": 156
+  },
+  {
+    "id": "GPW:403314",
+    "old_currency": "EUR",
+    "new_currency": "PLN",
+    "multiplier": 1000,
+    "source_revenue_pln": 198988000,
+    "values_pln": [
+      198988000.0
+    ],
+    "source": "https://www.lentex.pl/wp-content/uploads/2022/08/Raport-2Q-2022.pdf#page=6",
+    "facts": 90
+  },
+  {
+    "id": "GPW:403315",
+    "old_currency": "EUR",
+    "new_currency": "PLN",
+    "multiplier": 1000,
+    "source_revenue_pln": 628198000,
+    "values_pln": [
+      628198000.0,
+      310028000.0
+    ],
+    "source": "https://company.rawlplug.com/wp-content/uploads/2022/08/GK-Rawlplug_SZ_2022Q2_sig.pdf#page=14",
+    "facts": 124
+  },
+  {
+    "id": "OAM:6488F9D7867049D3C12588AA002183CA",
+    "old_currency": "EUR",
+    "new_currency": "PLN",
+    "multiplier": 1000,
+    "source_revenue_pln": 628198000,
+    "values_pln": [
+      628198000.0,
+      310028000.0
+    ],
+    "source": "https://company.rawlplug.com/wp-content/uploads/2022/08/GK-Rawlplug_SZ_2022Q2_sig.pdf#page=14",
+    "facts": 140
+  },
+  {
+    "id": "GPW:359781",
+    "old_currency": "EUR",
+    "new_currency": "PLN",
+    "multiplier": 1000,
+    "source_revenue_pln": 65149000,
+    "values_pln": [
+      65149000.0,
+      240000.0,
+      67673000.0,
+      38114000.0,
+      99000.0,
+      38572000.0
+    ],
+    "source": "https://www.pb.pl/static/att/emitent/2021-09/Skonsolid-Sprawozdania-MSSF-wg-UE-30-06-2021-GK-Selvita_202109221311491001.pdf#page=5",
+    "facts": 186
+  },
+  {
+    "id": "OAM:9CC074DF58E4C946C12585DF001F280E",
+    "old_currency": "EUR",
+    "new_currency": "PLN",
+    "multiplier": 1000,
+    "source_revenue_pln": 65149000,
+    "values_pln": [
+      65149000.0,
+      240000.0,
+      67673000.0,
+      38114000.0,
+      99000.0,
+      38572000.0
+    ],
+    "source": "https://www.pb.pl/static/att/emitent/2021-09/Skonsolid-Sprawozdania-MSSF-wg-UE-30-06-2021-GK-Selvita_202109221311491001.pdf#page=5",
+    "facts": 186
+  }
+]

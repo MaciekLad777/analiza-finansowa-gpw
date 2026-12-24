@@ -1,0 +1,256 @@
+[
+  {
+    "id": "OAM:DD7D474592572B34C12577900017537B",
+    "corrections": [],
+    "appform": {
+      "url": "https://moam.knf.gov.pl/moam.nsf/AppForm?readForm&rok=2010&kat=20100831&plik=hyopezs0c2_Raport.zip",
+      "status": 200,
+      "size": 1049,
+      "type": "application/x-java-jnlp-file",
+      "snippet": ""
+    }
+  },
+  {
+    "id": "OAM:647DE6CE7BBA2A79C12578FE0020F7F0",
+    "corrections": [],
+    "appform": {
+      "url": "https://moam.knf.gov.pl/moam.nsf/AppForm?readForm&rok=2011&kat=20110831&plik=vzqrt9kbn2_Raport.zip",
+      "status": 200,
+      "size": 1049,
+      "type": "application/x-java-jnlp-file",
+      "snippet": ""
+    }
+  },
+  {
+    "id": "OAM:54EAA7963000E9ABC12585DF001F27ED",
+    "corrections": [
+      [
+        "0/FB57599495E5A022C12582F9001F6037",
+        "Raport korygowany"
+      ]
+    ],
+    "appform": {
+      "url": "https://moam.knf.gov.pl/moam.nsf/AppForm?readForm&rok=2020&kat=20200910&plik=rt9xm7pm01_Raport.zip",
+      "status": 200,
+      "size": 1049,
+      "type": "application/x-java-jnlp-file",
+      "snippet": ""
+    }
+  },
+  {
+    "id": "OAM:9CC074DF58E4C946C12585DF001F280E",
+    "corrections": [
+      [
+        "0/E903E79E22D18EB3C1258758001CC305",
+        "PSr"
+      ],
+      [
+        "0/9DA53CD19B67CA10C12588BD002717CF",
+        "PSr"
+      ],
+      [
+        "0/C1CC74BE0CF2BC3FC12588DA005F80B8",
+        "PSr"
+      ],
+      [
+        "0/014F7C910B1DB69EC1258A3700309E8D",
+        "PSr"
+      ],
+      [
+        "0/6ABBD297A001A10BC1258A40005DB8C7",
+        "PSr"
+      ],
+      [
+        "0/C37A31F22F1D75D6C1258BA1007C7A49",
+        "PSr"
+      ]
+    ],
+    "appform": {
+      "url": "https://moam.knf.gov.pl/moam.nsf/AppForm?readForm&rok=2020&kat=20200910&plik=jhe5bxpml1_Raport.zip",
+      "status": 200,
+      "size": 1049,
+      "type": "application/x-java-jnlp-file",
+      "snippet": ""
+    }
+  },
+  {
+    "id": "OAM:0C2C6D2ECCC4F37DC12585DF001F213B",
+    "corrections": [
+      [
+        "0/1C96365F9635407BC12582F8000AF182",
+        "Raport korygowany"
+      ]
+    ],
+    "appform": {
+      "url": "https://moam.knf.gov.pl/moam.nsf/AppForm?readForm&rok=2020&kat=20200910&plik=m7ff2mp9q1_Raport.zip",
+      "status": 200,
+      "size": 1049,
+      "type": "application/x-java-jnlp-file",
+      "snippet": ""
+    }
+  },
+  {
+    "id": "OAM:6488F9D7867049D3C12588AA002183CA",
+    "corrections": [
+      [
+        "0/7990D75E258CB426C12582FA0033E453",
+        "Raport korygowany"
+      ]
+    ],
+    "appform": {
+      "url": "https://moam.knf.gov.pl/moam.nsf/AppForm?readForm&rok=2022&kat=20220826&plik=metxezrkl1_Raport.zip",
+      "status": 200,
+      "size": 1049,
+      "type": "application/x-java-jnlp-file",
+      "snippet": ""
+    }
+  },
+  {
+    "id": "OAM:ECD14B2C293772D8C12588AA002183C3",
+    "corrections": [
+      [
+        "0/22DAFB9FECB20CE9C12582FA0033EC86",
+        "Raport korygowany"
+      ]
+    ],
+    "appform": {
+      "url": "https://moam.knf.gov.pl/moam.nsf/AppForm?readForm&rok=2022&kat=20220826&plik=u32drxri11_Raport.zip",
+      "status": 200,
+      "size": 1049,
+      "type": "application/x-java-jnlp-file",
+      "snippet": ""
+    }
+  },
+  {
+    "id": "OAM:6D65F8E1E5536426C125899F006D0480",
+    "corrections": [],
+    "appform": {
+      "url": "https://moam.knf.gov.pl/moam.nsf/AppForm?readForm&rok=2023&kat=20230428&plik=u7zuj43kr1_Raport.zip",
+      "status": 200,
+      "size": 1049,
+      "type": "application/x-java-jnlp-file",
+      "snippet": ""
+    },
+    "inner_zip": [
+      [
+        "FORM-INF/form.xml",
+        10355,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "E-forms/",
+        0,
+        "ok",
+        ""
+      ],
+      [
+        "Attachment/",
+        0,
+        "ok",
+        ""
+      ],
+      [
+        "E-forms/9rjysf2mp1.zip",
+        640225,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "E-forms/vp90bj2n41.zip",
+        335167,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "E-forms/gbwsox2nh1.zip",
+        109354,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "E-forms/9fvxxa2np1.zip",
+        117938,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "FORM_EXT/",
+        0,
+        "ok",
+        ""
+      ],
+      [
+        "FORM_EXT/eq5wthuu91.xsd",
+        33602,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "FORM_EXT/extensions.xml",
+        494,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "Attachment/9fvxxa2np1/ZPC_ListP_2022-12-31_pl.xhtml",
+        1086908,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "Attachment/9fvxxa2np1/ZPC_ListP_2022-12-31_pl.xhtml.xades",
+        10707,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "Attachment/9fvxxa2np1/ZPC_JSF_2022-12-31_pl.xhtml",
+        null,
+        "CRC check failed"
+      ],
+      [
+        "Attachment/9fvxxa2np1/ZPC_JSF_2022-12-31_pl.xhtml.xades",
+        10946868,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "Attachment/9fvxxa2np1/ZPC_SZzD_2022-12-31_pl.xhtml",
+        4935110,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "Attachment/9fvxxa2np1/ZPC_SZzD_2022-12-31_pl.xhtml.xades",
+        6630339,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "Attachment/9fvxxa2np1/ZPC_OcenaRN_RJ_2022-12-31_pl.xhtml",
+        1002609,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "Attachment/9fvxxa2np1/ZPC_OswRN_RJ_2022-12-31_pl.xhtml",
+        297713,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "Attachment/9fvxxa2np1/ZPC_SzB_MSR_PL_2022-12-31.xhtml",
+        2170439,
+        "ok",
+        "3c3f786d6c20"
+      ],
+      [
+        "Attachment/9fvxxa2np1/ZPC_SzB_MSR_PL_2022-12-31.xhtml.xades",
+        6360,
+        "ok",
+        "3c3f786d6c20"
+      ]
+    ]
+  }
+]

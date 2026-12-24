@@ -1,0 +1,24 @@
+model Model
+	culture: pl-PL
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+
+annotation PBI_ProTooling = ["DevMode","MCP-PBIModeling"]
+
+ref table Finanse
+ref table Spółki
+ref table Pochodzenie
+ref table Notowania
+ref table Publikacje
+ref table Daty
+ref table 'Okres raportowy'
+ref table 'Waluta raportowa'
+ref table 'Pozycje sprawozdania'
+ref table 'Struktura bilansu'
+ref table 'Składniki mostu EBIT'
+ref table 'Horyzont sesji'
+ref table 'Pokrycie miar'
+ref table 'Kontrola danych'
+
+ref cultureInfo pl-PL

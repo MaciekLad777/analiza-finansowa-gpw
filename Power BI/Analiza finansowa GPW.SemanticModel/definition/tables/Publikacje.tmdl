@@ -1,0 +1,164 @@
+table Publikacje
+	lineageTag: ff09d062-4a9f-4b35-8f93-655522550ae2
+
+	/// Mediana zmiany kursu od ostatniej sesji przed publikacją do n-tej sesji po dacie publikacji.
+	measure 'Zmiana kursu po 1 sesjach' = MEDIANX(FILTER('Publikacje', NOT ISBLANK('Publikacje'[close_1]) && 'Publikacje'[reference_close] > 0), DIVIDE('Publikacje'[close_1]-'Publikacje'[reference_close],'Publikacje'[reference_close]))
+		formatString: 0.0%
+		displayFolder: Reakcja na wyniki
+		lineageTag: 961d37a2-78b2-48ff-9762-b591863e64c1
+
+	/// Mediana zmiany kursu od ostatniej sesji przed publikacją do n-tej sesji po dacie publikacji.
+	measure 'Zmiana kursu po 5 sesjach' = MEDIANX(FILTER('Publikacje', NOT ISBLANK('Publikacje'[close_5]) && 'Publikacje'[reference_close] > 0), DIVIDE('Publikacje'[close_5]-'Publikacje'[reference_close],'Publikacje'[reference_close]))
+		formatString: 0.0%
+		displayFolder: Reakcja na wyniki
+		lineageTag: 4eb446ee-4b99-477b-9e75-f29779d1fce7
+
+	/// Mediana zmiany kursu od ostatniej sesji przed publikacją do n-tej sesji po dacie publikacji.
+	measure 'Zmiana kursu po 20 sesjach' = MEDIANX(FILTER('Publikacje', NOT ISBLANK('Publikacje'[close_20]) && 'Publikacje'[reference_close] > 0), DIVIDE('Publikacje'[close_20]-'Publikacje'[reference_close],'Publikacje'[reference_close]))
+		formatString: 0.0%
+		displayFolder: Reakcja na wyniki
+		lineageTag: b2462741-8ea8-4342-88a0-da9525dbe9b2
+
+	/// Pierwsza sesja po publikacji rocznej z potwierdzoną walutą PLN i raportowaną wartością na akcję.
+	measure 'P/E na publikacji rocznej' = MEDIANX(FILTER('Publikacje', 'Publikacje'[annual_eps] > 0 && 'Publikacje'[valuation_close] > 0), DIVIDE('Publikacje'[valuation_close], 'Publikacje'[annual_eps]))
+		formatString: 0.00
+		displayFolder: Wycena
+		lineageTag: e1293214-f4ff-4779-a1d9-b4b8c6e99aa2
+
+	/// Pierwsza sesja po publikacji rocznej z potwierdzoną walutą PLN i raportowaną wartością na akcję.
+	measure 'P/BV na publikacji rocznej' = MEDIANX(FILTER('Publikacje', 'Publikacje'[book_value_per_share] > 0 && 'Publikacje'[valuation_close] > 0), DIVIDE('Publikacje'[valuation_close], 'Publikacje'[book_value_per_share]))
+		formatString: 0.00
+		displayFolder: Wycena
+		lineageTag: 42d47644-e2cd-4d35-8357-2527ab84eb1a
+
+	column isin
+		dataType: string
+		lineageTag: 03b1e07d-32d8-4118-89f6-0d87b3559628
+		summarizeBy: none
+		sourceColumn: isin
+
+	column filing_id
+		dataType: string
+		lineageTag: af551179-637d-4204-8402-23234f130b81
+		summarizeBy: none
+		sourceColumn: filing_id
+
+	column annual_eps_filing
+		dataType: string
+		lineageTag: ab67c508-1437-41d2-bd5d-a6045eddb392
+		summarizeBy: none
+		sourceColumn: annual_eps_filing
+
+	column book_value_per_share_filing
+		dataType: string
+		lineageTag: d45839b8-c8fe-4ad4-9921-a7d23650a4f7
+		summarizeBy: none
+		sourceColumn: book_value_per_share_filing
+
+	column publication_date
+		dataType: dateTime
+		lineageTag: fc422f74-4074-40ac-bb22-7e68aa7481ff
+		summarizeBy: none
+		sourceColumn: publication_date
+
+	column reference_date
+		dataType: dateTime
+		lineageTag: 4d445b0a-9ebb-4365-bbd0-30d381d64684
+		summarizeBy: none
+		sourceColumn: reference_date
+
+	column date_1
+		dataType: dateTime
+		lineageTag: 40082f0c-064e-4668-87e0-18aa0ad6db9d
+		summarizeBy: none
+		sourceColumn: date_1
+
+	column date_5
+		dataType: dateTime
+		lineageTag: 66b65e51-29b0-4c0d-9a40-0a82a795d849
+		summarizeBy: none
+		sourceColumn: date_5
+
+	column date_20
+		dataType: dateTime
+		lineageTag: 32236a6a-8300-43c0-b30b-28e2754d3ba7
+		summarizeBy: none
+		sourceColumn: date_20
+
+	column valuation_date
+		dataType: dateTime
+		lineageTag: 3846e476-9a11-42ae-be27-6cca70f49b6f
+		summarizeBy: none
+		sourceColumn: valuation_date
+
+	column fiscal_year
+		dataType: int64
+		lineageTag: 8b1eb524-498d-4bc2-93cf-2543584eb3e1
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+	column fiscal_quarter
+		dataType: int64
+		lineageTag: 56cc487f-5c0e-4e72-aa08-9fc5644f2017
+		summarizeBy: none
+		sourceColumn: fiscal_quarter
+
+	column reference_close
+		dataType: double
+		isHidden
+		lineageTag: a9613999-efb0-4836-b7e9-33a0dd02e600
+		summarizeBy: none
+		sourceColumn: reference_close
+
+	column close_1
+		dataType: double
+		isHidden
+		lineageTag: 9fda916d-0d54-4ee0-87b7-709f42e13639
+		summarizeBy: none
+		sourceColumn: close_1
+
+	column close_5
+		dataType: double
+		isHidden
+		lineageTag: fd529ba2-0d52-4b57-af6f-56f5addc880f
+		summarizeBy: none
+		sourceColumn: close_5
+
+	column close_20
+		dataType: double
+		isHidden
+		lineageTag: f18bbc1d-ecbe-44d6-b09e-f65c39d41e8a
+		summarizeBy: none
+		sourceColumn: close_20
+
+	column valuation_close
+		dataType: double
+		isHidden
+		lineageTag: 5cc75e4a-bbde-46b6-9f86-952f618a0a89
+		summarizeBy: none
+		sourceColumn: valuation_close
+
+	column annual_eps
+		dataType: double
+		isHidden
+		lineageTag: c9e2de61-bc3e-45f3-abb7-d70465efd605
+		summarizeBy: none
+		sourceColumn: annual_eps
+
+	column book_value_per_share
+		dataType: double
+		isHidden
+		lineageTag: a9b274d9-1862-4e2b-b13f-f06d3846da44
+		summarizeBy: none
+		sourceColumn: book_value_per_share
+
+	partition Publikacje = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(#"Folder danych" & "/reakcje_na_raporty.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Selected = Table.SelectColumns(Headers, {"isin", "filing_id", "annual_eps_filing", "book_value_per_share_filing", "publication_date", "reference_date", "date_1", "date_5", "date_20", "valuation_date", "fiscal_year", "fiscal_quarter", "reference_close", "close_1", "close_5", "close_20", "valuation_close", "annual_eps", "book_value_per_share"}),
+				    Nulls = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Nulls, {{"isin", type text}, {"filing_id", type text}, {"annual_eps_filing", type text}, {"book_value_per_share_filing", type text}, {"publication_date", type date}, {"reference_date", type date}, {"date_1", type date}, {"date_5", type date}, {"date_20", type date}, {"valuation_date", type date}, {"fiscal_year", Int64.Type}, {"fiscal_quarter", Int64.Type}, {"reference_close", type number}, {"close_1", type number}, {"close_5", type number}, {"close_20", type number}, {"valuation_close", type number}, {"annual_eps", type number}, {"book_value_per_share", type number}}, "en-US")
+				in Typed

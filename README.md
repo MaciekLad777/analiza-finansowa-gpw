@@ -1,0 +1,98 @@
+# Analiza finansowa spółek GPW
+
+Interaktywny raport Power BI do monitorowania wyników finansowych i kondycji polskich spółek publicznych. Projekt obejmuje pozyskiwanie i normalizację danych ze sprawozdań, rekonstrukcję okresów, walidację rachunkową oraz analizę porównawczą przedsiębiorstw.
+
+`Python` · `SQLite` · `SQL` · `Power Query` · `DAX` · `Power BI`
+
+![Przegląd zarządczy w Power BI](docs/podglad/01-przeglad-zarzadczy.png)
+
+## Zakres projektu
+
+| 359 | 1 614 146 | 54 769 | 71 | 9 |
+|:---:|:---:|:---:|:---:|:---:|
+| spółek | notowań dziennych | kontekstów finansowych | miar podstawowych | stron raportu |
+
+*Stan zweryfikowanej migawki z 23 grudnia 2026 r.*
+
+Raport pozwala monitorować dynamikę wyników, rentowność, przepływy pieniężne, płynność i strukturę finansowania. Umożliwia także przejście od przeglądu rynku do analizy konkretnego emitenta oraz porównania go z grupą branżową.
+
+## Podgląd raportu
+
+| Profil finansowy emitenta | Benchmark branżowy |
+|---|---|
+| [![Profil emitenta](docs/podglad/02-profil-emitenta.png)](docs/podglad/02-profil-emitenta.png) | [![Benchmark](docs/podglad/07-benchmark.png)](docs/podglad/07-benchmark.png) |
+| Macierz sprawozdań, analiza pozioma i pionowa | Ranking, mediany branżowe i pozycja spółki |
+
+[**Zobacz osiem podglądów raportu →**](docs/podglad/README.md) · [Projekt PBIP](Power%20BI/Analiza%20finansowa%20GPW.pbip) · [Słownik 71 miar](Power%20BI/Slownik%20miar.csv)
+
+## Od danych źródłowych do raportu
+
+```mermaid
+flowchart LR
+    A[GPW / KNF OAM] --> B[Ekstrakcja Python]
+    B --> C[(SQLite)]
+    C --> D[Normalizacja SQL / Python]
+    D --> E[Rekonstrukcja Q / YTD / TTM]
+    E --> F[Kontrole jakości]
+    F --> G[CSV]
+    G --> H[Power Query / TMDL]
+    H --> I[Power BI / DAX]
+```
+
+Źródła obejmują [komunikaty ESPI GPW](https://www.gpw.pl/komunikaty), [archiwum notowań GPW](https://www.gpw.pl/archiwum-notowan) i [oficjalny mechanizm KNF OAM](https://moam.knf.gov.pl/moam.nsf). Pakiety są odczytywane w pamięci, a wartości i metadane źródłowe trafiają do SQLite.
+
+### Najważniejsze rozwiązania
+
+- **Harmonizacja sprawozdań.** Rozpoznawanie waluty, jednostek, zakresu konsolidacji, daty okresu i formatu danych z formularzy, ESEF/iXBRL oraz PDF.
+- **Rekonstrukcja okresów.** Obliczanie kwartałów z porównywalnych wartości YTD, TTM z kompletu czterech kwartałów i kontrola zgodności kluczy okresów.
+- **Analiza finansowa.** Marże, dynamika wyników, ROA, ROE i DuPont, FCF, konwersja gotówki, zadłużenie, płynność oraz porównania sektorowe.
+- **Kontrola jakości.** Weryfikacja skali, sald bilansowych i nietypowych zmian r/r, z zachowaniem identyfikatorów źródłowych i śladu obliczeń.
+- **Aktualizacja przyrostowa.** Idempotentny zapis obserwacji, walidacja przed wymianą eksportu oraz automatyczne odświeżenie lokalnego modelu XMLA.
+
+## Wyniki walidacji
+
+| Kontrola | Wynik |
+|---|---:|
+| Zgodność podstawowych miar DAX z referencją Python | 73 105/73 105 |
+| Zgodność rekonstrukcji kwartalnej | 49 783/49 783 |
+| Kontrola źródłowa pozycji sprawozdawczych | 24/24 |
+| Dodatkowe kontrole historyczne po odzysku raportów | 66/66 |
+| Testy regresji | 18/18 |
+| Naruszenia integralności SQLite | 0 |
+| Błędy definicji PBIP/PBIR | 0 |
+
+W audycie historycznym rozstrzygnięto 78 par z błędami skali i 245 sygnałów nietypowych zmian rok do roku. Po weryfikacji źródłowej 243 sygnały usunięto przez korekty normalizacji, a dwa dotyczyły potwierdzonych zmian raportowanych przez emitenta. Odzysk z uszkodzonych pakietów KNF pozwolił pozyskać 402 komórki formularzy oraz 390 komórek tabel PDF.
+
+[Metodyka i decyzje analityczne](docs/metodyka.md) · [Uzupełnienie archiwum](docs/uzupelnienie-knf/README.md) · [Audyt skali](docs/audyt-skali.md) · [Końcowa walidacja](docs/koncowa-walidacja/README.md)
+
+## Uruchomienie lokalne
+
+Wymagania: Python 3.11, Windows i Power BI Desktop. Repozytorium zawiera kod, metadane katalogów źródłowych i definicję modelu. Pełną bazę oraz eksport odtwarza się lokalnie ze źródeł.
+
+```powershell
+.\setup.ps1
+.\run-backfill.ps1
+.\configure-powerbi.ps1
+```
+
+Następnie otwórz plik PBIP w Power BI Desktop, odśwież dane i zapisz projekt. Uzupełnienie pełnego archiwum może trwać wiele godzin. Kolejne przyrostowe aktualizacje są dostępne przez `run-update.ps1 -DataOnly` albo automatycznie z otwartym Power BI Desktop.
+
+[Instrukcja odtworzenia i aktualizacji →](docs/aktualizacja-walidacja.md)
+
+## Struktura repozytorium
+
+| Element | Zastosowanie |
+|---|---|
+| `pipeline.py`, `common.py`, `discovery.py`, `prices.py`, `financial.py` | Integracja, ekstrakcja i zapis danych |
+| `analytics.py`, `views.sql` | Transformacje, rekonstrukcja i warstwa analityczna |
+| `audit_*.py`, `validate_*.py`, `test_*.py` | Audyty, niezależne referencje oraz testy regresji |
+| `seed/` | Katalogi startowe, klasyfikacja branżowa i reguły potwierdzone źródłowo |
+| `Power BI/` | PBIP, PBIR, TMDL, motyw i słownik miar |
+| `docs/` | Metodyka, wyniki walidacji i podglądy raportu |
+| `automation/` | Przykład automatyzacji danych dla prywatnego repozytorium |
+
+## Zakres i ograniczenia
+
+Badanie obejmuje stałą kohortę 359 emitentów z głównego rynku GPW, ustaloną 18 grudnia 2026 r. Historyczne porównania zawierają błąd przeżywalności. Dostępność wskaźników zależy od kompletności sprawozdań i zakresu działalności spółki. Brakujące wartości pozostają jawne. Pięć historycznych pakietów KNF jest niedostępnych, a dostępne dokumenty alternatywne zachowują własne identyfikatory źródłowe.
+
+Repozytorium zawiera metadane, wybrane dowody audytowe i podglądy warstwy analitycznej. Szczegóły pozyskiwania i korzystania z danych znajdują się w [informacji o danych i źródłach](docs/dane-i-zrodla.md).

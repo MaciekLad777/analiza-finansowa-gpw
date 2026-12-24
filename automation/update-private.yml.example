@@ -1,0 +1,57 @@
+name: Aktualizacja danych GPW
+on:
+  schedule:
+    - cron: '20 5 * * 1-6'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gpw-data-update
+  cancel-in-progress: false
+jobs:
+  update:
+    # The data are kept in a private repository; public redistribution requires the relevant permission.
+    if: github.event.repository.private == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Przywróć ostatni stan bazy
+        shell: bash
+        run: |
+          mkdir -p data
+          if gh release view gpw-data-state >/dev/null 2>&1; then
+            asset=$(gh release view gpw-data-state --json assets --jq '[.assets[] | select(.name | test("^gpw-[0-9]+-[0-9]+\\.sqlite3\\.gz$"))] | sort_by(.createdAt) | last | .name // empty')
+            if [ -n "$asset" ]; then
+              gh release download gpw-data-state --pattern "$asset" --dir data
+              gzip -dc "data/$asset" > data/gpw.sqlite3
+            fi
+          fi
+      - name: Aktualizacja po ostatniej sesji i nowe raporty
+        run: |
+          python pipeline.py init
+          python pipeline.py prices --workers 3
+          python pipeline.py update --workers 4 --limit 700
+          python pipeline.py repair
+          python pipeline.py export
+          python pipeline.py snapshot data/gpw-next.sqlite3.gz
+      - name: Zachowaj potwierdzony stan w prywatnym repozytorium
+        shell: bash
+        run: |
+          test -s data/gpw-next.sqlite3.gz
+          python -c "import gzip, sqlite3, shutil; f=gzip.open('data/gpw-next.sqlite3.gz'); shutil.copyfileobj(f,open('data/check.sqlite3','wb')); c=sqlite3.connect('data/check.sqlite3'); assert c.execute('PRAGMA quick_check').fetchone()[0]=='ok'"
+          asset="gpw-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.sqlite3.gz"
+          mv data/gpw-next.sqlite3.gz "data/$asset"
+          if gh release view gpw-data-state >/dev/null 2>&1; then
+            # A new asset is added only after the integrity check. Older snapshots remain available.
+            gh release upload gpw-data-state "data/$asset"
+          else
+            gh release create gpw-data-state "data/$asset" --title 'Stan danych GPW' --notes 'Prywatna baza po zweryfikowanej aktualizacji.'
+          fi

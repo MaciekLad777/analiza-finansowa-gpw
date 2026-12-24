@@ -1,0 +1,90 @@
+table Notowania
+	lineageTag: ebed9310-59db-4b01-8ffb-1f30e4728004
+
+	/// Ostatni dostępny kurs w kontekście daty.
+	measure 'Kurs zamknięcia' = IF(HASONEVALUE('Spółki'[ISIN]), MAXX(TOPN(1,FILTER('Notowania',NOT ISBLANK('Notowania'[close])),'Notowania'[date],DESC),'Notowania'[close]))
+		formatString: 0.00
+		displayFolder: Notowania
+		lineageTag: c16cb7ef-b790-48e5-9bae-e498f75da2ac
+
+	/// Zmiana kursu według dostępnej serii GPW, bez potwierdzenia reinwestycji dywidend.
+	measure 'Zmiana kursu' = IF(HASONEVALUE('Spółki'[ISIN]), VAR _rows=FILTER('Notowania',NOT ISBLANK('Notowania'[close])) VAR _start=MAXX(TOPN(1,_rows,'Notowania'[date],ASC),'Notowania'[close]) VAR _end=MAXX(TOPN(1,_rows,'Notowania'[date],DESC),'Notowania'[close]) RETURN IF(_start>0,DIVIDE(_end-_start,_start)))
+		formatString: 0.0%
+		displayFolder: Notowania
+		lineageTag: e3999362-ca6e-42f7-9084-977d504124ac
+
+	column isin
+		dataType: string
+		lineageTag: 252e7be2-8c77-4117-b141-a8cdc941fb05
+		summarizeBy: none
+		sourceColumn: isin
+
+	column source
+		dataType: string
+		lineageTag: 2e262f54-b25d-4fac-b49c-16c4ca603550
+		summarizeBy: none
+		sourceColumn: source
+
+	column currency
+		dataType: string
+		lineageTag: 78003cd9-994d-49cf-918b-9af3f065970e
+		summarizeBy: none
+		sourceColumn: currency
+
+	column quality
+		dataType: string
+		lineageTag: 9a3eb556-7f64-4a7c-b621-eb90ef1f85c5
+		summarizeBy: none
+		sourceColumn: quality
+
+	column date
+		dataType: dateTime
+		lineageTag: dd421cda-7ceb-4c63-a90e-1b69bf74f1a8
+		summarizeBy: none
+		sourceColumn: date
+
+	column open
+		dataType: double
+		isHidden
+		lineageTag: 8078eb02-fed0-4e6f-bbd8-e911283b19e2
+		summarizeBy: none
+		sourceColumn: open
+
+	column high
+		dataType: double
+		isHidden
+		lineageTag: f3c31672-a29c-4e8f-81a1-5fcf3e0889e3
+		summarizeBy: none
+		sourceColumn: high
+
+	column low
+		dataType: double
+		isHidden
+		lineageTag: 337eb6fa-27a0-46dd-8e78-47da8f3e2ac7
+		summarizeBy: none
+		sourceColumn: low
+
+	column close
+		dataType: double
+		isHidden
+		lineageTag: 61947af6-6953-4473-bb65-48ff1a49f4d3
+		summarizeBy: none
+		sourceColumn: close
+
+	column volume
+		dataType: double
+		isHidden
+		lineageTag: 7f154e22-9f04-46e2-a0ca-00e2bcd4894c
+		summarizeBy: none
+		sourceColumn: volume
+
+	partition Notowania = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(#"Folder danych" & "/notowania.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Selected = Table.SelectColumns(Headers, {"isin", "source", "currency", "quality", "date", "open", "high", "low", "close", "volume"}),
+				    Nulls = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Nulls, {{"isin", type text}, {"source", type text}, {"currency", type text}, {"quality", type text}, {"date", type date}, {"open", type number}, {"high", type number}, {"low", type number}, {"close", type number}, {"volume", type number}}, "en-US")
+				in Typed

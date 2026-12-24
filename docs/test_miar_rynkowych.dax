@@ -1,0 +1,14 @@
+// Kontekst sesji i publikacji od początku roku do ostatniego dnia notowań.
+EVALUATE
+SUMMARIZECOLUMNS(
+    'Spółki'[ISIN],
+    FILTER(ALL('Daty'[Data]), 'Daty'[Data] >= DATE(2026,1,1) && 'Daty'[Data] <= DATE(2026,12,22)),
+"Kurs zamknięcia", [Kurs zamknięcia],
+    "Zmiana kursu", [Zmiana kursu],
+    "Zmiana kursu po 1 sesjach", [Zmiana kursu po 1 sesjach],
+    "Zmiana kursu po 5 sesjach", [Zmiana kursu po 5 sesjach],
+    "Zmiana kursu po 20 sesjach", [Zmiana kursu po 20 sesjach],
+    "P/E na publikacji rocznej", [P/E na publikacji rocznej],
+    "P/BV na publikacji rocznej", [P/BV na publikacji rocznej]
+)
+ORDER BY 'Spółki'[ISIN]

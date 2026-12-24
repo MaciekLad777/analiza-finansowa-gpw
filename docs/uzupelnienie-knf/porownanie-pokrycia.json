@@ -1,0 +1,38 @@
+{
+  "Spółki – historia": {
+    "wzrost": 46,
+    "spadek": 0,
+    "bez_zmian": 25,
+    "suma_zmian_pokrycia": 123
+  },
+  "2025 FY": {
+    "wzrost": 0,
+    "spadek": 0,
+    "bez_zmian": 64,
+    "suma_zmian_pokrycia": 0
+  },
+  "2026 Q3": {
+    "wzrost": 0,
+    "spadek": 0,
+    "bez_zmian": 64,
+    "suma_zmian_pokrycia": 0
+  },
+  "2026 Q3 YTD": {
+    "wzrost": 0,
+    "spadek": 0,
+    "bez_zmian": 64,
+    "suma_zmian_pokrycia": 0
+  },
+  "2026 Q3 TTM": {
+    "wzrost": 0,
+    "spadek": 0,
+    "bez_zmian": 64,
+    "suma_zmian_pokrycia": 0
+  },
+  "Rynek – ostatni okres": {
+    "wzrost": 0,
+    "spadek": 0,
+    "bez_zmian": 7,
+    "suma_zmian_pokrycia": 0
+  }
+}

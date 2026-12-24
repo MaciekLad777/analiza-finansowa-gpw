@@ -1,0 +1,1397 @@
+table Finanse
+	lineageTag: fd3f4aa1-0148-4953-a6ed-e299ab81c633
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure Przychody = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[revenue])), 'Finanse'[revenue]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 58de7d02-86ce-4290-873f-e51c5b98acae
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure EBIT = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[operating_income])), 'Finanse'[operating_income]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 8cab3ab4-b5aa-4df2-8b65-bac84b0afd0f
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure 'Zysk netto' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[net_income])), 'Finanse'[net_income]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 8373e93c-7da9-46df-89b4-880924ffb1b3
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure 'Zysk netto jednostki dominującej' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[net_income_parent])), 'Finanse'[net_income_parent]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 9beed76e-8eb8-424f-8d1b-52fc1b8784db
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure 'Zysk przed opodatkowaniem' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[pretax_income])), 'Finanse'[pretax_income]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 68ae3cf6-8535-4df9-874a-8d4f2b7dacab
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure Aktywa = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[assets])), 'Finanse'[assets]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 7af9a8d6-eefe-46e5-973b-6ce25d5cb36f
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure 'Aktywa obrotowe' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[assets_current])), 'Finanse'[assets_current]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: f131b778-8727-4047-ad3a-4bbfd815bd76
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure 'Aktywa trwałe' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[assets_noncurrent])), 'Finanse'[assets_noncurrent]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 0069f89c-2437-4f42-b3af-3c3f6831dfdd
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure 'Kapitał własny' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[equity])), 'Finanse'[equity]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 5e229a8f-d9ad-477b-aa3f-86d575fae668
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure Zobowiązania = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[liabilities])), 'Finanse'[liabilities]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 91118b9e-6f11-411b-b9ed-2a459494a037
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure 'Zobowiązania krótkoterminowe' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[liabilities_current])), 'Finanse'[liabilities_current]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 57e12355-5724-4fee-a30d-87fc795b723c
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure 'Zobowiązania długoterminowe' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[liabilities_noncurrent])), 'Finanse'[liabilities_noncurrent]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 46a0d9cb-abde-4d49-95cf-dff4377e0a5e
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure 'Środki pieniężne' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[cash])), 'Finanse'[cash]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: dd6ee1fb-29bf-45ef-96b7-662666fcd490
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure Zapasy = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[inventory])), 'Finanse'[inventory]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 13aeca5d-3d90-493b-8594-527652dd848a
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure CFO = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[operating_cash_flow])), 'Finanse'[operating_cash_flow]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 99b69e23-421d-413d-998b-0a1cb53f23aa
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure CFI = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[investing_cash_flow])), 'Finanse'[investing_cash_flow]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: e9beef46-f9c3-466f-9323-26514f2a840e
+
+	/// Wartość źródłowa po normalizacji okresu. Suma dla jednej waluty i okresu.
+	measure CFF = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[financing_cash_flow])), 'Finanse'[financing_cash_flow]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: 788e75b4-31a4-42ca-aefc-4dfc6bb43ba1
+
+	/// Raportowana EBITDA. Suma dla jednej waluty i okresu.
+	measure 'Wynik EBITDA' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[ebitda])), 'Finanse'[ebitda]))
+		formatString: #,0
+		displayFolder: Sprawozdania finansowe
+		lineageTag: c26acd95-62e4-4488-893f-8e0cfe6d1443
+
+	/// Zmiana względem odpowiadającego okresu poprzedniego roku. Mediana wartości spółek w bieżącym okresie.
+	measure 'Dynamika przychodów r/r' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[revenue]) && NOT ISBLANK('Finanse'[prior_revenue]) && ('Finanse'[prior_revenue]) > 0), DIVIDE('Finanse'[revenue] - 'Finanse'[prior_revenue], 'Finanse'[prior_revenue])))
+		formatString: 0.0%
+		displayFolder: Wyniki
+		lineageTag: 2c20293c-0437-4fa9-bc52-b513b0667c31
+
+	/// Zmiana względem odpowiadającego okresu poprzedniego roku. Mediana wartości spółek w bieżącym okresie.
+	measure 'Dynamika EBIT r/r' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[operating_income]) && NOT ISBLANK('Finanse'[prior_operating_income]) && ('Finanse'[prior_operating_income]) > 0), DIVIDE('Finanse'[operating_income] - 'Finanse'[prior_operating_income], 'Finanse'[prior_operating_income])))
+		formatString: 0.0%
+		displayFolder: Wyniki
+		lineageTag: 47c6a615-7e0e-4e5b-b3e5-11d9ab7b4a5b
+
+	/// Zmiana względem odpowiadającego okresu poprzedniego roku. Mediana wartości spółek w bieżącym okresie.
+	measure 'Dynamika zysku netto r/r' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[net_income]) && NOT ISBLANK('Finanse'[prior_net_income]) && ('Finanse'[prior_net_income]) > 0), DIVIDE('Finanse'[net_income] - 'Finanse'[prior_net_income], 'Finanse'[prior_net_income])))
+		formatString: 0.0%
+		displayFolder: Wyniki
+		lineageTag: 5bbfc818-084b-4055-b8d7-400f2dae33a8
+
+	/// Wynik podzielony przez przychody. Mediana wartości spółek w bieżącym okresie.
+	measure 'Marża operacyjna' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[operating_income]) && NOT ISBLANK('Finanse'[revenue]) && ('Finanse'[revenue]) > 0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse"), DIVIDE('Finanse'[operating_income], 'Finanse'[revenue])))
+		formatString: 0.0%
+		displayFolder: Rentowność
+		lineageTag: 5e2f424a-6608-48fa-bcbd-b1105068c9bb
+
+	/// Wynik podzielony przez przychody. Mediana wartości spółek w bieżącym okresie.
+	measure 'Marża netto' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[net_income]) && NOT ISBLANK('Finanse'[revenue]) && ('Finanse'[revenue]) > 0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse"), DIVIDE('Finanse'[net_income], 'Finanse'[revenue])))
+		formatString: 0.0%
+		displayFolder: Rentowność
+		lineageTag: 14e11d05-8201-4d1a-b2d3-a0c850713529
+
+	/// Wynik podzielony przez przychody. Mediana wartości spółek w bieżącym okresie.
+	measure 'Marża EBITDA' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[ebitda]) && NOT ISBLANK('Finanse'[revenue]) && ('Finanse'[revenue]) > 0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse"), DIVIDE('Finanse'[ebitda], 'Finanse'[revenue])))
+		formatString: 0.0%
+		displayFolder: Rentowność
+		lineageTag: 83366fdd-1b3c-47be-89ad-b39cd6ed5cb5
+
+	/// Wynik podzielony przez przychody. Mediana wartości spółek w bieżącym okresie.
+	measure 'Marża przepływów operacyjnych' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[operating_cash_flow]) && NOT ISBLANK('Finanse'[revenue]) && ('Finanse'[revenue]) > 0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse"), DIVIDE('Finanse'[operating_cash_flow], 'Finanse'[revenue])))
+		formatString: 0.0%
+		displayFolder: Rentowność
+		lineageTag: 451dff0f-42f7-4f90-a20a-24e1172ae76a
+
+	/// Zysk netto podzielony przez średnią otwarcia i zamknięcia. Mediana wartości spółek w bieżącym okresie.
+	measure ROA = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[net_income]) && NOT ISBLANK('Finanse'[assets]) && NOT ISBLANK('Finanse'[opening_assets]) && (DIVIDE('Finanse'[assets] + 'Finanse'[opening_assets], 2)) > 0 && 'Finanse'[assets]>0 && 'Finanse'[opening_assets]>0), DIVIDE('Finanse'[net_income], DIVIDE('Finanse'[assets] + 'Finanse'[opening_assets], 2))))
+		formatString: 0.0%
+		displayFolder: Efektywność kapitału
+		lineageTag: 34cf01c4-d76e-4676-b3cf-af3fdfc731ad
+
+	/// Zysk netto podzielony przez średnią otwarcia i zamknięcia. Mediana wartości spółek w bieżącym okresie.
+	measure ROE = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[net_income]) && NOT ISBLANK('Finanse'[equity]) && NOT ISBLANK('Finanse'[opening_equity]) && (DIVIDE('Finanse'[equity] + 'Finanse'[opening_equity], 2)) > 0 && 'Finanse'[equity]>0 && 'Finanse'[opening_equity]>0), DIVIDE('Finanse'[net_income], DIVIDE('Finanse'[equity] + 'Finanse'[opening_equity], 2))))
+		formatString: 0.0%
+		displayFolder: Efektywność kapitału
+		lineageTag: 4eb3dc3c-a84b-42d4-832d-48b52e12aca7
+
+	/// Przychody do średnich aktywów. Mediana wartości spółek w bieżącym okresie.
+	measure 'Rotacja aktywów' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[revenue]) && NOT ISBLANK('Finanse'[assets]) && NOT ISBLANK('Finanse'[opening_assets]) && (DIVIDE('Finanse'[assets] + 'Finanse'[opening_assets], 2)) > 0), DIVIDE('Finanse'[revenue], DIVIDE('Finanse'[assets] + 'Finanse'[opening_assets], 2))))
+		formatString: 0.00
+		displayFolder: Efektywność kapitału
+		lineageTag: 18fd87a0-3140-4cc3-aed5-dad2ed96574c
+
+	/// Średnie aktywa do średniego kapitału. Mediana wartości spółek w bieżącym okresie.
+	measure 'Mnożnik kapitałowy' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[assets]) && NOT ISBLANK('Finanse'[opening_assets]) && NOT ISBLANK('Finanse'[equity]) && NOT ISBLANK('Finanse'[opening_equity]) && (DIVIDE('Finanse'[equity] + 'Finanse'[opening_equity], 2)) > 0 && 'Finanse'[equity]>0 && 'Finanse'[opening_equity]>0), DIVIDE(DIVIDE('Finanse'[assets] + 'Finanse'[opening_assets], 2), DIVIDE('Finanse'[equity] + 'Finanse'[opening_equity], 2))))
+		formatString: 0.00
+		displayFolder: Efektywność kapitału
+		lineageTag: e510e661-57e0-4a62-bb2a-539fc14ba3f7
+
+	/// Marża netto razy rotacja aktywów razy mnożnik kapitałowy, liczona na wspólnej próbie.
+	measure 'ROE DuPonta' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[net_income]) && NOT ISBLANK('Finanse'[revenue]) && NOT ISBLANK('Finanse'[assets]) && NOT ISBLANK('Finanse'[opening_assets]) && NOT ISBLANK('Finanse'[equity]) && NOT ISBLANK('Finanse'[opening_equity]) && 'Finanse'[revenue]>0 && 'Finanse'[assets]>0 && 'Finanse'[opening_assets]>0 && 'Finanse'[equity]>0 && 'Finanse'[opening_equity]>0), DIVIDE('Finanse'[net_income],'Finanse'[revenue])*DIVIDE('Finanse'[revenue],DIVIDE('Finanse'[assets] + 'Finanse'[opening_assets], 2))*DIVIDE(DIVIDE('Finanse'[assets] + 'Finanse'[opening_assets], 2),DIVIDE('Finanse'[equity] + 'Finanse'[opening_equity], 2))))
+		formatString: 0.0%
+		displayFolder: Efektywność kapitału
+		lineageTag: 05e5fd87-ce1d-46a6-bd21-16cb3900ac91
+
+	/// Mediana branży w identycznym okresie i perspektywie.
+	measure 'Mediana branży – marża EBIT' = VAR _branch = SELECTEDVALUE('Spółki'[Branża]) RETURN IF(NOT ISBLANK(_branch), CALCULATE([Marża operacyjna], FILTER(ALL('Spółki'), 'Spółki'[Branża] = _branch)))
+		formatString: 0.0%
+		displayFolder: Porównanie branżowe
+		lineageTag: 6ebe0220-7b11-4aa2-b5d6-83a9de5eaba2
+
+	/// Pozycja spółki według marży operacyjnej w branży.
+	measure 'Pozycja w branży – marża EBIT' = VAR _branch = SELECTEDVALUE('Spółki'[Branża]) VAR _value = [Marża operacyjna] VAR _peers = FILTER(ALL('Spółki'), 'Spółki'[Branża] = _branch && NOT ISBLANK(CALCULATE([Marża operacyjna]))) RETURN IF(HASONEVALUE('Spółki'[ISIN]) && NOT ISBLANK(_value), RANKX(_peers, CALCULATE([Marża operacyjna]), _value, DESC, DENSE))
+		formatString: 0
+		displayFolder: Porównanie branżowe
+		lineageTag: 3a3ca36d-60ba-4912-88b5-c198fd5824f4
+
+	/// Dekompozycja arytmetyczna na identycznej próbie spółek.
+	measure 'Wpływ zmiany przychodów na EBIT' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[revenue]) && NOT ISBLANK('Finanse'[operating_income]) && NOT ISBLANK('Finanse'[prior_revenue]) && NOT ISBLANK('Finanse'[prior_operating_income]) && 'Finanse'[prior_revenue]>0 && 'Finanse'[revenue]>0), ('Finanse'[revenue]-'Finanse'[prior_revenue])*DIVIDE('Finanse'[prior_operating_income],'Finanse'[prior_revenue])))
+		formatString: #,0
+		displayFolder: Dekompozycja EBIT
+		lineageTag: 2ab74843-96f4-4295-a523-b0ef5153f3da
+
+	/// Dekompozycja arytmetyczna na identycznej próbie spółek.
+	measure 'Wpływ zmiany marży na EBIT' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[revenue]) && NOT ISBLANK('Finanse'[operating_income]) && NOT ISBLANK('Finanse'[prior_revenue]) && NOT ISBLANK('Finanse'[prior_operating_income]) && 'Finanse'[prior_revenue]>0 && 'Finanse'[revenue]>0), 'Finanse'[revenue]*(DIVIDE('Finanse'[operating_income],'Finanse'[revenue])-DIVIDE('Finanse'[prior_operating_income],'Finanse'[prior_revenue]))))
+		formatString: #,0
+		displayFolder: Dekompozycja EBIT
+		lineageTag: 59a5bfa6-9a43-41d6-a55f-d82a641e95d4
+
+	/// Dekompozycja arytmetyczna na identycznej próbie spółek.
+	measure 'Zmiana EBIT – porównywalna próba' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[revenue]) && NOT ISBLANK('Finanse'[operating_income]) && NOT ISBLANK('Finanse'[prior_revenue]) && NOT ISBLANK('Finanse'[prior_operating_income]) && 'Finanse'[prior_revenue]>0 && 'Finanse'[revenue]>0), 'Finanse'[operating_income]-'Finanse'[prior_operating_income]))
+		formatString: #,0
+		displayFolder: Dekompozycja EBIT
+		lineageTag: be99c4b1-cb0c-4160-b833-e0e5894eb94c
+
+	/// Relacja pozycji aktywów do zobowiązań krótkoterminowych. Mediana wartości spółek w bieżącym okresie.
+	measure 'Current Ratio' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[assets_current]) && NOT ISBLANK('Finanse'[liabilities_current]) && ('Finanse'[liabilities_current]) > 0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse"), DIVIDE('Finanse'[assets_current], 'Finanse'[liabilities_current])))
+		formatString: 0.00
+		displayFolder: Płynność
+		lineageTag: 8be94d87-a2f2-4a1c-81c7-3a15c379a456
+
+	/// Relacja pozycji aktywów do zobowiązań krótkoterminowych. Mediana wartości spółek w bieżącym okresie.
+	measure 'Quick Ratio' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[assets_current]) && NOT ISBLANK('Finanse'[inventory]) && NOT ISBLANK('Finanse'[liabilities_current]) && ('Finanse'[liabilities_current]) > 0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse"), DIVIDE('Finanse'[assets_current]-'Finanse'[inventory], 'Finanse'[liabilities_current])))
+		formatString: 0.00
+		displayFolder: Płynność
+		lineageTag: 2b20ced8-3863-492c-b9fd-a03b38a3351d
+
+	/// Relacja pozycji aktywów do zobowiązań krótkoterminowych. Mediana wartości spółek w bieżącym okresie.
+	measure 'Cash Ratio' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[cash]) && NOT ISBLANK('Finanse'[liabilities_current]) && ('Finanse'[liabilities_current]) > 0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse"), DIVIDE('Finanse'[cash], 'Finanse'[liabilities_current])))
+		formatString: 0.00
+		displayFolder: Płynność
+		lineageTag: 1a631547-4d14-4cd3-8d03-899f46c34c0c
+
+	/// Aktywa obrotowe minus zobowiązania krótkoterminowe. Suma dla jednej waluty i okresu.
+	measure 'Kapitał obrotowy netto' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[assets_current]) && NOT ISBLANK('Finanse'[liabilities_current])), 'Finanse'[assets_current]-'Finanse'[liabilities_current]))
+		formatString: #,0
+		displayFolder: Płynność
+		lineageTag: 97071854-473f-4a63-84ff-39a1ddd0c901
+
+	/// Średni stan razy liczba dni okresu; dla DPO koszt sprzedaży jest przybliżeniem zakupów. Mediana wartości spółek w bieżącym okresie.
+	measure DSO = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[trade_receivables]) && NOT ISBLANK('Finanse'[opening_trade_receivables]) && NOT ISBLANK('Finanse'[revenue]) && ('Finanse'[revenue]) > 0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse"), DIVIDE(DIVIDE('Finanse'[trade_receivables] + 'Finanse'[opening_trade_receivables], 2) * 'Finanse'[days], 'Finanse'[revenue])))
+		formatString: 0.0
+		displayFolder: Kapitał obrotowy
+		lineageTag: b839a88a-3404-410c-86f8-24bb2f9d6014
+
+	/// Średni stan razy liczba dni okresu; dla DPO koszt sprzedaży jest przybliżeniem zakupów. Mediana wartości spółek w bieżącym okresie.
+	measure DIO = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[inventory]) && NOT ISBLANK('Finanse'[opening_inventory]) && NOT ISBLANK('Finanse'[cost_of_sales]) && (ABS('Finanse'[cost_of_sales])) > 0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse"), DIVIDE(DIVIDE('Finanse'[inventory] + 'Finanse'[opening_inventory], 2) * 'Finanse'[days], ABS('Finanse'[cost_of_sales]))))
+		formatString: 0.0
+		displayFolder: Kapitał obrotowy
+		lineageTag: 478b9e22-8ea1-43fb-8df7-a7c28a32a011
+
+	/// Średni stan razy liczba dni okresu; dla DPO koszt sprzedaży jest przybliżeniem zakupów. Mediana wartości spółek w bieżącym okresie.
+	measure DPO = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[trade_payables]) && NOT ISBLANK('Finanse'[opening_trade_payables]) && NOT ISBLANK('Finanse'[cost_of_sales]) && (ABS('Finanse'[cost_of_sales])) > 0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse"), DIVIDE(DIVIDE('Finanse'[trade_payables] + 'Finanse'[opening_trade_payables], 2) * 'Finanse'[days], ABS('Finanse'[cost_of_sales]))))
+		formatString: 0.0
+		displayFolder: Kapitał obrotowy
+		lineageTag: 07cf9825-f337-4f0d-a924-e79e5a2d80a2
+
+	/// Cykl konwersji gotówki liczony na wspólnej próbie; DPO na podstawie kosztu sprzedaży.
+	measure CCC = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[trade_receivables]) && NOT ISBLANK('Finanse'[opening_trade_receivables]) && NOT ISBLANK('Finanse'[inventory]) && NOT ISBLANK('Finanse'[opening_inventory]) && NOT ISBLANK('Finanse'[trade_payables]) && NOT ISBLANK('Finanse'[opening_trade_payables]) && NOT ISBLANK('Finanse'[revenue]) && NOT ISBLANK('Finanse'[cost_of_sales]) && 'Finanse'[revenue]>0 && ABS('Finanse'[cost_of_sales])>0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse"), (DIVIDE(DIVIDE('Finanse'[trade_receivables] + 'Finanse'[opening_trade_receivables], 2),'Finanse'[revenue]) + DIVIDE(DIVIDE('Finanse'[inventory] + 'Finanse'[opening_inventory], 2)-DIVIDE('Finanse'[trade_payables] + 'Finanse'[opening_trade_payables], 2),ABS('Finanse'[cost_of_sales])))*'Finanse'[days]))
+		formatString: 0.0
+		displayFolder: Kapitał obrotowy
+		lineageTag: 0cad8945-eb76-4644-afcc-4fc8493093fb
+
+	/// Zobowiązania ogółem do aktywów. Mediana wartości spółek w bieżącym okresie.
+	measure 'Ogólne zadłużenie' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[liabilities]) && NOT ISBLANK('Finanse'[assets]) && ('Finanse'[assets]) > 0), DIVIDE('Finanse'[liabilities], 'Finanse'[assets])))
+		formatString: 0.0%
+		displayFolder: Finansowanie
+		lineageTag: d5e1e6ea-70de-4dac-a648-55a5e532ac05
+
+	/// Kapitał własny do aktywów. Mediana wartości spółek w bieżącym okresie.
+	measure 'Udział kapitału własnego' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[equity]) && NOT ISBLANK('Finanse'[assets]) && ('Finanse'[assets]) > 0), DIVIDE('Finanse'[equity], 'Finanse'[assets])))
+		formatString: 0.0%
+		displayFolder: Finansowanie
+		lineageTag: de6015fe-a2df-42f9-98b8-d481e6498b77
+
+	/// Suma bieżących i długoterminowych pożyczek i kredytów o jednoznacznych tagach IFRS. Suma dla jednej waluty i okresu.
+	measure 'Dług finansowy – kredyty i pożyczki' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[borrowings_current]) && NOT ISBLANK('Finanse'[borrowings_noncurrent])), 'Finanse'[borrowings_current]+'Finanse'[borrowings_noncurrent]))
+		formatString: #,0
+		displayFolder: Finansowanie
+		lineageTag: 39ab11b4-f7c7-4d0c-a7f5-4e1cd6503086
+
+	/// Dług finansowy w zakresie kredytów i pożyczek pomniejszony o gotówkę. Suma dla jednej waluty i okresu.
+	measure 'Dług netto' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[borrowings_current]) && NOT ISBLANK('Finanse'[borrowings_noncurrent]) && NOT ISBLANK('Finanse'[cash])), 'Finanse'[borrowings_current]+'Finanse'[borrowings_noncurrent]-'Finanse'[cash]))
+		formatString: #,0
+		displayFolder: Finansowanie
+		lineageTag: b04cfa4b-c52e-4dce-8d55-f7990d3fd61a
+
+	/// Dług finansowy w zakresie kredytów i pożyczek do kapitału. Mediana wartości spółek w bieżącym okresie.
+	measure 'Debt to Equity' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[borrowings_current]) && NOT ISBLANK('Finanse'[borrowings_noncurrent]) && NOT ISBLANK('Finanse'[equity]) && ('Finanse'[equity]) > 0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse"), DIVIDE('Finanse'[borrowings_current]+'Finanse'[borrowings_noncurrent], 'Finanse'[equity])))
+		formatString: 0.00
+		displayFolder: Finansowanie
+		lineageTag: d4ae6595-1da0-405d-83a7-bdece3e0a425
+
+	/// Dług netto do EBITDA, wyłącznie FY/TTM. Mediana wartości spółek w bieżącym okresie.
+	measure 'Net Debt / EBITDA' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[borrowings_current]) && NOT ISBLANK('Finanse'[borrowings_noncurrent]) && NOT ISBLANK('Finanse'[cash]) && NOT ISBLANK('Finanse'[ebitda]) && ('Finanse'[ebitda]) > 0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse" && 'Finanse'[perspective] IN {"Rok","Ostatnie 12 miesięcy"}), DIVIDE('Finanse'[borrowings_current]+'Finanse'[borrowings_noncurrent]-'Finanse'[cash], 'Finanse'[ebitda])))
+		formatString: 0.00
+		displayFolder: Finansowanie
+		lineageTag: 0103a110-b331-4399-8c8a-b573a2631a7d
+
+	/// EBIT do kosztów odsetkowych. Mediana wartości spółek w bieżącym okresie.
+	measure 'Pokrycie odsetek' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[operating_income]) && NOT ISBLANK('Finanse'[interest_expense]) && (ABS('Finanse'[interest_expense])) > 0 && RELATED('Spółki'[Grupa działalności]) <> "Finanse"), DIVIDE('Finanse'[operating_income], ABS('Finanse'[interest_expense]))))
+		formatString: 0.00
+		displayFolder: Finansowanie
+		lineageTag: 18fdebb1-4a2f-4b13-8697-0c523ade5c0c
+
+	/// Płatności za nabycie długoterminowych aktywów o ścisłej definicji XBRL. Suma dla jednej waluty i okresu.
+	measure 'Nakłady inwestycyjne (CAPEX)' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[capex])), ABS('Finanse'[capex])))
+		formatString: #,0
+		displayFolder: Gotówka i inwestycje
+		lineageTag: 7e4c89ff-0299-44ec-9929-25da8e0961cb
+
+	/// CFO minus pieniężne nakłady inwestycyjne. Suma dla jednej waluty i okresu.
+	measure FCF = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]) && HASONEVALUE('Finanse'[currency]), SUMX(FILTER('Finanse', NOT ISBLANK('Finanse'[operating_cash_flow]) && NOT ISBLANK('Finanse'[capex])), 'Finanse'[operating_cash_flow]-ABS('Finanse'[capex])))
+		formatString: #,0
+		displayFolder: Gotówka i inwestycje
+		lineageTag: f866ffc7-a1d7-4b10-88fc-ef96b95d2752
+
+	/// CFO do dodatniego zysku netto. Mediana wartości spółek w bieżącym okresie.
+	measure 'Cash Conversion Ratio' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[operating_cash_flow]) && NOT ISBLANK('Finanse'[net_income]) && ('Finanse'[net_income]) > 0), DIVIDE('Finanse'[operating_cash_flow], 'Finanse'[net_income])))
+		formatString: 0.00
+		displayFolder: Gotówka i inwestycje
+		lineageTag: f6ea2d2c-66e8-430e-b00b-38ef582ad806
+
+	/// Nakłady pieniężne do przychodów. Mediana wartości spółek w bieżącym okresie.
+	measure 'Intensywność inwestycji' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), MEDIANX(FILTER('Finanse', NOT ISBLANK('Finanse'[capex]) && NOT ISBLANK('Finanse'[revenue]) && ('Finanse'[revenue]) > 0), DIVIDE(ABS('Finanse'[capex]), 'Finanse'[revenue])))
+		formatString: 0.0%
+		displayFolder: Gotówka i inwestycje
+		lineageTag: 597f91f5-2b06-419c-98a2-13a47e3489ba
+
+	/// Udział wśród spółek z kompletem wymaganych pozycji.
+	measure 'Odsetek rentownych spółek' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), DIVIDE(COALESCE(COUNTROWS(FILTER('Finanse', NOT ISBLANK('Finanse'[net_income]) && 'Finanse'[net_income]>0)), 0), COUNTROWS(FILTER('Finanse', NOT ISBLANK('Finanse'[net_income])))))
+		formatString: 0.0%
+		displayFolder: Monitor zmian
+		lineageTag: 9b6bf461-253e-40c0-977e-bfaf2c2e5cbf
+
+	/// Udział wśród spółek z kompletem wymaganych pozycji.
+	measure 'Odsetek dodatniego CFO' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), DIVIDE(COALESCE(COUNTROWS(FILTER('Finanse', NOT ISBLANK('Finanse'[operating_cash_flow]) && 'Finanse'[operating_cash_flow]>0)), 0), COUNTROWS(FILTER('Finanse', NOT ISBLANK('Finanse'[operating_cash_flow])))))
+		formatString: 0.0%
+		displayFolder: Monitor zmian
+		lineageTag: 33ad60ac-ca06-4509-bf86-fc4ff9e11004
+
+	/// Udział wśród spółek z kompletem wymaganych pozycji.
+	measure 'Przejście do straty' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), DIVIDE(COALESCE(COUNTROWS(FILTER('Finanse', NOT ISBLANK('Finanse'[net_income]) && NOT ISBLANK('Finanse'[prior_net_income]) && 'Finanse'[prior_net_income]>0 && 'Finanse'[net_income]<0)), 0), COUNTROWS(FILTER('Finanse', NOT ISBLANK('Finanse'[net_income]) && NOT ISBLANK('Finanse'[prior_net_income])))))
+		formatString: 0.0%
+		displayFolder: Monitor zmian
+		lineageTag: 91b561a7-c243-4e88-ae0c-5e60fbc2d53d
+
+	/// Udział wśród spółek z kompletem wymaganych pozycji.
+	measure 'Zysk dodatni i CFO ujemne' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), DIVIDE(COALESCE(COUNTROWS(FILTER('Finanse', NOT ISBLANK('Finanse'[net_income]) && NOT ISBLANK('Finanse'[operating_cash_flow]) && 'Finanse'[net_income]>0 && 'Finanse'[operating_cash_flow]<0)), 0), COUNTROWS(FILTER('Finanse', NOT ISBLANK('Finanse'[net_income]) && NOT ISBLANK('Finanse'[operating_cash_flow])))))
+		formatString: 0.0%
+		displayFolder: Monitor zmian
+		lineageTag: 02aa66b8-f323-485e-a2da-eeb3bed2181a
+
+	/// Udział wśród spółek z kompletem wymaganych pozycji.
+	measure 'Wzrost sprzedaży i spadek EBIT' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), DIVIDE(COALESCE(COUNTROWS(FILTER('Finanse', NOT ISBLANK('Finanse'[revenue]) && NOT ISBLANK('Finanse'[operating_income]) && NOT ISBLANK('Finanse'[prior_revenue]) && NOT ISBLANK('Finanse'[prior_operating_income]) && 'Finanse'[revenue]>'Finanse'[prior_revenue] && 'Finanse'[operating_income]<'Finanse'[prior_operating_income])), 0), COUNTROWS(FILTER('Finanse', NOT ISBLANK('Finanse'[revenue]) && NOT ISBLANK('Finanse'[operating_income]) && NOT ISBLANK('Finanse'[prior_revenue]) && NOT ISBLANK('Finanse'[prior_operating_income])))))
+		formatString: 0.0%
+		displayFolder: Monitor zmian
+		lineageTag: facde24c-0fb3-4295-bd6b-b951b22af6b6
+
+	/// Liczba spółek w wybranym okresie.
+	measure 'Spółki z danymi' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), DISTINCTCOUNT('Finanse'[isin]))
+		formatString: #,0
+		displayFolder: Pokrycie
+		lineageTag: b539222d-41b8-414f-a8b3-985190e346e0
+
+	/// Udział w populacji wybranych spółek.
+	measure 'Pokrycie przychodów' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), DIVIDE(COALESCE(CALCULATE(DISTINCTCOUNT('Finanse'[isin]), NOT ISBLANK('Finanse'[revenue])), 0), COUNTROWS('Spółki')))
+		formatString: 0.0%
+		displayFolder: Pokrycie
+		lineageTag: a29b68cf-6068-44fa-948b-2801decfa5d8
+
+	/// Udział w populacji wybranych spółek.
+	measure 'Pokrycie zysku netto' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), DIVIDE(COALESCE(CALCULATE(DISTINCTCOUNT('Finanse'[isin]), NOT ISBLANK('Finanse'[net_income])), 0), COUNTROWS('Spółki')))
+		formatString: 0.0%
+		displayFolder: Pokrycie
+		lineageTag: f6de7c50-4dd0-4609-8ca9-0514a7ed3d3f
+
+	/// Udział w populacji wybranych spółek.
+	measure 'Pokrycie CFO' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), DIVIDE(COALESCE(CALCULATE(DISTINCTCOUNT('Finanse'[isin]), NOT ISBLANK('Finanse'[operating_cash_flow])), 0), COUNTROWS('Spółki')))
+		formatString: 0.0%
+		displayFolder: Pokrycie
+		lineageTag: ae6df1f2-292b-49d3-871f-7aa989fc56ec
+
+	/// Udział w populacji wybranych spółek.
+	measure 'Pokrycie CAPEX' = IF(HASONEVALUE('Finanse'[perspective]) && HASONEVALUE('Finanse'[period_end]), DIVIDE(COALESCE(CALCULATE(DISTINCTCOUNT('Finanse'[isin]), NOT ISBLANK('Finanse'[capex])), 0), COUNTROWS('Spółki')))
+		formatString: 0.0%
+		displayFolder: Pokrycie
+		lineageTag: 759fdb7e-1e72-4cb9-afe8-659bd3e9bb1b
+
+	/// Warstwa wizualizacji raportu
+	measure 'Wybrana perspektywa' = SELECTEDVALUE('Okres raportowy'[Perspektywa], "Rok")
+		displayFolder: Raport interaktywny
+		lineageTag: b304f83f-ef01-4921-a033-960e0c883077
+
+	measure 'Wybrany okres' = VAR p=[Wybrana perspektywa] VAR d=SELECTEDVALUE('Okres raportowy'[Data]) VAR endDate=MAXX(FILTER(ALL('Okres raportowy'), 'Okres raportowy'[Perspektywa]=p && IF(p="Rok",MONTH('Okres raportowy'[Data])=12 && DAY('Okres raportowy'[Data])=31, MONTH('Okres raportowy'[Data]) IN {3,6,9,12} && 'Okres raportowy'[Data]=EOMONTH('Okres raportowy'[Data],0))), 'Okres raportowy'[Data]) RETURN COALESCE(d,endDate)
+		formatString: yyyy-MM-dd
+		displayFolder: Raport interaktywny
+		lineageTag: 9517263c-ec42-4dc0-aa35-10717228da08
+
+	measure 'Kontekst raportu' = [Wybrana perspektywa] & " | " & FORMAT([Wybrany okres],"yyyy-MM-dd") & " | " & SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") & " | " & SELECTEDVALUE('Spółki'[Symbol],"Wszystkie spółki")
+		displayFolder: Raport interaktywny
+		lineageTag: c29e28bc-cbc8-4534-8066-6e77212f0788
+
+	measure 'Raport – Przychody' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Przychody],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Przychody],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 94e76745-6181-4dad-a0b9-1463ab228d5e
+
+	measure 'Raport – EBIT' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([EBIT],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([EBIT],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: e8a63e87-662d-4d6d-8df1-19a6d85fa38b
+
+	measure 'Raport – Zysk netto' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Zysk netto],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Zysk netto],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 98520c11-501a-4ee1-a8d8-7b076e124809
+
+	measure 'Raport – Zysk netto jednostki dominującej' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Zysk netto jednostki dominującej],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Zysk netto jednostki dominującej],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: e3faf425-1eb0-4dd2-8139-5894ed39e8a2
+
+	measure 'Raport – Zysk przed opodatkowaniem' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Zysk przed opodatkowaniem],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Zysk przed opodatkowaniem],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 6077713d-6fe9-407e-af47-88fe0d07cc7d
+
+	measure 'Raport – Aktywa' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Aktywa],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Aktywa],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: d873fa60-a24e-42e5-921e-4a48d78bea03
+
+	measure 'Raport – Aktywa obrotowe' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Aktywa obrotowe],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Aktywa obrotowe],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 79fa6a8f-105c-49cd-8d2e-76ca19da2294
+
+	measure 'Raport – Aktywa trwałe' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Aktywa trwałe],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Aktywa trwałe],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 67dd1b06-9921-43cf-bd6c-2289b96f9662
+
+	measure 'Raport – Kapitał własny' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Kapitał własny],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Kapitał własny],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 394bee90-1103-4842-8114-d7b472ea3ad3
+
+	measure 'Raport – Zobowiązania' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Zobowiązania],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Zobowiązania],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 4aba91a5-7e93-4fa8-961a-78421c6e2f97
+
+	measure 'Raport – Zobowiązania krótkoterminowe' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Zobowiązania krótkoterminowe],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Zobowiązania krótkoterminowe],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 500974b3-84b6-407a-ba45-bf535ab15519
+
+	measure 'Raport – Zobowiązania długoterminowe' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Zobowiązania długoterminowe],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Zobowiązania długoterminowe],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 3475617d-0776-4ae7-9dfd-5ed4b1b83e20
+
+	measure 'Raport – Środki pieniężne' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Środki pieniężne],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Środki pieniężne],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 304f04f4-3023-448d-9df2-e9c01534d450
+
+	measure 'Raport – Zapasy' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Zapasy],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Zapasy],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 571976b9-9fa4-46df-a94d-09277ebd6720
+
+	measure 'Raport – CFO' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([CFO],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([CFO],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 8eac9bd7-d747-44dd-8206-39f8b6ee7e5d
+
+	measure 'Raport – CFI' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([CFI],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([CFI],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 3a846d7c-321e-4d93-bdfb-860db455b99f
+
+	measure 'Raport – CFF' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([CFF],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([CFF],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: f369da7e-f079-4661-aaff-b5a2788ec53e
+
+	measure 'Raport – Wynik EBITDA' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Wynik EBITDA],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Wynik EBITDA],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 547aef65-40a9-403c-959e-29d500e4ed89
+
+	measure 'Raport – Dynamika przychodów r/r' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Dynamika przychodów r/r],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Dynamika przychodów r/r],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: d7b21751-6678-46ce-bbba-99e033f1168b
+
+	measure 'Raport – Dynamika EBIT r/r' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Dynamika EBIT r/r],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Dynamika EBIT r/r],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 89121230-0f84-437f-9615-35b2e5c63d18
+
+	measure 'Raport – Dynamika zysku netto r/r' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Dynamika zysku netto r/r],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Dynamika zysku netto r/r],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: ee08965c-32f5-4b49-b14a-7ff6c6b1bd77
+
+	measure 'Raport – Marża operacyjna' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Marża operacyjna],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Marża operacyjna],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 5584b852-8633-475a-b48b-4035a989b7db
+
+	measure 'Raport – Marża netto' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Marża netto],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Marża netto],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: c83846ab-3544-414a-bb5c-a6fa1782cfd3
+
+	measure 'Raport – Marża EBITDA' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Marża EBITDA],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Marża EBITDA],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: d887ed36-b53d-4359-8270-0eb82e4d46bd
+
+	measure 'Raport – Marża przepływów operacyjnych' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Marża przepływów operacyjnych],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Marża przepływów operacyjnych],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 9e78593d-fce4-462d-9596-5cc389744ffe
+
+	measure 'Raport – ROA' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([ROA],TREATAS({p},'Finanse'[perspective]))),CALCULATE([ROA],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 76b78d04-f2e7-4119-a3b9-b3e269411d39
+
+	measure 'Raport – ROE' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([ROE],TREATAS({p},'Finanse'[perspective]))),CALCULATE([ROE],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 76c26154-63a1-4474-8760-f94abb6323ef
+
+	measure 'Raport – Rotacja aktywów' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Rotacja aktywów],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Rotacja aktywów],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.00
+		displayFolder: Raport interaktywny
+		lineageTag: 48e6780c-d626-414f-bf19-901c458b77f0
+
+	measure 'Raport – Mnożnik kapitałowy' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Mnożnik kapitałowy],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Mnożnik kapitałowy],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.00
+		displayFolder: Raport interaktywny
+		lineageTag: a0ec9997-581d-4b11-9030-f5e2d5dad354
+
+	measure 'Raport – ROE DuPonta' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([ROE DuPonta],TREATAS({p},'Finanse'[perspective]))),CALCULATE([ROE DuPonta],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: c5c87a16-6625-402c-900e-60c6b15c161e
+
+	measure 'Raport – Mediana branży – marża EBIT' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Mediana branży – marża EBIT],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Mediana branży – marża EBIT],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 6203983c-403c-4ad6-8342-471de067b2a8
+
+	measure 'Raport – Pozycja w branży – marża EBIT' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Pozycja w branży – marża EBIT],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Pozycja w branży – marża EBIT],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0
+		displayFolder: Raport interaktywny
+		lineageTag: 17b06f8d-f7dd-49fa-9475-c946dff5c498
+
+	measure 'Raport – Wpływ zmiany przychodów na EBIT' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Wpływ zmiany przychodów na EBIT],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Wpływ zmiany przychodów na EBIT],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 0e60e86a-afa2-4979-a032-d2aac9571956
+
+	measure 'Raport – Wpływ zmiany marży na EBIT' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Wpływ zmiany marży na EBIT],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Wpływ zmiany marży na EBIT],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: abfaeafa-9234-44e9-9061-c4b6ea1e5d24
+
+	measure 'Raport – Zmiana EBIT – porównywalna próba' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Zmiana EBIT – porównywalna próba],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Zmiana EBIT – porównywalna próba],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 005fd431-7d9e-4880-89ef-9ce47175c8a3
+
+	measure 'Raport – Current Ratio' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Current Ratio],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Current Ratio],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.00
+		displayFolder: Raport interaktywny
+		lineageTag: 314a440e-2431-4481-9485-1d0bb8316130
+
+	measure 'Raport – Quick Ratio' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Quick Ratio],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Quick Ratio],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.00
+		displayFolder: Raport interaktywny
+		lineageTag: 89fb20c0-ab49-4010-81e8-a2f8abfc75a5
+
+	measure 'Raport – Cash Ratio' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Cash Ratio],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Cash Ratio],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.00
+		displayFolder: Raport interaktywny
+		lineageTag: c9ab803f-5e23-43ba-ba51-6a0932b59b10
+
+	measure 'Raport – Kapitał obrotowy netto' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Kapitał obrotowy netto],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Kapitał obrotowy netto],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 2ee6e416-516f-4363-ace1-9ab714b8b8f1
+
+	measure 'Raport – DSO' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([DSO],TREATAS({p},'Finanse'[perspective]))),CALCULATE([DSO],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0
+		displayFolder: Raport interaktywny
+		lineageTag: 77359e87-95d9-4e52-a1e8-a17d825c26bd
+
+	measure 'Raport – DIO' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([DIO],TREATAS({p},'Finanse'[perspective]))),CALCULATE([DIO],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0
+		displayFolder: Raport interaktywny
+		lineageTag: b526a185-9ca3-41be-aafe-44c453f22061
+
+	measure 'Raport – DPO' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([DPO],TREATAS({p},'Finanse'[perspective]))),CALCULATE([DPO],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0
+		displayFolder: Raport interaktywny
+		lineageTag: d99e0fe0-eac8-4f69-95b5-ed332af4e96c
+
+	measure 'Raport – CCC' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([CCC],TREATAS({p},'Finanse'[perspective]))),CALCULATE([CCC],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0
+		displayFolder: Raport interaktywny
+		lineageTag: 39c60e97-ec28-4e68-9bf6-48cb510e96c7
+
+	measure 'Raport – Ogólne zadłużenie' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Ogólne zadłużenie],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Ogólne zadłużenie],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 4741dbbd-bab1-4a75-92ac-907b11e4df36
+
+	measure 'Raport – Udział kapitału własnego' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Udział kapitału własnego],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Udział kapitału własnego],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 27a52286-af47-4faf-927c-5fbad18b9523
+
+	measure 'Raport – Dług finansowy – kredyty i pożyczki' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Dług finansowy – kredyty i pożyczki],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Dług finansowy – kredyty i pożyczki],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: cca33685-5130-4b77-9f6e-88e253708f78
+
+	measure 'Raport – Dług netto' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Dług netto],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Dług netto],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 18b8e0e1-872a-43b7-83c3-5711d68fbde4
+
+	measure 'Raport – Debt to Equity' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Debt to Equity],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Debt to Equity],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.00
+		displayFolder: Raport interaktywny
+		lineageTag: 2968d4f4-3271-4116-a8cc-b94af6745724
+
+	measure 'Raport – Net Debt / EBITDA' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Net Debt / EBITDA],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Net Debt / EBITDA],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.00
+		displayFolder: Raport interaktywny
+		lineageTag: f49333c5-dd5a-4b81-9b0a-ffcebf838df2
+
+	measure 'Raport – Pokrycie odsetek' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Pokrycie odsetek],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Pokrycie odsetek],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.00
+		displayFolder: Raport interaktywny
+		lineageTag: 84a22c87-e94d-4bdc-bcf9-0a1ca682fdbb
+
+	measure 'Raport – Nakłady inwestycyjne (CAPEX)' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Nakłady inwestycyjne (CAPEX)],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([Nakłady inwestycyjne (CAPEX)],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 10dd18c1-df60-4e41-823c-60f46ab10a44
+
+	measure 'Raport – FCF' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN DIVIDE(IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([FCF],TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),CALCULATE([FCF],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]), TREATAS({w},'Finanse'[currency]))),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 1dd12cff-0220-4834-a2c3-b7ac5b472f7b
+
+	measure 'Raport – Cash Conversion Ratio' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Cash Conversion Ratio],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Cash Conversion Ratio],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.00
+		displayFolder: Raport interaktywny
+		lineageTag: 7147fe3f-1f44-409b-a370-c6bacefbd096
+
+	measure 'Raport – Intensywność inwestycji' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Intensywność inwestycji],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Intensywność inwestycji],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: e10ba30c-ccfc-49e3-90d2-063398b97239
+
+	measure 'Raport – Odsetek rentownych spółek' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Odsetek rentownych spółek],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Odsetek rentownych spółek],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: af9968c7-62d5-4e4a-a9ac-e5d0d1af1d50
+
+	measure 'Raport – Odsetek dodatniego CFO' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Odsetek dodatniego CFO],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Odsetek dodatniego CFO],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: a0477244-1689-416d-9e6a-f434223afc07
+
+	measure 'Raport – Przejście do straty' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Przejście do straty],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Przejście do straty],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: a6070e07-e92b-43a0-8ae5-fd35ed87a12c
+
+	measure 'Raport – Zysk dodatni i CFO ujemne' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Zysk dodatni i CFO ujemne],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Zysk dodatni i CFO ujemne],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: c1ae7213-ddf2-4366-87f3-516b9fff98a3
+
+	measure 'Raport – Wzrost sprzedaży i spadek EBIT' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Wzrost sprzedaży i spadek EBIT],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Wzrost sprzedaży i spadek EBIT],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: deebddfa-ac4c-4fcf-9042-6ea2aed4f84a
+
+	measure 'Raport – Spółki z danymi' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Spółki z danymi],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Spółki z danymi],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: #,0
+		displayFolder: Raport interaktywny
+		lineageTag: b58575c6-0e43-4973-81be-cd1fb3dff271
+
+	measure 'Raport – Pokrycie przychodów' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Pokrycie przychodów],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Pokrycie przychodów],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 190328e7-8e7b-4aaf-832c-f5cf78aa06d7
+
+	measure 'Raport – Pokrycie zysku netto' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Pokrycie zysku netto],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Pokrycie zysku netto],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 8ff75f5b-b88a-40a0-80d9-cc6d672ef3bf
+
+	measure 'Raport – Pokrycie CFO' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Pokrycie CFO],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Pokrycie CFO],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 0aa928dc-d162-4ffe-b310-dc0e7de7a274
+
+	measure 'Raport – Pokrycie CAPEX' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR axisDate=SELECTEDVALUE('Daty'[Data]) RETURN IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),IF(axisDate<=d && axisDate>EDATE(d,-60) && IF(p="Rok",MONTH(axisDate)=MONTH(d) && DAY(axisDate)=DAY(d),MONTH(axisDate) IN {3,6,9,12} && axisDate=EOMONTH(axisDate,0)),CALCULATE([Pokrycie CAPEX],TREATAS({p},'Finanse'[perspective]))),CALCULATE([Pokrycie CAPEX],TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective])))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 2588a160-7e26-46b3-aeb8-426ffb8dbf6a
+
+	measure 'Wartość pozycji' = SWITCH(SELECTEDVALUE('Pozycje sprawozdania'[Pozycja]),"Przychody",[Raport – Przychody],"EBIT",[Raport – EBIT],"Zysk netto",[Raport – Zysk netto],"Aktywa",[Raport – Aktywa],"Aktywa obrotowe",[Raport – Aktywa obrotowe],"Aktywa trwałe",[Raport – Aktywa trwałe],"Kapitał własny",[Raport – Kapitał własny],"Zobowiązania",[Raport – Zobowiązania],"Zobowiązania krótkoterminowe",[Raport – Zobowiązania krótkoterminowe],"Zobowiązania długoterminowe",[Raport – Zobowiązania długoterminowe],"Środki pieniężne",[Raport – Środki pieniężne],"CFO",[Raport – CFO],"CFI",[Raport – CFI],"CFF",[Raport – CFF],"Nakłady inwestycyjne (CAPEX)",[Raport – Nakłady inwestycyjne (CAPEX)],"FCF",[Raport – FCF])
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 5355be8b-0e2d-4108-90cf-82fa42cc422e
+
+	measure 'Udział w bazie' = VAR rowName=SELECTEDVALUE('Pozycje sprawozdania'[Pozycja]) RETURN DIVIDE([Wartość pozycji],IF(rowName IN {"Aktywa","Aktywa obrotowe","Aktywa trwałe","Kapitał własny","Zobowiązania","Zobowiązania krótkoterminowe","Zobowiązania długoterminowe","Środki pieniężne"},[Raport – Aktywa],[Raport – Przychody]))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: a71a89b7-e921-4e3e-ab76-6a0040ed8b3a
+
+	measure 'Wartość pozycji bazowa' = SWITCH(SELECTEDVALUE('Pozycje sprawozdania'[Pozycja]),"Przychody",[Przychody],"EBIT",[EBIT],"Zysk netto",[Zysk netto],"Aktywa",[Aktywa],"Aktywa obrotowe",[Aktywa obrotowe],"Aktywa trwałe",[Aktywa trwałe],"Kapitał własny",[Kapitał własny],"Zobowiązania",[Zobowiązania],"Zobowiązania krótkoterminowe",[Zobowiązania krótkoterminowe],"Zobowiązania długoterminowe",[Zobowiązania długoterminowe],"Środki pieniężne",[Środki pieniężne],"CFO",[CFO],"CFI",[CFI],"CFF",[CFF],"Nakłady inwestycyjne (CAPEX)",[Nakłady inwestycyjne (CAPEX)],"FCF",[FCF])
+		displayFolder: Raport interaktywny
+		lineageTag: 80217a23-2536-4058-8328-a5ba03f6e21b
+
+	measure 'Zmiana pozycji r/r' = VAR d=IF((ISINSCOPE('Daty'[Data]) || ISINSCOPE('Daty'[Okres fiskalny])),SELECTEDVALUE('Daty'[Data]),[Wybrany okres]) VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") VAR _previous=CALCULATE([Wartość pozycji bazowa],REMOVEFILTERS('Daty'),TREATAS({EDATE(d,-12)},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]),TREATAS({w},'Finanse'[currency])) VAR _current=[Wartość pozycji]*1000000 RETURN IF(NOT ISBLANK(_current) && _previous>0,DIVIDE(_current-_previous,_previous))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 0caeb1ba-3c00-41e5-8d0f-84a8c15dee0f
+
+	measure 'Wartość struktury bilansu' = IF(NOT ISBLANK([Raport – Aktywa obrotowe]) && NOT ISBLANK([Raport – Aktywa trwałe]) && NOT ISBLANK([Raport – Kapitał własny]) && NOT ISBLANK([Raport – Zobowiązania]),SWITCH(SELECTEDVALUE('Struktura bilansu'[Pozycja]),"Aktywa obrotowe",[Raport – Aktywa obrotowe],"Aktywa trwałe",[Raport – Aktywa trwałe],"Kapitał własny",[Raport – Kapitał własny],"Zobowiązania",[Raport – Zobowiązania]))
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 66611f2c-c41d-44b6-8adb-a30e87ccc058
+
+	measure 'Wartość mostu EBIT' = SWITCH(SELECTEDVALUE('Składniki mostu EBIT'[Pozycja]),"1. EBIT poprzedni",[EBIT poprzedni – porównywalna próba],"2. Wpływ przychodów",[Raport – Wpływ zmiany przychodów na EBIT],"3. Wpływ marży",[Raport – Wpływ zmiany marży na EBIT])
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: f0b8cf45-c581-4eb9-980d-eb2e284ae04c
+
+	measure 'Liczba pozycji' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] RETURN CALCULATE(COUNTROWS('Pochodzenie'),TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]))
+		formatString: #,0
+		displayFolder: Raport interaktywny
+		lineageTag: f0e67760-428c-4394-a1a2-81fe2bc655cb
+
+	measure 'Pokrycie – liczba spółek' = MAX('Pokrycie miar'[Liczba spółek])
+		formatString: #,0
+		displayFolder: Raport interaktywny
+		lineageTag: 91bd9351-839f-456b-a40a-1784a03ea1f8
+
+	measure 'Reakcja według horyzontu' = SWITCH(SELECTEDVALUE('Horyzont sesji'[Horyzont]),"01 sesja",[Zmiana kursu po 1 sesjach],"05 sesji",[Zmiana kursu po 5 sesjach],"20 sesji",[Zmiana kursu po 20 sesjach])
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: f1ce6011-d196-4cc3-9f6b-a05063c8728e
+
+	measure 'Kontrola w okresie' = IF(SELECTEDVALUE('Kontrola danych'[Data])=[Wybrany okres],1)
+		formatString: 0
+		displayFolder: Raport interaktywny
+		lineageTag: d3463aa2-1c8f-4060-8957-e993df6b176f
+
+	measure 'Profil – Przychody' = IF(HASONEVALUE('Spółki'[ISIN]),[Raport – Przychody],IF(NOT ISFILTERED('Spółki'),CALCULATE([Raport – Przychody],TREATAS({"KGHM"},'Spółki'[Symbol]))))
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 25d49d44-e4a3-4803-827b-8c6b121831b1
+
+	measure 'Profil – EBIT' = IF(HASONEVALUE('Spółki'[ISIN]),[Raport – EBIT],IF(NOT ISFILTERED('Spółki'),CALCULATE([Raport – EBIT],TREATAS({"KGHM"},'Spółki'[Symbol]))))
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: c4e9d3dd-cab3-4917-a77d-ade86e925cb2
+
+	measure 'Profil – Zysk netto' = IF(HASONEVALUE('Spółki'[ISIN]),[Raport – Zysk netto],IF(NOT ISFILTERED('Spółki'),CALCULATE([Raport – Zysk netto],TREATAS({"KGHM"},'Spółki'[Symbol]))))
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 8e5767ac-56a2-402c-ae15-0e9ea9daa930
+
+	measure 'Profil – CFO' = IF(HASONEVALUE('Spółki'[ISIN]),[Raport – CFO],IF(NOT ISFILTERED('Spółki'),CALCULATE([Raport – CFO],TREATAS({"KGHM"},'Spółki'[Symbol]))))
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 21ecefa7-5d46-463f-ab0f-a8f03a338097
+
+	measure 'Profil – Kapitał własny' = IF(HASONEVALUE('Spółki'[ISIN]),[Raport – Kapitał własny],IF(NOT ISFILTERED('Spółki'),CALCULATE([Raport – Kapitał własny],TREATAS({"KGHM"},'Spółki'[Symbol]))))
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 0b02a418-3a9b-439d-9268-baa3619c2031
+
+	measure 'Profil – Wartość struktury bilansu' = IF(HASONEVALUE('Spółki'[ISIN]),[Wartość struktury bilansu],IF(NOT ISFILTERED('Spółki'),CALCULATE([Wartość struktury bilansu],TREATAS({"KGHM"},'Spółki'[Symbol]))))
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 7bf42987-5b9b-419f-8b65-cf83e684f111
+
+	measure 'Profil – Wartość pozycji' = IF(HASONEVALUE('Spółki'[ISIN]),[Wartość pozycji],IF(NOT ISFILTERED('Spółki'),CALCULATE([Wartość pozycji],TREATAS({"KGHM"},'Spółki'[Symbol]))))
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: fa5d3e72-189a-4d1c-be0a-2d875bb95b88
+
+	measure 'Profil – Zmiana pozycji r/r' = IF(HASONEVALUE('Spółki'[ISIN]),[Zmiana pozycji r/r],IF(NOT ISFILTERED('Spółki'),CALCULATE([Zmiana pozycji r/r],TREATAS({"KGHM"},'Spółki'[Symbol]))))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: e51f6dd0-8b78-4be2-b177-03b1ada22585
+
+	measure 'Profil – Udział w bazie' = IF(HASONEVALUE('Spółki'[ISIN]),[Udział w bazie],IF(NOT ISFILTERED('Spółki'),CALCULATE([Udział w bazie],TREATAS({"KGHM"},'Spółki'[Symbol]))))
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: f9971a4a-fd7b-4575-9646-3636f5a9dc4f
+
+	measure 'Kontekst profilu' = [Wybrana perspektywa] & " | " & FORMAT([Wybrany okres],"yyyy-MM-dd") & " | " & SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") & " | " & IF(HASONEVALUE('Spółki'[ISIN]),SELECTEDVALUE('Spółki'[Symbol]),IF(NOT ISFILTERED('Spółki'),"KGHM","Wybierz emitenta"))
+		displayFolder: Raport interaktywny
+		lineageTag: 35257f97-4bfe-4957-9e31-f2156a4fbe12
+
+	measure 'Benchmark – wzrost na wykresie' = VAR x=[Raport – Dynamika przychodów r/r] VAR y=[Raport – Marża operacyjna] RETURN IF(NOT ISBLANK(x) && NOT ISBLANK(y) && x>=-1 && x<=2 && y>=-1 && y<=1,x)
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: e00ee833-662c-4f99-867d-07410fe1d57e
+
+	measure 'Benchmark – marża na wykresie' = VAR x=[Benchmark – wzrost na wykresie] RETURN IF(NOT ISBLANK(x),[Raport – Marża operacyjna])
+		formatString: 0.0%
+		displayFolder: Raport interaktywny
+		lineageTag: 0fba316a-d767-4926-86a1-5fd4688a06b8
+
+	measure 'EBIT poprzedni – porównywalna próba' = VAR d=[Wybrany okres] VAR p=[Wybrana perspektywa] VAR w=SELECTEDVALUE('Waluta raportowa'[Waluta],"PLN") RETURN DIVIDE(CALCULATE(SUMX(FILTER('Finanse',NOT ISBLANK('Finanse'[revenue]) && NOT ISBLANK('Finanse'[operating_income]) && NOT ISBLANK('Finanse'[prior_revenue]) && NOT ISBLANK('Finanse'[prior_operating_income]) && 'Finanse'[prior_revenue]>0 && 'Finanse'[revenue]>0),'Finanse'[prior_operating_income]),TREATAS({d},'Daty'[Data]),TREATAS({p},'Finanse'[perspective]),TREATAS({w},'Finanse'[currency])),1000000)
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: 0c29f41e-ddc7-431f-8717-31b9c3925968
+
+	measure 'EBIT bieżący – porównywalna próba' = VAR opening=[EBIT poprzedni – porównywalna próba] RETURN IF(NOT ISBLANK(opening),opening+[Raport – Zmiana EBIT – porównywalna próba])
+		formatString: #,0.0" mln"
+		displayFolder: Raport interaktywny
+		lineageTag: ed41954f-7d75-4955-a4cb-20bfda8d1bbc
+
+	measure 'KPI opis 1.1' = "Próba: " & FORMAT(COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Spółki z danymi])))),0),"#,0")
+		displayFolder: Raport interaktywny
+		lineageTag: c96dff86-2b85-4102-b07c-fb02faa3d063
+
+	measure 'KPI opis 1.2' = "Próba: " & FORMAT(COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Dynamika przychodów r/r])))),0),"#,0")
+		displayFolder: Raport interaktywny
+		lineageTag: b39f126d-05a6-47c3-8ab2-2a5c2e77c973
+
+	measure 'KPI opis 1.3' = VAR d=[Wybrany okres] VAR _now=[Raport – Marża operacyjna] VAR _prior=CALCULATE([Raport – Marża operacyjna],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Marża operacyjna])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: d6772ee4-3b14-4255-85b4-2e24c64b9cb5
+
+	measure 'KPI opis 1.4' = VAR d=[Wybrany okres] VAR _now=[Raport – ROE] VAR _prior=CALCULATE([Raport – ROE],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – ROE])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: eb9f7844-f576-42e9-9314-4b8529252df7
+
+	measure 'KPI opis 1.5' = VAR d=[Wybrany okres] VAR _now=[Raport – Odsetek dodatniego CFO] VAR _prior=CALCULATE([Raport – Odsetek dodatniego CFO],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Odsetek dodatniego CFO])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: be9dbfc4-fb8a-457d-963f-30f202b7925a
+
+	measure 'KPI opis 2.1' = VAR d=[Wybrany okres] VAR _now=[Profil – Przychody] VAR _prior=CALCULATE([Profil – Przychody],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=IF(ISBLANK([Profil – Przychody]),0,1) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),IF(_prior>0,FORMAT(DIVIDE(_now-_prior,_prior),"+0.0%;-0.0%;0.0%"),"—"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: de6800e7-2d82-4c0f-8570-9864f48d8d65
+
+	measure 'KPI opis 2.2' = VAR d=[Wybrany okres] VAR _now=[Profil – EBIT] VAR _prior=CALCULATE([Profil – EBIT],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=IF(ISBLANK([Profil – EBIT]),0,1) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),IF(_prior>0,FORMAT(DIVIDE(_now-_prior,_prior),"+0.0%;-0.0%;0.0%"),"—"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: 46f5f13b-c963-4618-922c-2a1ee60b991c
+
+	measure 'KPI opis 2.3' = VAR d=[Wybrany okres] VAR _now=[Profil – Zysk netto] VAR _prior=CALCULATE([Profil – Zysk netto],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=IF(ISBLANK([Profil – Zysk netto]),0,1) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),IF(_prior>0,FORMAT(DIVIDE(_now-_prior,_prior),"+0.0%;-0.0%;0.0%"),"—"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: a4583f89-54f8-4014-90a4-a013c8b64d4d
+
+	measure 'KPI opis 2.4' = VAR d=[Wybrany okres] VAR _now=[Profil – CFO] VAR _prior=CALCULATE([Profil – CFO],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=IF(ISBLANK([Profil – CFO]),0,1) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),IF(_prior>0,FORMAT(DIVIDE(_now-_prior,_prior),"+0.0%;-0.0%;0.0%"),"—"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: 432b4613-85e5-496b-b75c-7f052f801245
+
+	measure 'KPI opis 2.5' = VAR d=[Wybrany okres] VAR _now=[Profil – Kapitał własny] VAR _prior=CALCULATE([Profil – Kapitał własny],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=IF(ISBLANK([Profil – Kapitał własny]),0,1) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),IF(_prior>0,FORMAT(DIVIDE(_now-_prior,_prior),"+0.0%;-0.0%;0.0%"),"—"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: f1cc2481-ddf6-4e53-b19a-a7f42c04fb0a
+
+	measure 'KPI opis 3.1' = "Próba: " & FORMAT(COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Dynamika przychodów r/r])))),0),"#,0")
+		displayFolder: Raport interaktywny
+		lineageTag: 48d481ea-06e0-4f53-8557-df3a6fdd908e
+
+	measure 'KPI opis 3.2' = "Próba: " & FORMAT(COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Dynamika EBIT r/r])))),0),"#,0")
+		displayFolder: Raport interaktywny
+		lineageTag: 571a3a7a-9683-4920-8eda-afd10bb1b485
+
+	measure 'KPI opis 3.3' = VAR d=[Wybrany okres] VAR _now=[Raport – Marża operacyjna] VAR _prior=CALCULATE([Raport – Marża operacyjna],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Marża operacyjna])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: 7cdaf811-7ed3-4b89-bbe8-2f4cafe313c5
+
+	measure 'KPI opis 3.4' = VAR d=[Wybrany okres] VAR _now=[Raport – Marża netto] VAR _prior=CALCULATE([Raport – Marża netto],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Marża netto])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: 18ba0ca5-c6f9-4171-8128-238260cef40e
+
+	measure 'KPI opis 3.5' = VAR d=[Wybrany okres] VAR _now=[Raport – Marża EBITDA] VAR _prior=CALCULATE([Raport – Marża EBITDA],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Marża EBITDA])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: 24e59db0-6546-4182-85d1-6283d367e2e5
+
+	measure 'KPI opis 4.1' = VAR d=[Wybrany okres] VAR _now=[Raport – CFO] VAR _prior=CALCULATE([Raport – CFO],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – CFO])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),IF(_prior>0,FORMAT(DIVIDE(_now-_prior,_prior),"+0.0%;-0.0%;0.0%"),"—"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: b3f7771b-1d52-4053-8fc5-7cc03fb2acd0
+
+	measure 'KPI opis 4.2' = VAR d=[Wybrany okres] VAR _now=[Raport – FCF] VAR _prior=CALCULATE([Raport – FCF],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – FCF])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),IF(_prior>0,FORMAT(DIVIDE(_now-_prior,_prior),"+0.0%;-0.0%;0.0%"),"—"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: 2a41a615-d05b-4ece-9634-1978695c3f6f
+
+	measure 'KPI opis 4.3' = VAR d=[Wybrany okres] VAR _now=[Raport – Nakłady inwestycyjne (CAPEX)] VAR _prior=CALCULATE([Raport – Nakłady inwestycyjne (CAPEX)],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Nakłady inwestycyjne (CAPEX)])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),IF(_prior>0,FORMAT(DIVIDE(_now-_prior,_prior),"+0.0%;-0.0%;0.0%"),"—"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: 3eece7bb-8a52-4314-9aeb-1893f9d6bedd
+
+	measure 'KPI opis 4.4' = VAR d=[Wybrany okres] VAR _now=[Raport – Cash Conversion Ratio] VAR _prior=CALCULATE([Raport – Cash Conversion Ratio],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Cash Conversion Ratio])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT(_now-_prior,"+0.00;-0.00;0.00"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: a8dcf9e3-2868-416a-8df0-92c8d7a27154
+
+	measure 'KPI opis 4.5' = VAR d=[Wybrany okres] VAR _now=[Raport – Intensywność inwestycji] VAR _prior=CALCULATE([Raport – Intensywność inwestycji],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Intensywność inwestycji])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: 0fcea5e0-73f1-4a5c-8bab-16d55ab2446f
+
+	measure 'KPI opis 5.1' = VAR d=[Wybrany okres] VAR _now=[Raport – Current Ratio] VAR _prior=CALCULATE([Raport – Current Ratio],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Current Ratio])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT(_now-_prior,"+0.00;-0.00;0.00"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: 1dca0aa5-1c8a-4870-910d-62ada8c7247d
+
+	measure 'KPI opis 5.2' = VAR d=[Wybrany okres] VAR _now=[Raport – Quick Ratio] VAR _prior=CALCULATE([Raport – Quick Ratio],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Quick Ratio])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT(_now-_prior,"+0.00;-0.00;0.00"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: d2b835ea-2a37-40c2-9e09-f997a77d370c
+
+	measure 'KPI opis 5.3' = VAR d=[Wybrany okres] VAR _now=[Raport – Cash Ratio] VAR _prior=CALCULATE([Raport – Cash Ratio],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Cash Ratio])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT(_now-_prior,"+0.00;-0.00;0.00"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: 7d7b0e61-a836-4f49-a878-a5fb2a30d909
+
+	measure 'KPI opis 5.4' = VAR d=[Wybrany okres] VAR _now=[Raport – Kapitał obrotowy netto] VAR _prior=CALCULATE([Raport – Kapitał obrotowy netto],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Kapitał obrotowy netto])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),IF(_prior>0,FORMAT(DIVIDE(_now-_prior,_prior),"+0.0%;-0.0%;0.0%"),"—"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: 6354a521-c226-4781-b493-cbb33e8102cd
+
+	measure 'KPI opis 5.5' = VAR d=[Wybrany okres] VAR _now=[Raport – CCC] VAR _prior=CALCULATE([Raport – CCC],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – CCC])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT(_now-_prior,"+0.00;-0.00;0.00"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: e9a41b6e-ae21-4c45-a554-d94c410860c9
+
+	measure 'KPI opis 6.1' = VAR d=[Wybrany okres] VAR _now=[Raport – Ogólne zadłużenie] VAR _prior=CALCULATE([Raport – Ogólne zadłużenie],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Ogólne zadłużenie])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: 0d1fd4ba-17a7-4639-b6b3-fc0586cd7f15
+
+	measure 'KPI opis 6.2' = VAR d=[Wybrany okres] VAR _now=[Raport – Udział kapitału własnego] VAR _prior=CALCULATE([Raport – Udział kapitału własnego],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Udział kapitału własnego])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: 49e1339b-84c7-4a6d-9cd4-dea52b0ad465
+
+	measure 'KPI opis 6.3' = VAR d=[Wybrany okres] VAR _now=[Raport – ROA] VAR _prior=CALCULATE([Raport – ROA],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – ROA])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: 93832938-edfb-4bba-a4c3-ee7de831e90f
+
+	measure 'KPI opis 6.4' = VAR d=[Wybrany okres] VAR _now=[Raport – ROE] VAR _prior=CALCULATE([Raport – ROE],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – ROE])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: 1684f52c-0215-4514-bec8-ac99c3eff57e
+
+	measure 'KPI opis 6.5' = VAR d=[Wybrany okres] VAR _now=[Raport – Net Debt / EBITDA] VAR _prior=CALCULATE([Raport – Net Debt / EBITDA],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Net Debt / EBITDA])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT(_now-_prior,"+0.00;-0.00;0.00"),"—")
+		displayFolder: Raport interaktywny
+		lineageTag: e5700557-7307-4c7e-9ead-5518ec3c3e30
+
+	measure 'KPI opis 7.1' = VAR d=[Wybrany okres] VAR _now=[Raport – Marża operacyjna] VAR _prior=CALCULATE([Raport – Marża operacyjna],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Marża operacyjna])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: 179d8f8b-a910-40e6-8d20-e40ed85f87aa
+
+	measure 'KPI opis 7.2' = VAR d=[Wybrany okres] VAR _now=[Raport – Mediana branży – marża EBIT] VAR _prior=CALCULATE([Raport – Mediana branży – marża EBIT],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Mediana branży – marża EBIT])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: d7fcfc9b-f8d9-4b73-b81a-3c2d440054b0
+
+	measure 'KPI opis 7.3' = "Próba: " & FORMAT(COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Pozycja w branży – marża EBIT])))),0),"#,0")
+		displayFolder: Raport interaktywny
+		lineageTag: 967af45f-f103-41bd-ae0b-13c5f0066bca
+
+	measure 'KPI opis 7.4' = VAR d=[Wybrany okres] VAR _now=[Raport – ROE] VAR _prior=CALCULATE([Raport – ROE],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – ROE])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: 09d9cc86-eb3e-4945-b948-a0a798d501cb
+
+	measure 'KPI opis 7.5' = "Próba: " & FORMAT(COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Spółki z danymi])))),0),"#,0")
+		displayFolder: Raport interaktywny
+		lineageTag: 10b3d1a8-aaae-4a2c-8134-4a09c97f21b5
+
+	measure 'KPI opis 9.1' = "Próba: " & FORMAT(COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Spółki z danymi])))),0),"#,0")
+		displayFolder: Raport interaktywny
+		lineageTag: 2f04e284-509f-47a8-a8e1-c030c2319317
+
+	measure 'KPI opis 9.2' = VAR d=[Wybrany okres] VAR _now=[Raport – Pokrycie przychodów] VAR _prior=CALCULATE([Raport – Pokrycie przychodów],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Pokrycie przychodów])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: cfc09cbe-fc2b-407b-bb8d-564e3a5ee1ee
+
+	measure 'KPI opis 9.3' = VAR d=[Wybrany okres] VAR _now=[Raport – Pokrycie CFO] VAR _prior=CALCULATE([Raport – Pokrycie CFO],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Pokrycie CFO])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: ebe6651a-d5a6-4b3a-9724-d71b2cf8c9a6
+
+	measure 'KPI opis 9.4' = VAR d=[Wybrany okres] VAR _now=[Raport – Pokrycie CAPEX] VAR _prior=CALCULATE([Raport – Pokrycie CAPEX],REMOVEFILTERS('Okres raportowy'[Data]),TREATAS({EDATE(d,-12)},'Okres raportowy'[Data])) VAR _sample=COALESCE(COUNTROWS(FILTER(VALUES('Spółki'[ISIN]),NOT ISBLANK(CALCULATE([Raport – Pokrycie CAPEX])))),0) RETURN "Próba: " & FORMAT(_sample,"#,0") & "  |  r/r: " & IF(NOT ISBLANK(_now) && NOT ISBLANK(_prior),FORMAT((_now-_prior)*100,"+0.0;-0.0;0.0") & " p.p.","—")
+		displayFolder: Raport interaktywny
+		lineageTag: f7921070-d081-4e65-a33e-bcd7be5f4876
+
+	column period_id
+		dataType: string
+		isHidden
+		lineageTag: 08bffb97-b07b-4b2d-bc6f-b54385f395ac
+		summarizeBy: none
+		sourceColumn: period_id
+
+	column isin
+		dataType: string
+		isHidden
+		lineageTag: ab8c30fe-e8ea-4e1d-9fce-050ce4f83afc
+		summarizeBy: none
+		sourceColumn: isin
+
+	column scope
+		dataType: string
+		lineageTag: 7be1448c-6418-4dcc-9609-1c8ef20a4e3d
+		summarizeBy: none
+		sourceColumn: scope
+
+	column currency
+		dataType: string
+		lineageTag: 6c006384-7b4a-47a7-8158-f711598ff001
+		summarizeBy: none
+		sourceColumn: currency
+
+	column perspective
+		dataType: string
+		lineageTag: 02579b31-1bb5-47ad-b45d-e943fb5e9a8b
+		summarizeBy: none
+		sourceColumn: perspective
+
+	column period_start
+		dataType: dateTime
+		lineageTag: d2d81649-1f6a-4cc4-8906-7e1c8a31293c
+		summarizeBy: none
+		sourceColumn: period_start
+
+	column period_end
+		dataType: dateTime
+		lineageTag: ea624395-fef2-4015-9f7e-349b92db6e8a
+		summarizeBy: none
+		sourceColumn: period_end
+
+	column days
+		dataType: int64
+		lineageTag: 0b83b278-e13a-4446-a505-f65968db4016
+		summarizeBy: none
+		sourceColumn: days
+
+	column fiscal_quarter
+		dataType: int64
+		lineageTag: e5e33a4f-6902-448d-86c3-8c3dfbad70c5
+		summarizeBy: none
+		sourceColumn: fiscal_quarter
+
+	column revenue
+		dataType: double
+		isHidden
+		lineageTag: debc5c1e-9581-4d9a-81e3-3a161960d13d
+		summarizeBy: none
+		sourceColumn: revenue
+
+	column operating_income
+		dataType: double
+		isHidden
+		lineageTag: b70c06c5-2e36-45b5-9bf6-968cc694cc2e
+		summarizeBy: none
+		sourceColumn: operating_income
+
+	column net_income
+		dataType: double
+		isHidden
+		lineageTag: 731c7b41-e807-400e-bd93-6daa24ff3102
+		summarizeBy: none
+		sourceColumn: net_income
+
+	column net_income_parent
+		dataType: double
+		isHidden
+		lineageTag: 35020018-7a46-44e6-ba58-1c1132759144
+		summarizeBy: none
+		sourceColumn: net_income_parent
+
+	column pretax_income
+		dataType: double
+		isHidden
+		lineageTag: 788aad73-6e49-45c7-b2cd-1942a11f106c
+		summarizeBy: none
+		sourceColumn: pretax_income
+
+	column operating_cash_flow
+		dataType: double
+		isHidden
+		lineageTag: b8c21283-0b52-49a2-970e-19301ef9d25d
+		summarizeBy: none
+		sourceColumn: operating_cash_flow
+
+	column investing_cash_flow
+		dataType: double
+		isHidden
+		lineageTag: 2230bb2c-390d-43fb-abc7-2ab72fb801ee
+		summarizeBy: none
+		sourceColumn: investing_cash_flow
+
+	column financing_cash_flow
+		dataType: double
+		isHidden
+		lineageTag: 37dfd239-6a2e-4dd7-a8c2-09a6f1c78461
+		summarizeBy: none
+		sourceColumn: financing_cash_flow
+
+	column ebitda
+		dataType: double
+		isHidden
+		lineageTag: add12307-586f-4b7d-99b5-61b12ab47665
+		summarizeBy: none
+		sourceColumn: ebitda
+
+	column depreciation
+		dataType: double
+		isHidden
+		lineageTag: fce53c52-e5c4-48d6-b576-08fcce07b84f
+		summarizeBy: none
+		sourceColumn: depreciation
+
+	column capex
+		dataType: double
+		isHidden
+		lineageTag: 1b40e9bb-3b3f-4376-bcdc-2b095a8bc8bf
+		summarizeBy: none
+		sourceColumn: capex
+
+	column cost_of_sales
+		dataType: double
+		isHidden
+		lineageTag: 4f9a7929-1306-4c30-89ab-f891039be83e
+		summarizeBy: none
+		sourceColumn: cost_of_sales
+
+	column interest_expense
+		dataType: double
+		isHidden
+		lineageTag: ddc7f554-d0b3-468f-bb60-3dd972c86d07
+		summarizeBy: none
+		sourceColumn: interest_expense
+
+	column assets
+		dataType: double
+		isHidden
+		lineageTag: e202e235-9685-4732-9dfa-4c9dd69ab0a2
+		summarizeBy: none
+		sourceColumn: assets
+
+	column equity
+		dataType: double
+		isHidden
+		lineageTag: ac44a5ad-8196-4cce-b6e8-f68c2f182539
+		summarizeBy: none
+		sourceColumn: equity
+
+	column equity_parent
+		dataType: double
+		isHidden
+		lineageTag: 4959c821-996d-41da-88a5-1234bfdfaff7
+		summarizeBy: none
+		sourceColumn: equity_parent
+
+	column liabilities
+		dataType: double
+		isHidden
+		lineageTag: 7b6c45ef-ef6e-4c1a-8d8a-4c31ca801a81
+		summarizeBy: none
+		sourceColumn: liabilities
+
+	column liabilities_current
+		dataType: double
+		isHidden
+		lineageTag: ea703374-4ed7-4a16-93ed-a8b8021f9dd8
+		summarizeBy: none
+		sourceColumn: liabilities_current
+
+	column liabilities_noncurrent
+		dataType: double
+		isHidden
+		lineageTag: c300ae11-8ba5-4125-852c-ffcedf5764ff
+		summarizeBy: none
+		sourceColumn: liabilities_noncurrent
+
+	column assets_current
+		dataType: double
+		isHidden
+		lineageTag: 17b889ee-737e-427d-8ba7-d419c3c91208
+		summarizeBy: none
+		sourceColumn: assets_current
+
+	column assets_noncurrent
+		dataType: double
+		isHidden
+		lineageTag: 5dc230a0-789c-4c9a-b775-c8f272256015
+		summarizeBy: none
+		sourceColumn: assets_noncurrent
+
+	column cash
+		dataType: double
+		isHidden
+		lineageTag: 9a7aaca6-f4a6-4b70-8c84-814fe79d0b5f
+		summarizeBy: none
+		sourceColumn: cash
+
+	column inventory
+		dataType: double
+		isHidden
+		lineageTag: 84037cc2-630e-47f9-8386-15a0f5e1322b
+		summarizeBy: none
+		sourceColumn: inventory
+
+	column trade_receivables
+		dataType: double
+		isHidden
+		lineageTag: 9aca1347-a3ac-42ae-b056-474e4614be03
+		summarizeBy: none
+		sourceColumn: trade_receivables
+
+	column trade_payables
+		dataType: double
+		isHidden
+		lineageTag: 085a0265-a846-4964-b999-bc2a615fb019
+		summarizeBy: none
+		sourceColumn: trade_payables
+
+	column borrowings_current
+		dataType: double
+		isHidden
+		lineageTag: 6934297c-ff7a-4789-b0b3-edfd5a618963
+		summarizeBy: none
+		sourceColumn: borrowings_current
+
+	column borrowings_noncurrent
+		dataType: double
+		isHidden
+		lineageTag: 58e7fe0e-b968-4a2a-bc0f-c57f6c8e27bb
+		summarizeBy: none
+		sourceColumn: borrowings_noncurrent
+
+	column lease_current
+		dataType: double
+		isHidden
+		lineageTag: fc778d2f-aa48-4746-a30d-6c6718e84857
+		summarizeBy: none
+		sourceColumn: lease_current
+
+	column lease_noncurrent
+		dataType: double
+		isHidden
+		lineageTag: b88edcbb-a79c-48fa-b7cd-4b157bdec08c
+		summarizeBy: none
+		sourceColumn: lease_noncurrent
+
+	column opening_assets
+		dataType: double
+		isHidden
+		lineageTag: ac372ad4-3a7d-4132-a978-6120adc2823c
+		summarizeBy: none
+		sourceColumn: opening_assets
+
+	column opening_equity
+		dataType: double
+		isHidden
+		lineageTag: f1bb5795-90c4-4777-9a70-793853bbf9a0
+		summarizeBy: none
+		sourceColumn: opening_equity
+
+	column opening_equity_parent
+		dataType: double
+		isHidden
+		lineageTag: ead99b9d-3ea0-4a4c-a8fc-06511c0b2200
+		summarizeBy: none
+		sourceColumn: opening_equity_parent
+
+	column opening_liabilities
+		dataType: double
+		isHidden
+		lineageTag: a4919709-7c77-4ccc-967b-77c1bf94b1b5
+		summarizeBy: none
+		sourceColumn: opening_liabilities
+
+	column opening_liabilities_current
+		dataType: double
+		isHidden
+		lineageTag: 1db053a6-f3a1-425a-acee-9cfebf622d4f
+		summarizeBy: none
+		sourceColumn: opening_liabilities_current
+
+	column opening_liabilities_noncurrent
+		dataType: double
+		isHidden
+		lineageTag: b561a2bc-73d7-48d7-8ea1-ab9cd65e78ab
+		summarizeBy: none
+		sourceColumn: opening_liabilities_noncurrent
+
+	column opening_assets_current
+		dataType: double
+		isHidden
+		lineageTag: 69f2834a-bea1-46f2-9270-11f457c81dbb
+		summarizeBy: none
+		sourceColumn: opening_assets_current
+
+	column opening_assets_noncurrent
+		dataType: double
+		isHidden
+		lineageTag: fe01707c-f300-4d9d-ba9f-bf761d7754c9
+		summarizeBy: none
+		sourceColumn: opening_assets_noncurrent
+
+	column opening_cash
+		dataType: double
+		isHidden
+		lineageTag: 0826d33f-2f09-4f1d-9bfd-2cff35c39acf
+		summarizeBy: none
+		sourceColumn: opening_cash
+
+	column opening_inventory
+		dataType: double
+		isHidden
+		lineageTag: 68255618-652c-44e4-87ce-6acb797f8600
+		summarizeBy: none
+		sourceColumn: opening_inventory
+
+	column opening_trade_receivables
+		dataType: double
+		isHidden
+		lineageTag: 7c3ba402-0739-4e44-b017-fc31201fd3a0
+		summarizeBy: none
+		sourceColumn: opening_trade_receivables
+
+	column opening_trade_payables
+		dataType: double
+		isHidden
+		lineageTag: 7662c763-4827-4ac6-9bfe-43e8016fdaf0
+		summarizeBy: none
+		sourceColumn: opening_trade_payables
+
+	column opening_borrowings_current
+		dataType: double
+		isHidden
+		lineageTag: f4a8b4b7-3c0a-4389-a45e-b35c0166a282
+		summarizeBy: none
+		sourceColumn: opening_borrowings_current
+
+	column opening_borrowings_noncurrent
+		dataType: double
+		isHidden
+		lineageTag: b85bbfdc-c421-405b-a819-88b241ac6c70
+		summarizeBy: none
+		sourceColumn: opening_borrowings_noncurrent
+
+	column opening_lease_current
+		dataType: double
+		isHidden
+		lineageTag: 1b65ac1e-a8ad-4e0d-8b62-ff54561d97b2
+		summarizeBy: none
+		sourceColumn: opening_lease_current
+
+	column opening_lease_noncurrent
+		dataType: double
+		isHidden
+		lineageTag: bc5552cd-1e38-46dc-ac44-5ed11c4b6f8c
+		summarizeBy: none
+		sourceColumn: opening_lease_noncurrent
+
+	column prior_revenue
+		dataType: double
+		isHidden
+		lineageTag: b4a3a78c-dc5e-439c-90a2-febce398a622
+		summarizeBy: none
+		sourceColumn: prior_revenue
+
+	column prior_operating_income
+		dataType: double
+		isHidden
+		lineageTag: 07141e90-510d-457c-8726-14befd772032
+		summarizeBy: none
+		sourceColumn: prior_operating_income
+
+	column prior_net_income
+		dataType: double
+		isHidden
+		lineageTag: 190eabdf-75bb-474a-be7a-954e2e1f3ab6
+		summarizeBy: none
+		sourceColumn: prior_net_income
+
+	partition Finanse = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(#"Folder danych" & "/analiza_finansowa.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Selected = Table.SelectColumns(Headers, {"period_id", "isin", "scope", "currency", "perspective", "period_start", "period_end", "days", "fiscal_quarter", "revenue", "operating_income", "net_income", "net_income_parent", "pretax_income", "operating_cash_flow", "investing_cash_flow", "financing_cash_flow", "ebitda", "depreciation", "capex", "cost_of_sales", "interest_expense", "assets", "equity", "equity_parent", "liabilities", "liabilities_current", "liabilities_noncurrent", "assets_current", "assets_noncurrent", "cash", "inventory", "trade_receivables", "trade_payables", "borrowings_current", "borrowings_noncurrent", "lease_current", "lease_noncurrent", "opening_assets", "opening_equity", "opening_equity_parent", "opening_liabilities", "opening_liabilities_current", "opening_liabilities_noncurrent", "opening_assets_current", "opening_assets_noncurrent", "opening_cash", "opening_inventory", "opening_trade_receivables", "opening_trade_payables", "opening_borrowings_current", "opening_borrowings_noncurrent", "opening_lease_current", "opening_lease_noncurrent", "prior_revenue", "prior_operating_income", "prior_net_income"}),
+				    Nulls = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Nulls, {{"period_id", type text}, {"isin", type text}, {"scope", type text}, {"currency", type text}, {"perspective", type text}, {"period_start", type date}, {"period_end", type date}, {"days", Int64.Type}, {"fiscal_quarter", Int64.Type}, {"revenue", type number}, {"operating_income", type number}, {"net_income", type number}, {"net_income_parent", type number}, {"pretax_income", type number}, {"operating_cash_flow", type number}, {"investing_cash_flow", type number}, {"financing_cash_flow", type number}, {"ebitda", type number}, {"depreciation", type number}, {"capex", type number}, {"cost_of_sales", type number}, {"interest_expense", type number}, {"assets", type number}, {"equity", type number}, {"equity_parent", type number}, {"liabilities", type number}, {"liabilities_current", type number}, {"liabilities_noncurrent", type number}, {"assets_current", type number}, {"assets_noncurrent", type number}, {"cash", type number}, {"inventory", type number}, {"trade_receivables", type number}, {"trade_payables", type number}, {"borrowings_current", type number}, {"borrowings_noncurrent", type number}, {"lease_current", type number}, {"lease_noncurrent", type number}, {"opening_assets", type number}, {"opening_equity", type number}, {"opening_equity_parent", type number}, {"opening_liabilities", type number}, {"opening_liabilities_current", type number}, {"opening_liabilities_noncurrent", type number}, {"opening_assets_current", type number}, {"opening_assets_noncurrent", type number}, {"opening_cash", type number}, {"opening_inventory", type number}, {"opening_trade_receivables", type number}, {"opening_trade_payables", type number}, {"opening_borrowings_current", type number}, {"opening_borrowings_noncurrent", type number}, {"opening_lease_current", type number}, {"opening_lease_noncurrent", type number}, {"prior_revenue", type number}, {"prior_operating_income", type number}, {"prior_net_income", type number}}, "en-US")
+				in Typed

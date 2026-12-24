@@ -1,0 +1,733 @@
+{
+  "contexts": 11,
+  "checks": 66,
+  "mismatches": 0,
+  "results": [
+    {
+      "context": [
+        "PLKLNR000017",
+        "2022-06-30",
+        "Narastająco"
+      ],
+      "metric": "revenue",
+      "expected": 628198000.0,
+      "actual": 628198000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLKLNR000017",
+        "2022-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_income",
+      "expected": 95020000.0,
+      "actual": 95020000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLKLNR000017",
+        "2022-06-30",
+        "Narastająco"
+      ],
+      "metric": "net_income",
+      "expected": 88829000.0,
+      "actual": 88829000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLKLNR000017",
+        "2022-06-30",
+        "Narastająco"
+      ],
+      "metric": "assets",
+      "expected": 1417254000.0,
+      "actual": 1417254000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLKLNR000017",
+        "2022-06-30",
+        "Narastająco"
+      ],
+      "metric": "equity",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLKLNR000017",
+        "2022-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_cash_flow",
+      "expected": 12363000.0,
+      "actual": 12363000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLENTX00010",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "revenue",
+      "expected": 249201000.0,
+      "actual": 249201000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLENTX00010",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_income",
+      "expected": 23655000.0,
+      "actual": 23655000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLENTX00010",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "net_income",
+      "expected": 18968000.0,
+      "actual": 18968000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLENTX00010",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "assets",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLENTX00010",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "equity",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLENTX00010",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_cash_flow",
+      "expected": 14246000.0,
+      "actual": 14246000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLENTX00010",
+        "2022-06-30",
+        "Narastająco"
+      ],
+      "metric": "revenue",
+      "expected": 198988000.0,
+      "actual": 198988000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLENTX00010",
+        "2022-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_income",
+      "expected": 17917000.0,
+      "actual": 17917000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLENTX00010",
+        "2022-06-30",
+        "Narastająco"
+      ],
+      "metric": "net_income",
+      "expected": 15664000.0,
+      "actual": 15664000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLENTX00010",
+        "2022-06-30",
+        "Narastająco"
+      ],
+      "metric": "assets",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLENTX00010",
+        "2022-06-30",
+        "Narastająco"
+      ],
+      "metric": "equity",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLENTX00010",
+        "2022-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_cash_flow",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLWBGD00016",
+        "2010-06-30",
+        "Narastająco"
+      ],
+      "metric": "revenue",
+      "expected": 578099000.0,
+      "actual": 578099000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLWBGD00016",
+        "2010-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_income",
+      "expected": 126638000.0,
+      "actual": 126638000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLWBGD00016",
+        "2010-06-30",
+        "Narastająco"
+      ],
+      "metric": "net_income",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLWBGD00016",
+        "2010-06-30",
+        "Narastająco"
+      ],
+      "metric": "assets",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLWBGD00016",
+        "2010-06-30",
+        "Narastająco"
+      ],
+      "metric": "equity",
+      "expected": 1845817000.0,
+      "actual": 1845817000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLLWBGD00016",
+        "2010-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_cash_flow",
+      "expected": 160393000.0,
+      "actual": 160393000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLPZU0000011",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "revenue",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLPZU0000011",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_income",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLPZU0000011",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "net_income",
+      "expected": 1728000000.0,
+      "actual": 1728000000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLPZU0000011",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "assets",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLPZU0000011",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "equity",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLPZU0000011",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_cash_flow",
+      "expected": -4863000000.0,
+      "actual": -4863000000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLPZU0000011",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "revenue",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLPZU0000011",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_income",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLPZU0000011",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "net_income",
+      "expected": 1170000000.0,
+      "actual": 1170000000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLPZU0000011",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "assets",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLPZU0000011",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "equity",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLPZU0000011",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_cash_flow",
+      "expected": 30258000000.0,
+      "actual": 30258000000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLSLVCR00029",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "revenue",
+      "expected": 65149000.0,
+      "actual": 65149000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLSLVCR00029",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_income",
+      "expected": 9967000.0,
+      "actual": 9967000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLSLVCR00029",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "net_income",
+      "expected": 9413000.0,
+      "actual": 9413000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLSLVCR00029",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "assets",
+      "expected": 203482000.0,
+      "actual": 203482000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLSLVCR00029",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "equity",
+      "expected": 142558000.0,
+      "actual": 142558000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLSLVCR00029",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_cash_flow",
+      "expected": 8697000.0,
+      "actual": 8697000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZATRM00012",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "revenue",
+      "expected": 4877029000.0,
+      "actual": 4877029000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZATRM00012",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_income",
+      "expected": 196455000.0,
+      "actual": 196455000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZATRM00012",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "net_income",
+      "expected": 124473000.0,
+      "actual": 124473000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZATRM00012",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "assets",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZATRM00012",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "equity",
+      "expected": 7439049000.0,
+      "actual": 7439049000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZATRM00012",
+        "2018-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_cash_flow",
+      "expected": 255475000.0,
+      "actual": 255475000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZATRM00012",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "revenue",
+      "expected": 5372618000.0,
+      "actual": 5372618000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZATRM00012",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_income",
+      "expected": 372367000.0,
+      "actual": 372367000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZATRM00012",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "net_income",
+      "expected": 222105000.0,
+      "actual": 222105000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZATRM00012",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "assets",
+      "expected": null,
+      "actual": null,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZATRM00012",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "equity",
+      "expected": 8102557000.0,
+      "actual": 8102557000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZATRM00012",
+        "2020-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_cash_flow",
+      "expected": 1186991000.0,
+      "actual": 1186991000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZPCOT00018",
+        "2022-12-31",
+        "Rok"
+      ],
+      "metric": "revenue",
+      "expected": 252229000.0,
+      "actual": 252229000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZPCOT00018",
+        "2022-12-31",
+        "Rok"
+      ],
+      "metric": "operating_income",
+      "expected": -4535000.0,
+      "actual": -4535000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZPCOT00018",
+        "2022-12-31",
+        "Rok"
+      ],
+      "metric": "net_income",
+      "expected": -9195000.0,
+      "actual": -9195000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZPCOT00018",
+        "2022-12-31",
+        "Rok"
+      ],
+      "metric": "assets",
+      "expected": 191644000.0,
+      "actual": 191644000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZPCOT00018",
+        "2022-12-31",
+        "Rok"
+      ],
+      "metric": "equity",
+      "expected": 95209000.0,
+      "actual": 95209000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZPCOT00018",
+        "2022-12-31",
+        "Rok"
+      ],
+      "metric": "operating_cash_flow",
+      "expected": 16529000.0,
+      "actual": 16529000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZUE0000015",
+        "2011-06-30",
+        "Narastająco"
+      ],
+      "metric": "revenue",
+      "expected": 206996000.0,
+      "actual": 206996000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZUE0000015",
+        "2011-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_income",
+      "expected": 5616000.0,
+      "actual": 5616000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZUE0000015",
+        "2011-06-30",
+        "Narastająco"
+      ],
+      "metric": "net_income",
+      "expected": 4570000.0,
+      "actual": 4570000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZUE0000015",
+        "2011-06-30",
+        "Narastająco"
+      ],
+      "metric": "assets",
+      "expected": 391323000.0,
+      "actual": 391323000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZUE0000015",
+        "2011-06-30",
+        "Narastająco"
+      ],
+      "metric": "equity",
+      "expected": 168257000.0,
+      "actual": 168257000.0,
+      "ok": true
+    },
+    {
+      "context": [
+        "PLZUE0000015",
+        "2011-06-30",
+        "Narastająco"
+      ],
+      "metric": "operating_cash_flow",
+      "expected": -21063000.0,
+      "actual": -21063000.0,
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+table 'Pokrycie miar'
+	lineageTag: 23a3a1c4-f32a-4d0e-896a-c58843ec27ec
+
+	column Miara
+		dataType: string
+		lineageTag: 505af15c-5ef0-4df2-80f9-a08ae3a85126
+		summarizeBy: none
+		sourceColumn: Miara
+
+	column Grupa
+		dataType: string
+		lineageTag: cd119a4f-2fdc-4a63-a08c-7936d311a627
+		summarizeBy: none
+		sourceColumn: Grupa
+
+	column Perspektywa
+		dataType: string
+		lineageTag: efecafe2-68d0-4e94-a900-3a00f9f94ed1
+		summarizeBy: none
+		sourceColumn: Perspektywa
+
+	column 'Liczba spółek'
+		dataType: int64
+		lineageTag: c446a725-cc48-49dc-9df3-dbf62c1db220
+		summarizeBy: none
+		sourceColumn: Liczba spółek
+
+	partition 'Pokrycie miar' = m
+		mode: import
+		source =
+				let
+				    Source = Table.PromoteHeaders(Csv.Document(File.Contents(#"Folder danych" & "/pokrycie_71_miar.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv])),
+				    Unpivot = Table.UnpivotOtherColumns(Table.RemoveColumns(Source,{"Status"}),{"Miara","Grupa"},"Perspektywa","Liczba spółek"),
+				    Typed = Table.TransformColumns(Unpivot, {{"Liczba spółek", each try Int64.From(_) otherwise null, Int64.Type}})
+				in Typed

@@ -1,0 +1,67 @@
+Refreshing <projekt>\Power BI\Analiza finansowa GPW.pbip (localhost:57234)
+
+Local XMLA refresh completed.
+
+22:07:07 [INF] Starting File command
+
+Exporting to file...
+
+22:07:08 [INF] Command Complete, writing output file
+
+22:07:08 [INF] Query 1 Completed (1 row returned)
+
+22:07:08 [INF] Query results written to file
+
+22:07:08 [INF] liczniki.csv saved
+
+22:07:08 [INF] Finished FILE command
+
+{"expected": {"Spolki": 359, "Finanse": 54757, "Notowania": 1614146, "Publikacje": 23602, "Pochodzenie": 738449, "Pokrycie": 71, "KontekstyPokrycia": 426}, "actual": {"Spolki": 359, "Finanse": 54757, "Notowania": 1614146, "Publikacje": 23602, "Pochodzenie": 738449, "Pokrycie": 71, "KontekstyPokrycia": 426}, "mismatches": []}
+
+22:07:14 [INF] Starting File command
+
+Exporting to file...
+
+22:07:16 [INF] Command Complete, writing output file
+
+22:07:16 [INF] Query 1 Completed (1 103 rows returned)
+
+22:07:16 [INF] Query results written to file
+
+22:07:16 [INF] wyniki-dax-finanse.csv saved
+
+22:07:16 [INF] Finished FILE command
+
+22:07:17 [INF] Starting File command
+
+Exporting to file...
+
+22:07:18 [INF] Command Complete, writing output file
+
+22:07:18 [INF] Query 1 Completed (359 rows returned)
+
+22:07:18 [INF] Query results written to file
+
+22:07:18 [INF] wyniki-dax-rynek.csv saved
+
+22:07:18 [INF] Finished FILE command
+
+Porównane wyniki: 73105 Rozbieżności: 0 Brakujące rekordy: 0
+
+22:07:19 [INF] Starting File command
+
+Exporting to file...
+
+22:07:20 [INF] Command Complete, writing output file
+
+22:07:20 [INF] Query 1 Completed (7 rows returned)
+
+22:07:20 [INF] Query results written to file
+
+22:07:20 [INF] wyniki-dax-zrodla.csv saved
+
+22:07:20 [INF] Finished FILE command
+
+Emitenci: 7; pozycje: 24; rozbieżności: 0
+
+Local model validated. Save the project in Power BI Desktop to persist its refreshed cache.
