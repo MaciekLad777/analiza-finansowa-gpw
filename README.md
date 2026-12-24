@@ -1,20 +1,22 @@
 # Analiza finansowa spółek GPW
 
-Interaktywny raport Power BI do monitorowania wyników finansowych i kondycji polskich spółek publicznych. Projekt obejmuje pozyskiwanie i normalizację danych ze sprawozdań, rekonstrukcję okresów, walidację rachunkową oraz analizę porównawczą przedsiębiorstw.
+**Jak zmieniła się rentowność spółek i czy ich zyski przekładają się na gotówkę?** Zbudowałem raport Power BI, który pozwala przejść od wyników rynku do sprawozdania pojedynczej spółki i porównać ją z branżą.
 
-`Python` · `SQLite` · `SQL` · `Power Query` · `DAX` · `Power BI`
+[**Podgląd raportu**](docs/podglad/README.md) · [Metodyka](docs/metodyka.md) · [Kod transformacji](analytics.py) · [Miary DAX](Power%20BI/Analiza%20finansowa%20GPW.SemanticModel/definition/tables/Finanse.tmdl) · [Wyniki testów](docs/koncowa-walidacja/README.md)
+
+**359 spółek · 71 miar DAX · 9 stron raportu**
+
+Python, SQL, SQLite, Power Query i Power BI
 
 ![Przegląd zarządczy w Power BI](docs/podglad/01-przeglad-zarzadczy.png)
 
-## Zakres projektu
+## Jak czytać wyniki
 
-| 359 | 1 614 146 | 54 769 | 71 | 9 |
-|:---:|:---:|:---:|:---:|:---:|
-| spółek | notowań dziennych | kontekstów finansowych | miar podstawowych | stron raportu |
+W 2025 r. mediana marży operacyjnej wyniosła **4,7%** dla 257 spółek. Dodatnie przepływy operacyjne miało **72%** z 314 spółek. Raport pokazuje liczebność próby pod każdym wskaźnikiem, ponieważ dostępność danych różni się między miarami.
 
-*Stan zweryfikowanej migawki z 23 grudnia 2026 r.*
+**Przykład kontroli danych.** W raporcie Selvity za I półrocze 2020 r. trzy różne pozycje trafiły do jednej kategorii przychodów. Po rozdzieleniu sprzedaży, pozostałych przychodów operacyjnych i ich sumy model pokazuje **65,149 mln zł przychodów ze sprzedaży**. [Weryfikacja na dwóch formularzach](docs/koncowa-walidacja/selvita-przychody.json)
 
-Raport pozwala monitorować dynamikę wyników, rentowność, przepływy pieniężne, płynność i strukturę finansowania. Umożliwia także przejście od przeglądu rynku do analizy konkretnego emitenta oraz porównania go z grupą branżową.
+Migawka z 23 grudnia 2026 r. obejmuje 54 769 kontekstów finansowych i 1 614 146 notowań dziennych. Porównałem wyniki DAX z obliczeniami w Pythonie w **73 105 przypadkach bez rozbieżności**.
 
 ## Podgląd raportu
 
@@ -75,7 +77,7 @@ Wymagania: Python 3.11, Windows i Power BI Desktop. Repozytorium zawiera kod, me
 .\configure-powerbi.ps1
 ```
 
-Następnie otwórz plik PBIP w Power BI Desktop, odśwież dane i zapisz projekt. Uzupełnienie pełnego archiwum może trwać wiele godzin. Kolejne przyrostowe aktualizacje są dostępne przez `run-update.ps1 -DataOnly` albo automatycznie z otwartym Power BI Desktop.
+Następnie otwórz plik PBIP w Power BI Desktop, odśwież dane i zapisz projekt. Uzupełnienie pełnego archiwum może trwać wiele godzin. Kolejne przyrostowe aktualizacje są dostępne przez `run-update.ps1 -DataOnly` albo automatycznie z otwartym Power BI Desktop po skonfigurowaniu narzędzi opisanych w instrukcji.
 
 [Instrukcja odtworzenia i aktualizacji →](docs/aktualizacja-walidacja.md)
 
