@@ -445,3 +445,16 @@ for p in ids:
 # Keep the visual quality adjustments reproducible when the report is regenerated.
 from polish_report import polish
 polish(REPORT)
+# Match the native tile and container backgrounds, including the sample labels.
+for path in (REPORT / "pages").glob("*/visuals/*/visual.json"):
+    data = json.loads(path.read_text(encoding="utf-8-sig"))
+    visual_data = data["visual"]
+    if visual_data["visualType"] != "cardVisual":
+        continue
+    background = visual_data["visualContainerObjects"]["background"][0]["properties"]
+    background["color"] = fill("#F4F6F9")
+    visual_data["objects"]["layout"] = [{
+        "properties": {"backgroundShow": lit(False), "cellPadding": lit(0)},
+        "selector": {"id": "default"},
+    }]
+    write(path, data)

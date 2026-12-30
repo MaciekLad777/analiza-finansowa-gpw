@@ -1,6 +1,6 @@
 # Podgląd raportu
 
-Zrzuty z wersji zweryfikowanej i zapisanej w Power BI Desktop 23 grudnia 2026 r. W raporcie dostępnym lokalnie każda strona pozwala zmieniać kontekst filtrów i analizować dane interaktywnie.
+Zrzuty z wersji zweryfikowanej i zapisanej w Power BI Desktop 30 grudnia 2026 r. W raporcie dostępnym lokalnie każda strona pozwala zmieniać kontekst filtrów i analizować dane interaktywnie.
 
 ## Przegląd zarządczy
 
