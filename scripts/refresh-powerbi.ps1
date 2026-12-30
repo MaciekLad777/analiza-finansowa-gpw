@@ -6,7 +6,7 @@
     [string]$DaxStudioCli = $env:POWERBI_DAXSTUDIO_CLI
 )
 $ErrorActionPreference = 'Stop'
-Set-Location -LiteralPath $PSScriptRoot
+Set-Location -LiteralPath (Split-Path -Parent $PSScriptRoot)
 $dscmd = if ($DaxStudioCli) { $DaxStudioCli } else { Join-Path (Split-Path $AnalysisServicesBin -Parent) 'dscmd.exe' }
 if (-not (Test-Path -LiteralPath $dscmd)) { throw 'Provide the path to dscmd.exe using -DaxStudioCli.' }
 $project = (Resolve-Path -LiteralPath 'Power BI\Analiza finansowa GPW.pbip').Path
@@ -42,22 +42,22 @@ try {
 } finally {
     $server.Dispose()
 }
-$evidence = if ([System.IO.Path]::IsPathRooted($EvidencePath)) { $EvidencePath } else { Join-Path $PSScriptRoot $EvidencePath }
+$evidence = if ([System.IO.Path]::IsPathRooted($EvidencePath)) { $EvidencePath } else { Join-Path (Split-Path -Parent $PSScriptRoot) $EvidencePath }
 New-Item -ItemType Directory -Force -Path $evidence | Out-Null
 $counts = 'EVALUATE ROW("Spolki", COUNTROWS(''Spółki''), "Finanse", COUNTROWS(''Finanse''), "Notowania", COUNTROWS(''Notowania''), "Publikacje", COUNTROWS(''Publikacje''), "Pochodzenie", COUNTROWS(''Pochodzenie''), "Pokrycie", DISTINCTCOUNT(''Pokrycie miar''[Miara]), "KontekstyPokrycia", COUNTROWS(''Pokrycie miar''))'
 Set-Content -LiteralPath (Join-Path $evidence 'liczniki.dax') -Value $counts -Encoding utf8
 & $dscmd csv (Join-Path $evidence 'liczniki.csv') -s $endpoint -d $databaseId -f (Join-Path $evidence 'liczniki.dax')
 if ($LASTEXITCODE -ne 0) { throw 'Model row count query failed.' }
-& $Python validate_model_counts.py (Join-Path $evidence 'liczniki.csv')
+& $Python src/validate_model_counts.py (Join-Path $evidence 'liczniki.csv')
 if ($LASTEXITCODE -ne 0) { throw 'Imported row counts differ from the export.' }
 & $dscmd csv (Join-Path $evidence 'wyniki-dax-finanse.csv') -s $endpoint -d $databaseId -f 'docs/test_miar_finansowych.dax'
 if ($LASTEXITCODE -ne 0) { throw 'Financial DAX query failed.' }
 & $dscmd csv (Join-Path $evidence 'wyniki-dax-rynek.csv') -s $endpoint -d $databaseId -f 'docs/test_miar_rynkowych.dax'
 if ($LASTEXITCODE -ne 0) { throw 'Market DAX query failed.' }
-& $Python compare_dax_results.py --financial (Join-Path $evidence 'wyniki-dax-finanse.csv') --market (Join-Path $evidence 'wyniki-dax-rynek.csv')
+& $Python src/compare_dax_results.py --financial (Join-Path $evidence 'wyniki-dax-finanse.csv') --market (Join-Path $evidence 'wyniki-dax-rynek.csv')
 if ($LASTEXITCODE -ne 0) { throw 'DAX reconciliation failed.' }
 & $dscmd csv (Join-Path $evidence 'wyniki-dax-zrodla.csv') -s $endpoint -d $databaseId -f 'docs/test-zrodlowy.dax'
 if ($LASTEXITCODE -ne 0) { throw 'Source sample DAX query failed.' }
-& $Python validate_source_sample.py --dax (Join-Path $evidence 'wyniki-dax-zrodla.csv')
+& $Python src/validate_source_sample.py --dax (Join-Path $evidence 'wyniki-dax-zrodla.csv')
 if ($LASTEXITCODE -ne 0) { throw 'Source sample validation failed.' }
 Write-Output 'Local model validated. Save the project in Power BI Desktop to persist its refreshed cache.'

@@ -6,7 +6,7 @@ from argparse import ArgumentParser
 from collections import Counter
 from audit_measures import read, row_values, pos, complete
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 AUDIT = ROOT / "docs" / "uzupelnienie-knf"
 
 def read_coverage(path):

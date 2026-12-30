@@ -7,7 +7,7 @@ from pathlib import Path
 from statistics import median
 
 from analytics import FLOW, METRICS
-ROOT=Path(__file__).parent
+ROOT=Path(__file__).parent.parent
 EXPORT=ROOT/"data/export"
 
 def read(name, export=EXPORT):

@@ -7,7 +7,7 @@ from pathlib import Path
 
 from compare_dax_results import rows, iso, value
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).parent.parent
 PROOF = ROOT / "docs/koncowa-walidacja"
 CONTEXTS = {
     ("PLLWBGD00016", "2010-06-30", "Narastająco"),

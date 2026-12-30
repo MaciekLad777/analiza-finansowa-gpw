@@ -2,7 +2,7 @@
 from pathlib import Path
 import json
 
-REPORT = Path(__file__).parent / "Power BI/Analiza finansowa GPW.Report/definition"
+REPORT = Path(__file__).parent.parent / "Power BI/Analiza finansowa GPW.Report/definition"
 NAVY = "#142B49"
 
 def literal(value):

@@ -8,7 +8,7 @@ from pathlib import Path
 from audit_measures import EXPORT, read, row_values
 from compare_dax_results import rows, value
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 AUDIT_DIR = ROOT / "docs" / "weryfikacja-skali-knf"
 MEASURES = (
     "Przychody", "EBIT", "Zysk netto", "Zysk netto jednostki dominującej",

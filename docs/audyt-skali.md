@@ -52,7 +52,7 @@ Po ostatniej iteracji w kontroli porównań z tego samego okresu liczba par spe�
 Skrypt `audit_scale.py` pozwala powtórzyć przesiew. Wyniki przed korektą pozostają zachowane; do powtórnego sprawdzenia można użyć:
 
 ```powershell
-.venv/Scripts/python.exe audit_scale.py --output docs/audyt-skali-po-korektach.json --changes docs/audyt-skali-zmiany-po-korektach.json
+.venv/Scripts/python.exe src/audit_scale.py --output docs/audyt-skali-po-korektach.json --changes docs/audyt-skali-zmiany-po-korektach.json
 ```
 
 Mechanizm normalizacji jest idempotentny i stosowany przy każdym eksporcie. Testy regresji sprawdzają interpretację separatorów, specyficzność wyjątków i zachowanie innych jednostek.

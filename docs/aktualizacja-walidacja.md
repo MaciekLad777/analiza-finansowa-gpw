@@ -11,9 +11,9 @@
 Z katalogu głównego projektu wykonaj:
 
 ```powershell
-.\setup.ps1
-.\run-backfill.ps1
-.\configure-powerbi.ps1
+.\scripts\setup.ps1
+.\scripts\run-backfill.ps1
+.\scripts\configure-powerbi.ps1
 ```
 
 `setup.ps1` tworzy środowisko Python i inicjuje katalog źródłowy. `run-backfill.ps1` wznawialnie uzupełnia notowania i archiwum publikacji, wykonuje walidację oraz generuje CSV w `data/export`. Pełne pobranie może trwać wiele godzin i wymaga kilku gigabajtów przestrzeni. Dzienniki przebiegu są zapisywane w `logs/`.
@@ -24,13 +24,13 @@ Z katalogu głównego projektu wykonaj:
 
 ```powershell
 # Pobranie i zweryfikowany eksport, bez otwartego Power BI Desktop
-.\run-update.ps1 -DataOnly
+.\scripts\run-update.ps1 -DataOnly
 
 # Pełny cykl z otwartym docelowym PBIP
-.\run-update.ps1 -AnalysisServicesBin 'C:\ścieżka\do\bibliotek\bin'
+.\scripts\run-update.ps1 -AnalysisServicesBin 'C:\ścieżka\do\bibliotek\bin'
 
 # Powtórzenie importu po zatwierdzonym eksporcie
-.\run-update.ps1 -RefreshOnly -AnalysisServicesBin 'C:\ścieżka\do\bibliotek\bin'
+.\scripts\run-update.ps1 -RefreshOnly -AnalysisServicesBin 'C:\ścieżka\do\bibliotek\bin'
 ```
 
 `AnalysisServicesBin` wskazuje katalog zawierający `Microsoft.AnalysisServices.Core.dll` oraz `Microsoft.AnalysisServices.Tabular.dll`. Skrypt zakłada, że `dscmd.exe` znajduje się w katalogu nadrzędnym; w pozostałych konfiguracjach można wskazać `-DaxStudioCli`. Ścieżki można również skonfigurować zmiennymi środowiskowymi `POWERBI_ANALYSIS_SERVICES_BIN` i `POWERBI_DAXSTUDIO_CLI`. Jeśli instalacja `dscmd` wymaga własnego środowiska .NET, ustaw `DOTNET_ROOT` zgodnie z jej konfiguracją.
@@ -44,10 +44,11 @@ Dzienniki i wyniki kolejnych lokalnych testów mogą być zapisywane w katalogu 
 ## Odtworzenie kontroli
 
 ```powershell
-.venv\Scripts\python.exe -m unittest -v test_rules.py test_update.py
-.venv\Scripts\python.exe pipeline.py status
-.venv\Scripts\python.exe validate_source_sample.py
-.venv\Scripts\python.exe audit_scale.py --output data/audyt-skali.json --changes data/audyt-zmian.json
+$env:PYTHONPATH = 'src'
+.venv\Scripts\python.exe -m unittest discover -s tests -v
+.venv\Scripts\python.exe src/pipeline.py status
+.venv\Scripts\python.exe src/validate_source_sample.py
+.venv\Scripts\python.exe src/audit_scale.py --output data/audyt-skali.json --changes data/audyt-zmian.json
 ```
 
 Zapytania [finansowe](test_miar_finansowych.dax) i [rynkowe](test_miar_rynkowych.dax) są aktualizowane po eksporcie. Skrypt `compare_dax_results.py` porównuje wynik zaimportowanego modelu z oczekiwanymi wartościami, uwzględniając dane liczbowe i braki. Kod `validate_model_counts.py` uzgadnia liczebność tabel z plikami CSV. Kontrole źródłowe wykorzystują próbę z `seed/source-validation.json`.

@@ -1,8 +1,8 @@
-param([string]$DataFolder = (Join-Path $PSScriptRoot 'data\export'))
+param([string]$DataFolder = (Join-Path (Split-Path -Parent $PSScriptRoot) 'data\export'))
 $ErrorActionPreference = 'Stop'
 
 $path = [System.IO.Path]::GetFullPath($DataFolder).Replace('\', '/')
-$expressionFile = Join-Path $PSScriptRoot 'Power BI\Analiza finansowa GPW.SemanticModel\definition\expressions.tmdl'
+$expressionFile = Join-Path (Split-Path -Parent $PSScriptRoot) 'Power BI\Analiza finansowa GPW.SemanticModel\definition\expressions.tmdl'
 $content = Get-Content -LiteralPath $expressionFile -Raw -Encoding UTF8
 $pattern = '(?m)^expression ''Folder danych'' = "[^"]*"(?= meta )'
 if ([regex]::Matches($content, $pattern).Count -ne 1) {

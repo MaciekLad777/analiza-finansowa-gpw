@@ -2,7 +2,7 @@
 
 **Jak zmieniła się rentowność spółek i czy ich zyski przekładają się na gotówkę?** Zbudowałem raport Power BI, który pozwala przejść od wyników rynku do sprawozdania pojedynczej spółki i porównać ją z branżą.
 
-[**Podgląd raportu**](docs/podglad/README.md) · [Metodyka](docs/metodyka.md) · [Kod transformacji](analytics.py) · [Miary DAX](Power%20BI/Analiza%20finansowa%20GPW.SemanticModel/definition/tables/Finanse.tmdl) · [Wyniki testów](docs/koncowa-walidacja/README.md)
+[**Zrzuty raportu**](docs/podglad/README.md) · [Metodyka](docs/metodyka.md) · [Kod transformacji](src/analytics.py) · [Miary DAX](Power%20BI/Analiza%20finansowa%20GPW.SemanticModel/definition/tables/Finanse.tmdl) · [Wyniki testów](docs/koncowa-walidacja/README.md)
 
 **359 spółek · 71 miar DAX · 9 stron raportu**
 
@@ -72,9 +72,9 @@ W audycie historycznym rozstrzygnięto 78 par z błędami skali i 245 sygnałów
 Wymagania: Python 3.11, Windows i Power BI Desktop. Repozytorium zawiera kod, metadane katalogów źródłowych i definicję modelu. Pełną bazę oraz eksport odtwarza się lokalnie ze źródeł.
 
 ```powershell
-.\setup.ps1
-.\run-backfill.ps1
-.\configure-powerbi.ps1
+.\scripts\setup.ps1
+.\scripts\run-backfill.ps1
+.\scripts\configure-powerbi.ps1
 ```
 
 Następnie otwórz plik PBIP w Power BI Desktop, odśwież dane i zapisz projekt. Uzupełnienie pełnego archiwum może trwać wiele godzin. Kolejne przyrostowe aktualizacje są dostępne przez `run-update.ps1 -DataOnly` albo automatycznie z otwartym Power BI Desktop po skonfigurowaniu narzędzi opisanych w instrukcji.
@@ -85,9 +85,9 @@ Następnie otwórz plik PBIP w Power BI Desktop, odśwież dane i zapisz projekt
 
 | Element | Zastosowanie |
 |---|---|
-| `pipeline.py`, `common.py`, `discovery.py`, `prices.py`, `financial.py` | Integracja, ekstrakcja i zapis danych |
+| [src](src) · `pipeline.py`, `common.py`, `discovery.py`, `prices.py`, `financial.py` | Integracja, ekstrakcja i zapis danych |
 | `analytics.py`, `views.sql` | Transformacje, rekonstrukcja i warstwa analityczna |
-| `audit_*.py`, `validate_*.py`, `test_*.py` | Audyty, niezależne referencje oraz testy regresji |
+| [src](src) · `audit_*.py`, `validate_*.py` oraz [tests](tests) | Audyty, niezależne referencje oraz testy regresji |
 | `seed/` | Katalogi startowe, klasyfikacja branżowa i reguły potwierdzone źródłowo |
 | `Power BI/` | PBIP, PBIR, TMDL, motyw i słownik miar |
 | `docs/` | Metodyka, wyniki walidacji i podglądy raportu |

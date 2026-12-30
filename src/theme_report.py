@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).parent.parent
 REPORT = ROOT / "Power BI/Analiza finansowa GPW.Report"
 THEME = REPORT / "StaticResources/RegisteredResources/GPW-9db09844-5d19-4fc7-a14a-6392df598bff.json"
 

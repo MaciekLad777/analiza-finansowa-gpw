@@ -38,5 +38,17 @@
       "fontSize": 34,
       "color": "#142B49"
     }
+  },
+  "visualStyles": {
+    "cardVisual": {
+      "*": {
+        "layout": [
+          {
+            "$id": "default",
+            "backgroundShow": false
+          }
+        ]
+      }
+    }
   }
 }

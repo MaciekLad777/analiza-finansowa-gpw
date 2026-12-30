@@ -19,7 +19,7 @@ from discovery import refresh_gpw,discover_oam,discover_issuer
 
 def views():
     init_db()
-    with connect() as db:db.executescript((ROOT/"views.sql").read_text(encoding="utf-8"))
+    with connect() as db:db.executescript((ROOT/"src/views.sql").read_text(encoding="utf-8"))
 
 
 def status():

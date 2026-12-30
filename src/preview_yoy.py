@@ -44,7 +44,7 @@ def main():
     db.execute("DETACH DATABASE source_db")
     db.execute("CREATE INDEX facts_metric ON facts(metric,filing_id)")
     db.execute("CREATE INDEX filings_company ON filings(isin,publication_date)")
-    db.executescript((ROOT / "views.sql").read_text(encoding="utf-8"))
+    db.executescript((ROOT / "src/views.sql").read_text(encoding="utf-8"))
     with db:
         apply_verified_unit_overrides(db)
     materialize_export_views(db)

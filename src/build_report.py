@@ -1,7 +1,7 @@
 import hashlib, json, re
 from pathlib import Path
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).parent.parent
 MODEL = ROOT / "Power BI/Analiza finansowa GPW.SemanticModel/definition"
 REPORT = ROOT / "Power BI/Analiza finansowa GPW.Report/definition"
 TABLES = MODEL / "tables"
@@ -254,7 +254,7 @@ d["pageBinding"]={"name":"Pod","type":"Drillthrough","parameters":[{"name":"Para
 write(path,d)
 # One palette for the analytical report, including charts where series colors follow the theme.
 theme_name="GPW-9db09844-5d19-4fc7-a14a-6392df598bff.json"
-theme={"name":theme_name,"dataColors":["#3566A5","#006C75","#536D9E","#18786D","#B27819","#A53547","#8596AA","#697586"],"background":"#F4F6F9","foreground":"#202C3A","tableAccent":"#006C75","good":"#18786D","bad":"#A53547","neutral":"#697586","textClasses":{"title":{"fontFace":"Segoe UI Semibold","fontSize":17,"color":"#142B49"},"header":{"fontFace":"Segoe UI Semibold","fontSize":13,"color":"#142B49"},"label":{"fontFace":"Segoe UI","fontSize":12,"color":"#202C3A"},"callout":{"fontFace":"Segoe UI Semibold","fontSize":34,"color":"#142B49"}}}
+theme={"visualStyles":{"cardVisual":{"*":{"layout":[{"$id":"default","backgroundShow":False}]}}},"name":theme_name,"dataColors":["#3566A5","#006C75","#536D9E","#18786D","#B27819","#A53547","#8596AA","#697586"],"background":"#F4F6F9","foreground":"#202C3A","tableAccent":"#006C75","good":"#18786D","bad":"#A53547","neutral":"#697586","textClasses":{"title":{"fontFace":"Segoe UI Semibold","fontSize":17,"color":"#142B49"},"header":{"fontFace":"Segoe UI Semibold","fontSize":13,"color":"#142B49"},"label":{"fontFace":"Segoe UI","fontSize":12,"color":"#202C3A"},"callout":{"fontFace":"Segoe UI Semibold","fontSize":34,"color":"#142B49"}}}
 write(REPORT.parent/"StaticResources"/"RegisteredResources"/theme_name,theme)
 report_path=REPORT/"report.json"
 d=json.loads(report_path.read_text(encoding="utf-8-sig"))

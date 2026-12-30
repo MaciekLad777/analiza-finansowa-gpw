@@ -18,9 +18,9 @@ Po korektach 549 pozycji z 78 par zgadzało się z oczekiwanymi wartościami, a 
 ## Odtworzenie
 
 ```powershell
-.venv\Scripts\python.exe pipeline.py export
-.venv\Scripts\python.exe verify_scale_78.py
-.venv\Scripts\python.exe audit_scale.py --output data/audyt-skali.json --changes data/audyt-zmian.json
+.venv\Scripts\python.exe src/pipeline.py export
+.venv\Scripts\python.exe src/verify_scale_78.py
+.venv\Scripts\python.exe src/audit_scale.py --output data/audyt-skali.json --changes data/audyt-zmian.json
 ```
 
 ## Dowody

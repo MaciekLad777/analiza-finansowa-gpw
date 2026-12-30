@@ -10,7 +10,7 @@
     [string]$DaxStudioCli = $env:POWERBI_DAXSTUDIO_CLI
 )
 $ErrorActionPreference = 'Stop'
-Set-Location -LiteralPath $PSScriptRoot
+Set-Location -LiteralPath (Split-Path -Parent $PSScriptRoot)
 $env:PYTHONUTF8 = '1'
 if (Test-Path -LiteralPath '.venv\Scripts\python.exe') { $Python = (Resolve-Path '.venv\Scripts\python.exe').Path }
 if ($DataOnly -and $RefreshOnly) { throw 'Choose only one mode.' }
@@ -18,13 +18,13 @@ if (-not $DataOnly -and (-not $AnalysisServicesBin -or -not (Test-Path -LiteralP
     throw 'Set -AnalysisServicesBin or POWERBI_ANALYSIS_SERVICES_BIN, or use -DataOnly.'
 }
 New-Item -ItemType Directory -Force -Path 'data' | Out-Null
-$lockPath = Join-Path $PSScriptRoot 'data\update.lock'
+$lockPath = Join-Path (Split-Path -Parent $PSScriptRoot) 'data\update.lock'
 $lock = [System.IO.File]::Open($lockPath, 'OpenOrCreate', 'ReadWrite', 'None')
 try {
     if (-not $RefreshOnly) {
-        & $Python -u pipeline.py update --workers $Workers --limit $Limit
+        & $Python -u src/pipeline.py update --workers $Workers --limit $Limit
         if ($LASTEXITCODE -ne 0) { throw 'Data update failed.' }
-        $exportArgs = @('pipeline.py', 'export')
+        $exportArgs = @('src/pipeline.py', 'export')
         if ($Scratch) { $exportArgs += '--scratch' }
         & $Python -u @exportArgs
         if ($LASTEXITCODE -ne 0) { throw 'Export or validation failed.' }

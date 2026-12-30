@@ -6,7 +6,7 @@ from pathlib import Path
 
 from compare_dax_results import rows
 
-EXPORT = Path(__file__).parent / "data/export"
+EXPORT = Path(__file__).parent.parent / "data/export"
 TABLES = {
     "Spolki": "spolki_analityczne.csv",
     "Finanse": "analiza_finansowa.csv",

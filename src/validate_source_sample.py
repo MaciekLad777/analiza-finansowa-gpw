@@ -6,7 +6,7 @@ import csv
 import json
 import math
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 
 def load_dax(path):
     return {(r["ISIN"], iso(r["period_end"])): r for r in dax_rows(path)}

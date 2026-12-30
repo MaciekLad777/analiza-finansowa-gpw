@@ -628,7 +628,7 @@ def export_analytics(db, target):
         publications.append(event)
     write_csv(target,"reakcje_na_raporty.csv",["isin","publication_date","fiscal_year","fiscal_quarter","filing_id",
               "reference_date","reference_close","close_1","date_1","close_5","date_5","close_20","date_20","valuation_close","valuation_date","valuation_price_source","annual_eps","annual_eps_filing","book_value_per_share","book_value_per_share_filing"],publications)
-    sectors=json.loads((Path(__file__).parent/"seed"/"sectors.json").read_text(encoding="utf-8"))
+    sectors=json.loads((Path(__file__).parent.parent/"seed"/"sectors.json").read_text(encoding="utf-8"))
     dim=[]
     for company in db.execute("SELECT isin,symbol,name FROM companies ORDER BY symbol"):
         sector=sectors.get(company["isin"],"Brak klasyfikacji")

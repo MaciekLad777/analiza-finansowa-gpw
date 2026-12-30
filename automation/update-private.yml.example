@@ -36,12 +36,12 @@ jobs:
           fi
       - name: Aktualizacja po ostatniej sesji i nowe raporty
         run: |
-          python pipeline.py init
-          python pipeline.py prices --workers 3
-          python pipeline.py update --workers 4 --limit 700
-          python pipeline.py repair
-          python pipeline.py export
-          python pipeline.py snapshot data/gpw-next.sqlite3.gz
+          python src/pipeline.py init
+          python src/pipeline.py prices --workers 3
+          python src/pipeline.py update --workers 4 --limit 700
+          python src/pipeline.py repair
+          python src/pipeline.py export
+          python src/pipeline.py snapshot data/gpw-next.sqlite3.gz
       - name: Zachowaj potwierdzony stan w prywatnym repozytorium
         shell: bash
         run: |

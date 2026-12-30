@@ -6,7 +6,7 @@ import math
 from datetime import datetime
 from pathlib import Path
 
-ROOT=Path(__file__).parent
+ROOT=Path(__file__).parent.parent
 EXPORT=ROOT/"data/export"
 
 def rows(path):

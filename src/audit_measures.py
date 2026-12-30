@@ -13,7 +13,7 @@ from datetime import date
 from pathlib import Path
 from statistics import median
 
-ROOT=Path(__file__).parent
+ROOT=Path(__file__).parent.parent
 EXPORT=ROOT/"data/export"
 PERSPECTIVES=("Kwartał","Narastająco","Rok","Ostatnie 12 miesięcy")
 CHECKS=(("2025-12-31","Rok"),("2026-09-30","Kwartał"),("2026-09-30","Narastająco"),("2026-09-30","Ostatnie 12 miesięcy"))

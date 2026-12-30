@@ -4,7 +4,7 @@ import json
 from uuid import uuid5,NAMESPACE_URL
 from analytics import METRICS, STOCK
 
-ROOT=Path(__file__).parent.resolve()
+ROOT=Path(__file__).parent.parent.resolve()
 PROJECT=ROOT/"Power BI"
 NAME="Analiza finansowa GPW"
 MODEL=PROJECT/(NAME+".SemanticModel")

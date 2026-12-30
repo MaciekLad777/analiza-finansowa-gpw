@@ -7,7 +7,7 @@ import math
 import re
 import sqlite3
 from pathlib import Path
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 parser = argparse.ArgumentParser(description="Kontrola skali sprawozdań finansowych")
 parser.add_argument("--output", type=Path, default=ROOT / "docs" / "audyt-skali-kandydaci.json")
 parser.add_argument("--changes", type=Path, default=ROOT / "docs" / "audyt-skali-zmiany.json")

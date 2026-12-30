@@ -35,7 +35,7 @@ def run(workers=3):
                 AND y.role=x.role AND y.metric=x.metric AND y.currency=x.currency AND y.value_base<>x.value_base)))
             ORDER BY f.publication_date DESC""")]
     print("Ponowny odczyt zakresu:",len(reports),flush=True)
-    cache=Path(__file__).resolve().parents[2]/"work"/"gpw-audit"/"details"
+    cache=Path(__file__).resolve().parents[3]/"work"/"gpw-audit"/"details"
     totals=defaultdict(int)
     with ThreadPoolExecutor(max_workers=workers) as pool,connect() as db:
         for i,result in enumerate(pool.map(partial(ingest_one,audit_cache=cache),reports),1):
