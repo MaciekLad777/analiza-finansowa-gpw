@@ -20,16 +20,16 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Daty"
+                      "Entity": "Publikacje"
                     }
                   },
-                  "Property": "Data"
+                  "Property": "publication_year"
                 }
               },
-              "queryRef": "Daty.Data",
-              "nativeQueryRef": "Data",
+              "queryRef": "Publikacje.publication_year",
+              "nativeQueryRef": "publication_year",
               "active": true,
-              "displayName": "Data"
+              "displayName": "Rok publikacji"
             }
           ]
         },
@@ -40,19 +40,61 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Notowania"
+                      "Entity": "Publikacje"
                     }
                   },
-                  "Property": "Kurs zamknięcia"
+                  "Property": "Liczba publikacji"
                 }
               },
-              "queryRef": "Notowania.Kurs zamknięcia",
-              "nativeQueryRef": "Kurs zamknięcia",
-              "displayName": "Kurs zamknięcia"
+              "queryRef": "Publikacje.Liczba publikacji",
+              "nativeQueryRef": "Liczba publikacji",
+              "displayName": "Liczba publikacji"
             }
           ]
         }
       }
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "background": [
@@ -147,7 +189,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Historyczny kurs akcji'"
+                  "Value": "'Liczba wpisów według roku publikacji'"
                 }
               }
             },
@@ -181,48 +223,6 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true,
-    "objects": {
-      "categoryAxis": [
-        {
-          "properties": {
-            "showAxisTitle": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "11D"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
-        {
-          "properties": {
-            "showAxisTitle": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "11D"
-                }
-              }
-            }
-          }
-        }
-      ]
-    }
+    "drillFilterOtherVisuals": true
   }
 }

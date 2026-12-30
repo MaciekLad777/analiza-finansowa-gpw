@@ -1,4 +1,4 @@
-"""Independent, row-level reference for the 71 Power BI measures.
+"""Independent, row-level reference for the 64 Power BI measures.
 
 Coverage is the number of issuers with the inputs required by a measure, not simply
 the number present in the fact table. Distinct scopes and currencies were resolved
@@ -108,7 +108,7 @@ def row_values(r,group):
 
 def main(export=EXPORT, docs=ROOT / "docs"):
     firms={r["isin"]:r for r in read(export/"spolki_analityczne.csv")}
-    dictionary=list(read(ROOT/"Power BI/Slownik miar.csv"))
+    dictionary=[row for row in read(ROOT/"Power BI/Slownik miar.csv") if row["Grupa"]!="Kalendarz"]
     period_counts=Counter((r["period_end"],r["perspective"]) for r in read(export/"analiza_finansowa.csv"))
     fiscal_dates=[dt for (dt,p),n in period_counts.items() if p=="Rok" and dt.endswith("-12-31") and n>=100]
     quarter_dates=[dt for (dt,p),n in period_counts.items() if p=="Kwartał" and dt[5:] in ("03-31","06-30","09-30","12-31") and n>=30]
@@ -117,7 +117,7 @@ def main(export=EXPORT, docs=ROOT / "docs"):
     qlabel=q[:4]+" Q"+str(int(q[5:7])//3)
     period_labels=(fy[:4]+" FY",qlabel,qlabel+" YTD",qlabel+" TTM")
     names=[r["Nazwa"] for r in dictionary]
-    assert len(names)==len(set(names))==71
+    assert len(names)==len(set(names))==64
     history=defaultdict(set);counts=defaultdict(set);rowcounts=defaultdict(int)
     period_values=defaultdict(dict);peer_values=defaultdict(dict)
     identities=Counter();errors=[]
@@ -153,78 +153,34 @@ def main(export=EXPORT, docs=ROOT / "docs"):
             name="Pozycja w branży – marża EBIT"
             history[name].add(i);rowcounts[name]+=1;counts[(key,name)].add(i)
             if key in checks:period_values[key][i][name]=ranks[v]
-    # The market measures use their own natural contexts, not company fiscal year/quarter.
-    market=defaultdict(set);market_recent=defaultdict(set);count_quotes=defaultdict(int)
-    from common import connect
-    with connect() as db:
-        last=date.fromisoformat(db.execute("SELECT max(date) FROM quotes WHERE close>0").fetchone()[0])
-    month_start=last.replace(day=1).isoformat()
-    recent_start=last.replace(month=1,day=1).isoformat()
-    market_month_counts=Counter()
-    year_quotes={}
-    year_events=defaultdict(list)
-    for r in read(export/"notowania.csv"):
-        if not pos(r,"close"):continue
-        i=r["isin"];market["Kurs zamknięcia"].add(i);count_quotes[i]+=1
-        if r["date"]==last.isoformat():market_recent["Kurs zamknięcia"].add(i)
-        if month_start<=r["date"]<=last.isoformat():market_month_counts[i]+=1
-        if recent_start<=r["date"]<=last.isoformat():
-            price=(r["date"],num(r,"close"))
-            first,final=year_quotes.get(i,(price,price))
-            year_quotes[i]=(min(first,price),max(final,price))
-    market["Zmiana kursu"]={i for i,n in count_quotes.items() if n>=2}
-    market_recent["Zmiana kursu"]={i for i,n in market_month_counts.items() if n>=2}
-    for r in read(export/"reakcje_na_raporty.csv"):
-        i=r["isin"];recent=r["publication_date"]>=recent_start
-        for n in (1,5,20):
-            name=f"Zmiana kursu po {n} sesjach"
-            if complete(r,f"close_{n}","reference_close") and pos(r,"reference_close"):
-                market[name].add(i);rowcounts[name]+=1
-                if recent:
-                    market_recent[name].add(i)
-                    year_events[(i,name)].append((num(r,f"close_{n}")-num(r,"reference_close"))/num(r,"reference_close"))
-        for name,m in [("P/E na publikacji rocznej","annual_eps"),("P/BV na publikacji rocznej","book_value_per_share")]:
-            if pos(r,m) and pos(r,"valuation_close"):
-                market[name].add(i);rowcounts[name]+=1
-                if recent:
-                    market_recent[name].add(i)
-                    year_events[(i,name)].append(num(r,"valuation_close")/num(r,m))
-    market_values=defaultdict(dict)
-    for i,(first,last_quote) in year_quotes.items():
-        market_values[i]["Kurs zamknięcia"]=last_quote[1]
-        market_values[i]["Zmiana kursu"]=(last_quote[1]-first[1])/first[1]
-    for (i,name),value in year_events.items():market_values[i][name]=median(value)
-    (export/"oczekiwane_wyniki_rynku.json").write_text(json.dumps(market_values,ensure_ascii=False),encoding="utf-8")
-    market_names={"Kurs zamknięcia","Zmiana kursu","Zmiana kursu po 1 sesjach","Zmiana kursu po 5 sesjach","Zmiana kursu po 20 sesjach","P/E na publikacji rocznej","P/BV na publikacji rocznej"}
-    columns=["Miara","Grupa","Spółki – historia",*period_labels,"Rynek – ostatni okres","Status"]
+    columns=["Miara","Grupa","Spółki – historia",*period_labels,"Status"]
     rows=[]
     for info in dictionary:
         name=info["Nazwa"]
-        hist=len(market[name]) if name in market_names else len(history[name])
+        hist=len(history[name])
         row={"Miara":name,"Grupa":info["Grupa"],"Spółki – historia":hist}
         for label,key in zip(columns[3:7],checks):
-            row[label]="" if name in market_names else len(counts[(key,name)])
-        row[columns[7]]=len(market_recent[name]) if name in market_names else ""
+            row[label]=len(counts[(key,name)])
         row["Status"]="Dostępna w historii" if hist else "Brak kompletu danych"
         rows.append(row)
-    dest=export/"pokrycie_71_miar.csv"
+    dest=export/"pokrycie.csv"
     with dest.open("w",encoding="utf-8-sig",newline="") as file:
         writer=csv.DictWriter(file,fieldnames=columns,delimiter=";");writer.writeheader();writer.writerows(rows)
     missing=[r["Miara"] for r in rows if not r["Spółki – historia"]]
-    report=["# Pokrycie i niezależna weryfikacja 71 miar","","Populacja: 359 spółek. Pokrycie oznacza dostępność wszystkich składników wymaganych do obliczenia wskaźnika dla spółki i okresu. Historyczna dostępność oznacza co najmniej jeden poprawny kontekst każdej spółki.","",
-            f"Miary z co najmniej jedną obserwacją historyczną: **{len(rows)-len(missing)}/71**.",
-            "","## Wszystkie miary","","| Miara | Spółki w historii | "+" | ".join(period_labels)+" | Rynek |","|---|---:|---:|---:|---:|---:|---:|"]
+    report=["# Pokrycie i niezależna weryfikacja 64 miar","","Populacja: 359 spółek. Pokrycie oznacza dostępność wszystkich składników wymaganych do obliczenia wskaźnika dla spółki i okresu. Historyczna dostępność oznacza co najmniej jeden poprawny kontekst każdej spółki.","",
+            f"Miary z co najmniej jedną obserwacją historyczną: **{len(rows)-len(missing)}/64**.",
+            "","## Wszystkie miary","","| Miara | Spółki w historii | "+" | ".join(period_labels)+" |","|---|---:|---:|---:|---:|---:|"]
     for row in rows:
-        report.append("| "+" | ".join(str(row[k]) if row[k]!="" else "—" for k in ("Miara",*columns[2:8]))+" |")
+        report.append("| "+" | ".join(str(row[k]) if row[k]!="" else "—" for k in ("Miara",*columns[2:7]))+" |")
     report.extend(["","Myślnik oznacza, że miara należy do innej perspektywy czasowej; liczba 0 oznacza brak pełnych danych.",
                    "","## Kontrole rachunkowe","","| Tożsamość | Obserwacje |","|---|---:|"])
     report.extend(f"| {k} | {v} |" for k,v in sorted(identities.items()))
     report.extend(["",f"Niezgodności: **{len(errors)}**.","","## Weryfikacja w Power BI",
-                   "","Wyniki są niezależnymi obliczeniami referencyjnymi Pythona z wyeksportowanych danych. Porównanie z wynikami DAX wymaga załadowanego i odświeżonego modelu. Pliki test_miar_finansowych.dax i test_miar_rynkowych.dax definiują testy odczytowe."])
+                   "","Wyniki są niezależnymi obliczeniami referencyjnymi Pythona z wyeksportowanych danych. Porównanie z wynikami DAX wymaga załadowanego i odświeżonego modelu. Plik test_miar_finansowych.dax definiuje testy odczytowe."])
     (docs/"raport-pokrycia-miar.md").write_text("\n".join(report)+"\n",encoding="utf-8")
     def daxdate(dt):
         return "DATE("+",".join(str(int(x)) for x in dt.split("-"))+")"
-    financial_names=[n for n in names if n not in market_names]
+    financial_names=names
     pairs=",\n        ".join(f'"{("_liczba_danych" if n=="Spółki z danymi" else n)}", [{n}]' for n in financial_names)
     query=(
         "// Wyniki dla faktycznych kontekstów finansowych.\nEVALUATE\nFILTER(\nSUMMARIZECOLUMNS(\n"
@@ -235,13 +191,6 @@ def main(export=EXPORT, docs=ROOT / "docs"):
         +pairs+"\n), [_liczba_danych] > 0)\nORDER BY 'Finanse'[period_end], 'Finanse'[perspective], 'Spółki'[ISIN]\n"
     )
     (docs/"test_miar_finansowych.dax").write_text(query,encoding="utf-8")
-    pairs=",\n    ".join(f'"{n}", [{n}]' for n in names if n in market_names)
-    query=("// Kontekst sesji i publikacji od początku roku do ostatniego dnia notowań.\nEVALUATE\nSUMMARIZECOLUMNS(\n"
-           "    'Spółki'[ISIN],\n"
-           f"    FILTER(ALL('Daty'[Data]), 'Daty'[Data] >= {daxdate(recent_start)} && 'Daty'[Data] <= {daxdate(last.isoformat())}),\n"
-           +pairs+"\n)\nORDER BY 'Spółki'[ISIN]\n")
-    (docs/"test_miar_rynkowych.dax").write_text(query,encoding="utf-8")
-
     # Exact independent expected results for every company/period selected for live DAX checks.
     expected=[{"period_end":key[0],"perspective":key[1],"isin":isin,"values":values} for key,companies in period_values.items() for isin,values in companies.items()]
     (export/"oczekiwane_wyniki_miar.json").write_text(json.dumps(expected,ensure_ascii=False),encoding="utf-8")

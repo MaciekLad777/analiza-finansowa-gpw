@@ -10,10 +10,9 @@ EXPORT = Path(__file__).parent.parent / "data/export"
 TABLES = {
     "Spolki": "spolki_analityczne.csv",
     "Finanse": "analiza_finansowa.csv",
-    "Notowania": "notowania.csv",
-    "Publikacje": "reakcje_na_raporty.csv",
+    "Publikacje": "publikacje.csv",
     "Pochodzenie": "pochodzenie_danych.csv",
-    "Pokrycie": "pokrycie_71_miar.csv",
+    "Pokrycie": "pokrycie.csv",
 }
 
 
@@ -31,7 +30,7 @@ def main(path):
         count, headers = csv_count(EXPORT / name)
         expected[key] = count
         if key == "Pokrycie":
-            # Power Query unpivots the six coverage contexts per measure.
+            # Power Query unpivots the five coverage contexts per measure.
             expected["KontekstyPokrycia"] = count * len(set(headers) - {"Miara", "Grupa", "Status"})
     actual_counts = {key: int(actual[key]) for key in expected}
     mismatches = [key for key, count in expected.items() if actual_counts[key] != count]

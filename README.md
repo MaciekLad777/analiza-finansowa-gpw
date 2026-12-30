@@ -1,10 +1,12 @@
 # Analiza finansowa spółek GPW
 
+[**Otwórz interaktywny raport w Power BI — bez logowania**](https://app.powerbi.com/view?r=eyJrIjoiN2JjYzQzNTktMWQ3NC00ZmNlLTg1NDAtNjM3ZjI0ZDJlMTU2IiwidCI6IjU1MjViMTZiLTI0NTUtNDVhMy04YzhiLTVmYTE4NDcwMGJjYiJ9)
+
 **Jak zmieniła się rentowność spółek i czy ich zyski przekładają się na gotówkę?** Zbudowałem raport Power BI, który pozwala przejść od wyników rynku do sprawozdania pojedynczej spółki i porównać ją z branżą.
 
 [**Zrzuty raportu**](docs/podglad/README.md) · [Metodyka](docs/metodyka.md) · [Kod transformacji](src/analytics.py) · [Miary DAX](Power%20BI/Analiza%20finansowa%20GPW.SemanticModel/definition/tables/Finanse.tmdl) · [Wyniki testów](docs/koncowa-walidacja/README.md)
 
-**359 spółek · 71 miar DAX · 9 stron raportu**
+**359 spółek · 64 miary finansowe · 5 miar kalendarza · 9 stron raportu**
 
 Python, SQL, SQLite, Power Query i Power BI
 
@@ -16,7 +18,7 @@ W 2025 r. mediana marży operacyjnej wyniosła **4,7%** dla 257 spółek. Dodatn
 
 **Przykład kontroli danych.** W raporcie Selvity za I półrocze 2020 r. trzy różne pozycje trafiły do jednej kategorii przychodów. Po rozdzieleniu sprzedaży, pozostałych przychodów operacyjnych i ich sumy model pokazuje **65,149 mln zł przychodów ze sprzedaży**. [Weryfikacja na dwóch formularzach](docs/koncowa-walidacja/selvita-przychody.json)
 
-Migawka z 23 grudnia 2026 r. obejmuje 54 769 kontekstów finansowych i 1 614 146 notowań dziennych. Porównałem wyniki DAX z obliczeniami w Pythonie w **73 105 przypadkach bez rozbieżności**.
+Migawka obejmuje 54 769 kontekstów finansowych. Wyniki kalendarza sprawdziłem w DAX i Pythonie dla wszystkich 359 spółek. Po korekcie obsługi zerowego udziału wszystkie 1 436 porównań były zgodne.
 
 ## Podgląd raportu
 
@@ -25,7 +27,13 @@ Migawka z 23 grudnia 2026 r. obejmuje 54 769 kontekstów finansowych i 1 614 146
 | [![Profil emitenta](docs/podglad/02-profil-emitenta.png)](docs/podglad/02-profil-emitenta.png) | [![Benchmark](docs/podglad/07-benchmark.png)](docs/podglad/07-benchmark.png) |
 | Macierz sprawozdań, analiza pozioma i pionowa | Ranking, mediany branżowe i pozycja spółki |
 
-[**Zobacz osiem podglądów raportu →**](docs/podglad/README.md) · [Projekt PBIP](Power%20BI/Analiza%20finansowa%20GPW.pbip) · [Słownik 71 miar](Power%20BI/Slownik%20miar.csv)
+[**Zobacz dziewięć podglądów raportu →**](docs/podglad/README.md) · [Projekt PBIP](Power%20BI/Analiza%20finansowa%20GPW.pbip) · [Słownik miar](Power%20BI/Slownik%20miar.csv)
+
+## Kalendarz publikacji
+
+Kalendarz obejmuje **43 245 wpisów o raportach okresowych 359 spółek** z GPW i KNF. Ten sam raport może wystąpić w obu źródłach. Filtry obejmują emitenta, branżę i datę publikacji. Wykresy pokazują liczbę wpisów według roku i medianę czasu publikacji według branży.
+
+Dla 40 358 wpisów z poprawną datą końca okresu mediana wyniosła **58 dni**, a **59,7%** publikacji nastąpiło w ciągu 60 dni. Liczymy dni kalendarzowe od końca okresu do publikacji. Brak daty końca okresu lub ujemny odstęp wyklucza wpis z obliczeń czasu. Próg 60 dni służy do porównań.
 
 ## Od danych źródłowych do raportu
 
@@ -41,7 +49,7 @@ flowchart LR
     H --> I[Power BI / DAX]
 ```
 
-Źródła obejmują [komunikaty ESPI GPW](https://www.gpw.pl/komunikaty), [archiwum notowań GPW](https://www.gpw.pl/archiwum-notowan) i [oficjalny mechanizm KNF OAM](https://moam.knf.gov.pl/moam.nsf). Pakiety są odczytywane w pamięci, a wartości i metadane źródłowe trafiają do SQLite.
+Źródła obejmują [komunikaty ESPI GPW](https://www.gpw.pl/komunikaty) i [oficjalny mechanizm KNF OAM](https://moam.knf.gov.pl/moam.nsf). Pakiety są odczytywane w pamięci, a wartości i metadane źródłowe trafiają do SQLite.
 
 ### Najważniejsze rozwiązania
 
@@ -77,7 +85,7 @@ Wymagania: Python 3.11, Windows i Power BI Desktop. Repozytorium zawiera kod, me
 .\scripts\configure-powerbi.ps1
 ```
 
-Następnie otwórz plik PBIP w Power BI Desktop, odśwież dane i zapisz projekt. Uzupełnienie pełnego archiwum może trwać wiele godzin. Kolejne przyrostowe aktualizacje są dostępne przez `run-update.ps1 -DataOnly` albo automatycznie z otwartym Power BI Desktop po skonfigurowaniu narzędzi opisanych w instrukcji.
+Następnie otwórz plik PBIP w Power BI Desktop, odśwież dane i zapisz projekt. Uzupełnienie pełnego archiwum może trwać wiele godzin. Kolejne przyrostowe aktualizacje są dostępne przez `scripts/run-update.ps1 -DataOnly` albo automatycznie z otwartym Power BI Desktop po skonfigurowaniu narzędzi opisanych w instrukcji.
 
 [Instrukcja odtworzenia i aktualizacji →](docs/aktualizacja-walidacja.md)
 
@@ -85,8 +93,8 @@ Następnie otwórz plik PBIP w Power BI Desktop, odśwież dane i zapisz projekt
 
 | Element | Zastosowanie |
 |---|---|
-| [src](src) · `pipeline.py`, `common.py`, `discovery.py`, `prices.py`, `financial.py` | Integracja, ekstrakcja i zapis danych |
-| `analytics.py`, `views.sql` | Transformacje, rekonstrukcja i warstwa analityczna |
+| [src](src) · `pipeline.py`, `common.py`, `discovery.py`, `financial.py` | Integracja, ekstrakcja i zapis danych |
+| `analytics.py`, `publications.py`, `views.sql` | Transformacje, rekonstrukcja i warstwa analityczna |
 | [src](src) · `audit_*.py`, `validate_*.py` oraz [tests](tests) | Audyty, niezależne referencje oraz testy regresji |
 | `seed/` | Katalogi startowe, klasyfikacja branżowa i reguły potwierdzone źródłowo |
 | `Power BI/` | PBIP, PBIR, TMDL, motyw i słownik miar |
@@ -98,3 +106,5 @@ Następnie otwórz plik PBIP w Power BI Desktop, odśwież dane i zapisz projekt
 Badanie obejmuje stałą kohortę 359 emitentów z głównego rynku GPW, ustaloną 18 grudnia 2026 r. Historyczne porównania zawierają błąd przeżywalności. Dostępność wskaźników zależy od kompletności sprawozdań i zakresu działalności spółki. Brakujące wartości pozostają jawne. Pięć historycznych pakietów KNF jest niedostępnych, a dostępne dokumenty alternatywne zachowują własne identyfikatory źródłowe.
 
 Repozytorium zawiera metadane, wybrane dowody audytowe i podglądy warstwy analitycznej. Szczegóły pozyskiwania i korzystania z danych znajdują się w [informacji o danych i źródłach](docs/dane-i-zrodla.md).
+
+Źródłem definicji publicznego raportu jest projekt PBIP w katalogu `Power BI/`. Skrypty `build_model.py` i `build_report.py` dotyczą wcześniejszego modelu lokalnego.

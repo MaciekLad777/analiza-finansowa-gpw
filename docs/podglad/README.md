@@ -1,5 +1,7 @@
 # Podgląd raportu
 
+[**Otwórz interaktywny raport w Power BI — bez logowania**](https://app.powerbi.com/view?r=eyJrIjoiN2JjYzQzNTktMWQ3NC00ZmNlLTg1NDAtNjM3ZjI0ZDJlMTU2IiwidCI6IjU1MjViMTZiLTI0NTUtNDVhMy04YzhiLTVmYTE4NDcwMGJjYiJ9)
+
 Zrzuty z wersji zweryfikowanej i zapisanej w Power BI Desktop 30 grudnia 2026 r. W raporcie dostępnym lokalnie każda strona pozwala zmieniać kontekst filtrów i analizować dane interaktywnie.
 
 ## Przegląd zarządczy
@@ -29,6 +31,10 @@ Zrzuty z wersji zweryfikowanej i zapisanej w Power BI Desktop 30 grudnia 2026 r.
 ## Benchmark branżowy
 
 ![Benchmark branżowy](07-benchmark.png)
+
+## Kalendarz publikacji
+
+![Kalendarz publikacji](08-kalendarz-publikacji.png)
 
 ## Metodologia i jakość danych
 

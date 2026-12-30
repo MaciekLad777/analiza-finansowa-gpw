@@ -20,16 +20,16 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Daty"
+                      "Entity": "Publikacje"
                     }
                   },
-                  "Property": "Data"
+                  "Property": "publication_date"
                 }
               },
-              "queryRef": "Daty.Data",
-              "nativeQueryRef": "Data",
+              "queryRef": "Publikacje.publication_date",
+              "nativeQueryRef": "publication_date",
               "active": true,
-              "displayName": "Data"
+              "displayName": "Data publikacji"
             }
           ]
         }
@@ -75,7 +75,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Zakres sesji i publikacji'"
+                  "Value": "'Data publikacji'"
                 }
               }
             },

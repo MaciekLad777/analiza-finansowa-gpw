@@ -1,4 +1,4 @@
-﻿param(
+param(
     [Parameter(Mandatory)][string]$Python,
     [Parameter(Mandatory)][string]$AnalysisServicesBin,
     [switch]$ValidateOnly,
@@ -44,7 +44,7 @@ try {
 }
 $evidence = if ([System.IO.Path]::IsPathRooted($EvidencePath)) { $EvidencePath } else { Join-Path (Split-Path -Parent $PSScriptRoot) $EvidencePath }
 New-Item -ItemType Directory -Force -Path $evidence | Out-Null
-$counts = 'EVALUATE ROW("Spolki", COUNTROWS(''Spółki''), "Finanse", COUNTROWS(''Finanse''), "Notowania", COUNTROWS(''Notowania''), "Publikacje", COUNTROWS(''Publikacje''), "Pochodzenie", COUNTROWS(''Pochodzenie''), "Pokrycie", DISTINCTCOUNT(''Pokrycie miar''[Miara]), "KontekstyPokrycia", COUNTROWS(''Pokrycie miar''))'
+$counts = 'EVALUATE ROW("Spolki", COUNTROWS(''Spółki''), "Finanse", COUNTROWS(''Finanse''), "Publikacje", COUNTROWS(''Publikacje''), "Pochodzenie", COUNTROWS(''Pochodzenie''), "Pokrycie", DISTINCTCOUNT(''Pokrycie miar''[Miara]), "KontekstyPokrycia", COUNTROWS(''Pokrycie miar''))'
 Set-Content -LiteralPath (Join-Path $evidence 'liczniki.dax') -Value $counts -Encoding utf8
 & $dscmd csv (Join-Path $evidence 'liczniki.csv') -s $endpoint -d $databaseId -f (Join-Path $evidence 'liczniki.dax')
 if ($LASTEXITCODE -ne 0) { throw 'Model row count query failed.' }
@@ -52,9 +52,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Model row count query failed.' }
 if ($LASTEXITCODE -ne 0) { throw 'Imported row counts differ from the export.' }
 & $dscmd csv (Join-Path $evidence 'wyniki-dax-finanse.csv') -s $endpoint -d $databaseId -f 'docs/test_miar_finansowych.dax'
 if ($LASTEXITCODE -ne 0) { throw 'Financial DAX query failed.' }
-& $dscmd csv (Join-Path $evidence 'wyniki-dax-rynek.csv') -s $endpoint -d $databaseId -f 'docs/test_miar_rynkowych.dax'
-if ($LASTEXITCODE -ne 0) { throw 'Market DAX query failed.' }
-& $Python src/compare_dax_results.py --financial (Join-Path $evidence 'wyniki-dax-finanse.csv') --market (Join-Path $evidence 'wyniki-dax-rynek.csv')
+& $Python src/compare_dax_results.py --financial (Join-Path $evidence 'wyniki-dax-finanse.csv')
 if ($LASTEXITCODE -ne 0) { throw 'DAX reconciliation failed.' }
 & $dscmd csv (Join-Path $evidence 'wyniki-dax-zrodla.csv') -s $endpoint -d $databaseId -f 'docs/test-zrodlowy.dax'
 if ($LASTEXITCODE -ne 0) { throw 'Source sample DAX query failed.' }

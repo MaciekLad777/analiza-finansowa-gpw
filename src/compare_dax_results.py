@@ -31,17 +31,13 @@ def value(v):
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--financial",required=True)
-    parser.add_argument("--market",required=True)
     a=parser.parse_args()
     financial=json.loads((EXPORT/"oczekiwane_wyniki_miar.json").read_text(encoding="utf-8"))
     expected={(r["isin"],r["period_end"],r["perspective"]):r["values"] for r in financial}
-    market=json.loads((EXPORT/"oczekiwane_wyniki_rynku.json").read_text(encoding="utf-8"))
     with (ROOT/"Power BI/Slownik miar.csv").open(encoding="utf-8-sig",newline="") as file:
         dictionary=list(csv.DictReader(file,delimiter=";"))
-    market_groups={"Notowania","Reakcja na wyniki","Wycena"}
-    financial_names=[r["Nazwa"] for r in dictionary if r["Grupa"] not in market_groups]
-    market_names=[r["Nazwa"] for r in dictionary if r["Grupa"] in market_groups]
-    checks=0; mismatches=[];missing_keys=set(expected);market_missing=set(market)
+    financial_names=[r["Nazwa"] for r in dictionary if r["Grupa"]!="Kalendarz"]
+    checks=0; mismatches=[];missing_keys=set(expected)
     def compare(key,expected_values,actual,names):
         nonlocal checks
         for name in names:
@@ -58,14 +54,9 @@ def main():
         key=(r["ISIN"],iso(r["period_end"]),r["perspective"])
         if key in expected:
             missing_keys.discard(key);compare(key,expected[key],r,financial_names)
-    for r in rows(a.market):
-        i=r["ISIN"]
-        if i in market:
-            market_missing.discard(i);compare(i,market[i],r,market_names)
-    result={"checks":checks,"mismatches":mismatches,"missing_financial_keys":[list(x) for x in sorted(missing_keys)],
-            "missing_market_keys":sorted(market_missing)}
+    result={"checks":checks,"mismatches":mismatches,"missing_financial_keys":[list(x) for x in sorted(missing_keys)]}
     (EXPORT/"porownanie_dax_z_python.json").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding="utf-8")
-    print("Porównane wyniki:",checks,"Rozbieżności:",len(mismatches),"Brakujące rekordy:",len(missing_keys)+len(market_missing))
-    if mismatches or missing_keys or market_missing:raise SystemExit(1)
+    print("Porównane wyniki:",checks,"Rozbieżności:",len(mismatches),"Brakujące rekordy:",len(missing_keys))
+    if mismatches or missing_keys:raise SystemExit(1)
 
 if __name__=="__main__":main()

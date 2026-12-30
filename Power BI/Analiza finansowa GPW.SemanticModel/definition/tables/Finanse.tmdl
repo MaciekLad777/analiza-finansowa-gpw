@@ -758,11 +758,6 @@ table Finanse
 		displayFolder: Raport interaktywny
 		lineageTag: 91bd9351-839f-456b-a40a-1784a03ea1f8
 
-	measure 'Reakcja według horyzontu' = SWITCH(SELECTEDVALUE('Horyzont sesji'[Horyzont]),"01 sesja",[Zmiana kursu po 1 sesjach],"05 sesji",[Zmiana kursu po 5 sesjach],"20 sesji",[Zmiana kursu po 20 sesjach])
-		formatString: 0.0%
-		displayFolder: Raport interaktywny
-		lineageTag: f1ce6011-d196-4cc3-9f6b-a05063c8728e
-
 	measure 'Kontrola w okresie' = IF(SELECTEDVALUE('Kontrola danych'[Data])=[Wybrany okres],1)
 		formatString: 0
 		displayFolder: Raport interaktywny

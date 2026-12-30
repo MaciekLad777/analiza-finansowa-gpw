@@ -1,4 +1,4 @@
-﻿param([string]$Python = 'python', [string]$AuditCache = '', [int]$GpwWorkers = 6, [int]$OamWorkers = 2)
+param([string]$Python = 'python', [string]$AuditCache = '', [int]$GpwWorkers = 6, [int]$OamWorkers = 2)
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath (Split-Path -Parent $PSScriptRoot)
 if (Test-Path -LiteralPath '.venv\Scripts\python.exe') { $Python = (Resolve-Path '.venv\Scripts\python.exe').Path }
@@ -25,14 +25,11 @@ function Wait-Stage($Process,[string]$Name) {
 try {
     & $Python src/pipeline.py init
     & $Python src/pipeline.py repair
-    $quote = Start-Stage 'notowania' @('prices','--workers','3')
     $gpwArgs = @('backfill','--source','GPW','--workers',"$GpwWorkers")
     if ($AuditCache) { $gpwArgs += @('--audit-cache',('"'+$AuditCache+'"')) }
     $gpw = Start-Stage 'espi-history' $gpwArgs
     $oam = Start-Stage 'oam-seed' @('backfill','--source','OAM','--workers',"$OamWorkers",'--deep-pdf')
     $catalog = Start-Stage 'oam-global' @('discover-oam','--history','--since','2007-01-01','--types','SRR','RR','QSr','PSr','Q','P')
-    Wait-Stage $quote 'notowania'
-    & $Python src/pipeline.py prices-update --days 10
     Wait-Stage $catalog 'oam-global'
     # Issuer-specific discovery recovers older reports beyond the global search limit.
     $issuers=Start-Stage 'oam-issuers' @('discover-issuers','--types','QSr','PSr','Q','P','SRR','RR')
@@ -46,7 +43,6 @@ try {
     & $Python src/pipeline.py backfill --source OAM --workers $OamWorkers --deep-pdf
     & $Python src/pipeline.py pdf-details --workers $OamWorkers
     & $Python src/pipeline.py repair
-    & $Python src/valuation_prices.py --workers 4
     & $Python src/pipeline.py export
     & $Python src/pipeline.py status | Out-File -LiteralPath 'logs\final-status.txt' -Encoding utf8
 } finally {

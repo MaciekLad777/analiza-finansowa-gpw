@@ -103,12 +103,12 @@
                       "Entity": "Publikacje"
                     }
                   },
-                  "Property": "P/BV na publikacji rocznej"
+                  "Property": "W ciągu 60 dni"
                 }
               },
-              "queryRef": "Publikacje.P/BV na publikacji rocznej",
-              "nativeQueryRef": "P/BV na publikacji rocznej",
-              "displayName": "P/BV na publikacji rocznej"
+              "queryRef": "Publikacje.W ciągu 60 dni",
+              "nativeQueryRef": "W ciągu 60 dni",
+              "displayName": "W ciągu 60 dni"
             }
           ]
         }

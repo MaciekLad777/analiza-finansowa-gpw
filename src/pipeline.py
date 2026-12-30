@@ -54,11 +54,10 @@ def materialize_export_views(db):
 def export_tables(db, target):
     queries={
       "spolki.csv":"SELECT * FROM companies ORDER BY symbol",
-      "notowania.csv":"SELECT * FROM quotes ORDER BY isin,date",
       "raporty.csv":"SELECT id,isin,source,publication_date,report_type,title,url,status,fiscal_year,fiscal_quarter,period_start,period_end,scope,currency,unit_multiplier,fact_count,xbrl_count FROM filings ORDER BY publication_date,isin,id",
       "metryki_okresowe.csv":"SELECT * FROM v_period_metrics ORDER BY isin,fiscal_year,fiscal_quarter,metric",
       "metryki_kwartalne.csv":"SELECT * FROM v_quarter_metrics ORDER BY isin,fiscal_year,fiscal_quarter,metric",
-      "pokrycie.csv":"SELECT * FROM v_company_coverage ORDER BY symbol",
+      "pokrycie_spolek.csv":"SELECT * FROM v_company_coverage ORDER BY symbol",
       "kontrola_bilansu.csv":"SELECT * FROM v_balance_checks ORDER BY isin,fiscal_year,fiscal_quarter",
       "rozbieznosci_zrodel.csv":"SELECT * FROM v_source_conflicts ORDER BY isin,fiscal_year,fiscal_quarter",
     }
@@ -133,16 +132,10 @@ def snapshot(path):
 def update(workers=4,limit=500):
     """Daily incremental job. Backfill continues with a bounded batch if history is incomplete."""
     init_filing_catalog()
-    with connect() as db:
-        last_quote=db.execute("SELECT max(date) FROM quotes").fetchone()[0]
-    days=max(10,(date.today()-date.fromisoformat(last_quote)).days+3) if last_quote else 10
-    refresh_daily(days,strict=True)
     refresh_gpw();discover_oam(terms=("SRR","RR","QSr","PSr"),history=False,strict=True)
     # New reports have priority because the queue is ordered newest first.
     financial_backfill("GPW",workers=workers,limit=limit)
     financial_backfill("OAM",workers=min(workers,2),limit=max(20,limit//5),deep_pdf=True)
-    from valuation_prices import backfill as valuation_backfill
-    valuation_backfill(workers=min(workers,4))
     views();status()
 
 

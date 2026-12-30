@@ -1,5 +1,7 @@
 # Końcowa kontrola jakości danych i raportu
 
+> Audyt historyczny wcześniejszej wersji. Zakres aktualnego raportu przedstawia [opis modelu](../raport-power-bi.md).
+
 **Data kontroli:** 23 grudnia 2026 r.
 
 ## 1. Audyt ośmiu historycznych błędów KNF OAM

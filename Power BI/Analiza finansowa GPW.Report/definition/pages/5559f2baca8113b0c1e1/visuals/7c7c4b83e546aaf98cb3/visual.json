@@ -99,7 +99,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "GPW  •  Źródła: raporty okresowe emitentów i notowania  |  Zmiana ceny bez reinwestycji dywidend  |  P/E i P/BV z publikacji rocznych",
+                    "value": "GPW  •  Czas publikacji w dniach kalendarzowych od końca okresu  |  Mediana i odsetek do 60 dni obejmują tylko wpisy z prawidłową datą końca okresu",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14px",

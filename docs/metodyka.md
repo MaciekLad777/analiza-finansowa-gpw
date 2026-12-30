@@ -42,7 +42,7 @@ Ilustracja metody, wartości umowne: YTD 3M = 100 mln PLN, YTD 6M = 235 mln PLN,
 - Dług finansowy obejmuje rozpoznane pożyczki i kredyty w obu terminach zapadalności. Pełne zadłużenie wraz z leasingiem wymaga spójnych zasad przypisania zobowiązań leasingowych. Szeroka etykieta „dług netto” nie może zastępować długu brutto.
 - FCF wymaga udokumentowanej gotówkowej pozycji nakładów inwestycyjnych. CFI jest osobną wielkością. EBITDA jest dostępna, gdy raport zawiera jednoznaczną pozycję; różne definicje EBITDA emitentów pozostają źródłem nieporównywalności.
 - Dla spółek finansowych stosowana jest oddzielna grupa działalności, a wybrane miary przedsiębiorstw niefinansowych ukrywają jej rekordy. Szczegółowe wskaźniki regulacyjne banków i ubezpieczycieli wymagają dalszej mapy danych.
-- Reakcja kursu jest zmianą ceny zamknięcia od ostatniej sesji przed datą publikacji do n-tej sesji po dacie publikacji. Godzina publikacji nie jest ustalona. Wynik nie stanowi stopy zwrotu skorygowanej o wszystkie działania korporacyjne.
+
 
 ## Struktura danych i ścieżka audytu
 
@@ -50,7 +50,7 @@ Ilustracja metody, wartości umowne: YTD 3M = 100 mln PLN, YTD 6M = 235 mln PLN,
 
 ## Źródła i literatura
 
-- [GPW — lista spółek i notowania](https://www.gpw.pl/spolki)
+- [GPW — lista spółek](https://www.gpw.pl/spolki)
 - [GPW — ESPI](https://www.gpw.pl/komunikaty)
 - [KNF — oficjalny mechanizm przechowywania informacji OAM](https://moam.knf.gov.pl/moam.nsf)
 - [IFRS — MSR 34 Śródroczna sprawozdawczość finansowa](https://www.ifrs.org/issued-standards/list-of-standards/ias-34-interim-financial-reporting/)
@@ -61,7 +61,7 @@ Rozpoznanie brakującego numeru kwartału wymaga jawnego nagłówka narastające
 
 Ścisłe etykiety kosztów sprzedaży, amortyzacji, sald handlowych i zobowiązań finansowych można przypisać do kodów analitycznych bez rozszerzania ich znaczenia. EBITDA może być odtworzona z EBIT i amortyzacji, jeśli obie wartości pochodzą z tego samego raportu, okresu, zakresu i waluty. Jeśli występuje raportowana EBITDA, ma pierwszeństwo. W rachunku przepływów pieniężnych PDF dopuszczamy odczyt łącznych wydatków na nabycie aktywów trwałych i wartości niematerialnych po potwierdzeniu dwóch podsumowań CFO/CFI/CFF oraz zgodności zakresów dat.
 
-Zdarzenia giełdowe i wycena w modelu są liczone osobno od sprawozdań: P/E i P/BV przy pierwszej sesji po publikacji rocznej wymagają jawnej waluty PLN ceny oraz odpowiedniej raportowanej wartości na akcję. Niekompletna historia waluty ceny w źródle ARCH ogranicza historyczne pokrycie tych miar.
+
 
 Ślad `slad_obliczen.csv` zachowuje również składniki pośrednie potrzebne do odtworzenia TTM i wartości kwartalnych. `validate_analytics.py` sprawdza unikalność kluczy, klucze obce oraz równania kwartalne. Aktualny, automatycznie generowany raport jakości znajduje się w [raport-jakosci.md](raport-jakosci.md).
 ## Kontrola bilansu przed wskaźnikami
@@ -69,3 +69,9 @@ Zdarzenia giełdowe i wycena w modelu są liczone osobno od sprawozdań: P/E i P
 Bilans podlega ponownej walidacji na ujednoliconych wartościach wybranego źródła, zawsze dla jednej spółki, zakresu konsolidacji, waluty i daty. Wyznaczamy residual aktywa − kapitał własny − zobowiązania oraz, jeśli dostępne, rozbieżność zobowiązań ogółem z sumą zobowiązań krótko- i długoterminowych. Tolerancja odpowiada większej z wartości 1 000 jednostek waluty bazowej oraz 0,1% aktywów. Jeżeli któraś z możliwych kontroli nie przejdzie, stany bilansowe tego rekordu pozostają w źródłowej bazie i w pliku `bilans_kontrola_analityczna.csv`, a warstwa wskaźnikowa pomija ten zestaw stanów. Nie rozstrzygamy arbitralnie, która z rozbieżnych pozycji jest prawidłowa. Wiersze bez kompletu danych do równania bilansowego mają status `insufficient`. Jest to odrębne od zweryfikowanej zgodności.
 
 W modelu semantycznym liczniki zdarzeń mają wartość 0 dla niepustej próby bez zdarzenia. W DAX COUNTROWS dla pustej tabeli zwraca BLANK, dlatego wykorzystujemy COALESCE w liczniku i zachowujemy BLANK przy braku mianownika. Zasada zgodna z [dokumentacją COUNTROWS](https://learn.microsoft.com/dax/countrows-function-dax).
+
+## Kalendarz publikacji
+
+Kalendarz obejmuje **43 245 wpisów o raportach okresowych 359 spółek** z GPW i KNF. Ten sam raport może wystąpić w obu źródłach. Filtry obejmują emitenta, branżę i datę publikacji. Wykresy pokazują liczbę wpisów według roku i medianę czasu publikacji według branży.
+
+Dla 40 358 wpisów z poprawną datą końca okresu mediana wyniosła **58 dni**, a **59,7%** publikacji nastąpiło w ciągu 60 dni. Liczymy dni kalendarzowe od końca okresu do publikacji. Brak daty końca okresu lub ujemny odstęp wyklucza wpis z obliczeń czasu. Próg 60 dni służy do porównań.

@@ -46,7 +46,7 @@ def main(export=EXPORT, docs=ROOT / "docs"):
                                      "period_id":r["period_id"]})
     checks={"liczba_okresów":len(records),"spółki":len(set(r["isin"] for r in records)),"unikalne_id":len(period_ids),
             "unikalny_kontekst":len(unique),"wiersze_pochodzenia":len(trace),"kontrole_równości_kwartałów":checked,
-            "rozbieżności_kwartałów":len(mismatches),"publikacje_z_kursem":len(read("reakcje_na_raporty.csv", export))}
+            "rozbieżności_kwartałów":len(mismatches),"publikacje":len(read("publikacje.csv", export))}
     coverage=[]
     for end, perspective in [("2025-12-31","Rok"),("2026-09-30","Kwartał"),("2026-09-30","Narastająco"),("2026-09-30","Ostatnie 12 miesięcy")]:
         relevant=[r for r in records if r["period_end"]==end and r["perspective"]==perspective]
@@ -62,7 +62,7 @@ def main(export=EXPORT, docs=ROOT / "docs"):
         "## Kontrole techniczne","","| Kontrola | Wynik |","|---|---:|"]
     labels={"liczba_okresów":"Rekordy okresów","spółki":"Spółki z danymi analitycznymi","unikalne_id":"Unikalne klucze okresu",
             "unikalny_kontekst":"Unikalne konteksty spółka, okres, perspektywa","wiersze_pochodzenia":"Wiersze śladu pochodzenia",
-            "kontrole_równości_kwartałów":"Zgodne tożsamości YTD","rozbieżności_kwartałów":"Niezgodne tożsamości YTD","publikacje_z_kursem":"Publikacje z kursem referencyjnym"}
+            "kontrole_równości_kwartałów":"Zgodne tożsamości YTD","rozbieżności_kwartałów":"Niezgodne tożsamości YTD","publikacje":"Wpisy w kalendarzu"}
     lines.extend(f"| {labels[k]} | {v:,} |".replace(","," ") for k,v in checks.items())
     lines.extend(["","## Pokrycie wybranych okresów","","| Okres | Perspektywa | Spółki | Przychody | EBIT | Zysk netto | CFO | EBITDA | CAPEX |",
                   "|---|---|---:|---:|---:|---:|---:|---:|---:|"])

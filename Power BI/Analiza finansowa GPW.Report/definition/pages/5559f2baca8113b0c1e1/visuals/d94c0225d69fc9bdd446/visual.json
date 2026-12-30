@@ -99,7 +99,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Perspektywa rynkowa",
+                    "value": "Kalendarz publikacji",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "30px",
@@ -112,7 +112,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Ocena wyceny i reakcji rynku na publikacje wyników.",
+                    "value": "Wpisy GPW i KNF o raportach okresowych. Ten sam raport może wystąpić w obu źródłach.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "17px",

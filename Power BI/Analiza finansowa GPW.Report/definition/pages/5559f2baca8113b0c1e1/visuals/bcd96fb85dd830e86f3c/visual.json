@@ -100,15 +100,15 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Notowania"
+                      "Entity": "Publikacje"
                     }
                   },
-                  "Property": "Zmiana kursu"
+                  "Property": "Spółki raportujące"
                 }
               },
-              "queryRef": "Notowania.Zmiana kursu",
-              "nativeQueryRef": "Zmiana kursu",
-              "displayName": "Zmiana kursu"
+              "queryRef": "Publikacje.Spółki raportujące",
+              "nativeQueryRef": "Spółki raportujące",
+              "displayName": "Spółki raportujące"
             }
           ]
         }

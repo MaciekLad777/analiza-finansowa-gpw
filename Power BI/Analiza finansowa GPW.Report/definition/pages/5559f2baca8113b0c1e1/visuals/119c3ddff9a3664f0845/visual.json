@@ -104,7 +104,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Rejestr publikacji i wycen – od najnowszych'"
+                  "Value": "'Rejestr publikacji – od najnowszych'"
                 }
               }
             },
@@ -162,15 +162,15 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Publikacje"
+                      "Entity": "Spółki"
                     }
                   },
-                  "Property": "fiscal_year"
+                  "Property": "Nazwa"
                 }
               },
-              "queryRef": "Publikacje.fiscal_year",
-              "nativeQueryRef": "fiscal_year",
-              "displayName": "Rok obrotowy"
+              "queryRef": "Spółki.Nazwa",
+              "nativeQueryRef": "Nazwa",
+              "displayName": "Emitent"
             },
             {
               "field": {
@@ -180,87 +180,57 @@
                       "Entity": "Publikacje"
                     }
                   },
-                  "Property": "fiscal_quarter"
+                  "Property": "report_type"
                 }
               },
-              "queryRef": "Publikacje.fiscal_quarter",
-              "nativeQueryRef": "fiscal_quarter",
-              "displayName": "Kwartał"
+              "queryRef": "Publikacje.report_type",
+              "nativeQueryRef": "report_type",
+              "displayName": "Typ raportu"
             },
             {
               "field": {
-                "Measure": {
+                "Column": {
                   "Expression": {
                     "SourceRef": {
                       "Entity": "Publikacje"
                     }
                   },
-                  "Property": "Zmiana kursu po 1 sesjach"
+                  "Property": "period_end"
                 }
               },
-              "queryRef": "Publikacje.Zmiana kursu po 1 sesjach",
-              "nativeQueryRef": "Zmiana kursu po 1 sesjach",
-              "displayName": "1 sesja"
+              "queryRef": "Publikacje.period_end",
+              "nativeQueryRef": "period_end",
+              "displayName": "Koniec okresu"
             },
             {
               "field": {
-                "Measure": {
+                "Column": {
                   "Expression": {
                     "SourceRef": {
                       "Entity": "Publikacje"
                     }
                   },
-                  "Property": "Zmiana kursu po 5 sesjach"
+                  "Property": "days"
                 }
               },
-              "queryRef": "Publikacje.Zmiana kursu po 5 sesjach",
-              "nativeQueryRef": "Zmiana kursu po 5 sesjach",
-              "displayName": "5 sesji"
+              "queryRef": "Publikacje.days",
+              "nativeQueryRef": "days",
+              "displayName": "Dni do publikacji"
             },
             {
               "field": {
-                "Measure": {
+                "Column": {
                   "Expression": {
                     "SourceRef": {
                       "Entity": "Publikacje"
                     }
                   },
-                  "Property": "Zmiana kursu po 20 sesjach"
+                  "Property": "filing_id"
                 }
               },
-              "queryRef": "Publikacje.Zmiana kursu po 20 sesjach",
-              "nativeQueryRef": "Zmiana kursu po 20 sesjach",
-              "displayName": "20 sesji"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Publikacje"
-                    }
-                  },
-                  "Property": "P/E na publikacji rocznej"
-                }
-              },
-              "queryRef": "Publikacje.P/E na publikacji rocznej",
-              "nativeQueryRef": "P/E na publikacji rocznej",
-              "displayName": "P/E na publikacji rocznej"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Publikacje"
-                    }
-                  },
-                  "Property": "P/BV na publikacji rocznej"
-                }
-              },
-              "queryRef": "Publikacje.P/BV na publikacji rocznej",
-              "nativeQueryRef": "P/BV na publikacji rocznej",
-              "displayName": "P/BV na publikacji rocznej"
+              "queryRef": "Publikacje.filing_id",
+              "nativeQueryRef": "filing_id",
+              "displayName": "Identyfikator"
             }
           ]
         }
@@ -322,10 +292,10 @@
       "total": [
         {
           "properties": {
-            "label": {
+            "totals": {
               "expr": {
                 "Literal": {
-                  "Value": "'Agregat'"
+                  "Value": "false"
                 }
               }
             }

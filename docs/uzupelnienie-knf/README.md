@@ -1,5 +1,7 @@
 # Uzupełnienie archiwum KNF OAM
 
+> Audyt historyczny wcześniejszej wersji. Zakres aktualnego raportu przedstawia [opis modelu](../raport-power-bi.md).
+
 W fazie rozszerzania danych historycznych przetworzono kolejkę 7 404 raportów. Wykorzystano formularze, ESEF/iXBRL i PDF, zachowując identyfikatory źródłowe oraz status przetworzenia.
 
 | Wynik kolejki | Raporty |

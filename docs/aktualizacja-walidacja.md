@@ -16,7 +16,7 @@ Z katalogu głównego projektu wykonaj:
 .\scripts\configure-powerbi.ps1
 ```
 
-`setup.ps1` tworzy środowisko Python i inicjuje katalog źródłowy. `run-backfill.ps1` wznawialnie uzupełnia notowania i archiwum publikacji, wykonuje walidację oraz generuje CSV w `data/export`. Pełne pobranie może trwać wiele godzin i wymaga kilku gigabajtów przestrzeni. Dzienniki przebiegu są zapisywane w `logs/`.
+`setup.ps1` tworzy środowisko Python i inicjuje katalog źródłowy. `run-backfill.ps1` wznawialnie uzupełnia archiwum publikacji, wykonuje walidację oraz generuje CSV w `data/export`. Pełne pobranie może trwać wiele godzin i wymaga kilku gigabajtów przestrzeni. Dzienniki przebiegu są zapisywane w `logs/`.
 
 `configure-powerbi.ps1` ustawia parametr `Folder danych` na bezwzględną ścieżkę do lokalnego eksportu. Można wskazać inny katalog parametrem `-DataFolder`. Wykonaj tę operację przy zamkniętym docelowym PBIP. Następnie otwórz [projekt](../Power%20BI/Analiza%20finansowa%20GPW.pbip), użyj polecenia **Odśwież** w Desktop i zapisz raport. Zmiana ścieżki jest lokalnym ustawieniem środowiska.
 
@@ -51,10 +51,12 @@ $env:PYTHONPATH = 'src'
 .venv\Scripts\python.exe src/audit_scale.py --output data/audyt-skali.json --changes data/audyt-zmian.json
 ```
 
-Zapytania [finansowe](test_miar_finansowych.dax) i [rynkowe](test_miar_rynkowych.dax) są aktualizowane po eksporcie. Skrypt `compare_dax_results.py` porównuje wynik zaimportowanego modelu z oczekiwanymi wartościami, uwzględniając dane liczbowe i braki. Kod `validate_model_counts.py` uzgadnia liczebność tabel z plikami CSV. Kontrole źródłowe wykorzystują próbę z `seed/source-validation.json`.
+[Zapytanie finansowe](test_miar_finansowych.dax) jest aktualizowane po eksporcie. Skrypt `compare_dax_results.py` porównuje wynik zaimportowanego modelu z oczekiwanymi wartościami, uwzględniając dane liczbowe i braki. Kod `validate_model_counts.py` uzgadnia liczebność tabel z plikami CSV. Kontrole źródłowe wykorzystują próbę z `seed/source-validation.json`.
 
 ## Zarejestrowane wyniki
 
 Końcowy przepływ z 23 grudnia 2026 r. obejmował rzeczywiste pobrania, przeliczenie, kontrolę integralności SQLite, automatyczny import XMLA oraz zapis i ponowne otwarcie PBIP. W [raporcie końcowym](koncowa-walidacja/README.md) znajdują się wyniki, rejestr napraw i protokoły odzysku. W [przebiegu testu przyrostowego](test-aktualizacji/po-pobraniu.json) zapisano liczebności katalogu i dane kontrolne przed końcowymi naprawami.
 
 Przykład konfiguracji harmonogramu aktualizacji dla prywatnego repozytorium jest w [automation/update-private.yml.example](../automation/update-private.yml.example). Publiczny workflow sprawdza kod i testy bez pobierania danych giełdowych.
+
+Eksport publicznego modelu przygotowuje `src/publications.py`. Do tabeli Publikacje trafiają wyłącznie identyfikatory, typ raportu, daty i odstęp w dniach. Szczegóły opisuje [warstwa raportowa](raport-power-bi.md).

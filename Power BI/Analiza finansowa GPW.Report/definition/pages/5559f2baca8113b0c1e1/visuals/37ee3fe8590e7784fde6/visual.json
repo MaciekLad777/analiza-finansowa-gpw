@@ -103,12 +103,12 @@
                       "Entity": "Publikacje"
                     }
                   },
-                  "Property": "P/E na publikacji rocznej"
+                  "Property": "Mediana dni do publikacji"
                 }
               },
-              "queryRef": "Publikacje.P/E na publikacji rocznej",
-              "nativeQueryRef": "P/E na publikacji rocznej",
-              "displayName": "P/E na publikacji rocznej"
+              "queryRef": "Publikacje.Mediana dni do publikacji",
+              "nativeQueryRef": "Mediana dni do publikacji",
+              "displayName": "Mediana dni do publikacji"
             }
           ]
         }

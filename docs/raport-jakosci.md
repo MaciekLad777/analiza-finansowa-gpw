@@ -1,5 +1,7 @@
 # Raport jakości danych
 
+> Audyt historyczny wcześniejszej wersji. Zakres aktualnego raportu przedstawia [opis modelu](raport-power-bi.md).
+
 Raport generowany automatycznie po eksporcie warstwy analitycznej.
 
 ## Kontrole techniczne

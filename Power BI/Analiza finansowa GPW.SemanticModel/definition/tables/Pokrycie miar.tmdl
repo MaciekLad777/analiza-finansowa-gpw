@@ -29,7 +29,7 @@ table 'Pokrycie miar'
 		mode: import
 		source =
 				let
-				    Source = Table.PromoteHeaders(Csv.Document(File.Contents(#"Folder danych" & "/pokrycie_71_miar.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv])),
+				    Source = Table.PromoteHeaders(Csv.Document(File.Contents(#"Folder danych" & "/pokrycie.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv])),
 				    Unpivot = Table.UnpivotOtherColumns(Table.RemoveColumns(Source,{"Status"}),{"Miara","Grupa"},"Perspektywa","Liczba spółek"),
 				    Typed = Table.TransformColumns(Unpivot, {{"Liczba spółek", each try Int64.From(_) otherwise null, Int64.Type}})
 				in Typed

@@ -565,69 +565,6 @@ def export_analytics(db, target):
     coverage=Counter((r["perspective"],r["period_end"][:4],m) for r in result for m in METRICS if m in r)
     write_csv(target,"pokrycie_analizy.csv",["perspective","year","metric","count"],
               [dict(zip(("perspective","year","metric","count"),(*k,v))) for k,v in sorted(coverage.items())])
-    from bisect import bisect_left,bisect_right
-    history=defaultdict(list)
-    for r in db.execute("SELECT isin,date,close,currency FROM quotes WHERE close>0 ORDER BY isin,date"):
-        history[r["isin"]].append((r["date"],r["close"],r["currency"]))
-    dates={i:[x[0] for x in q] for i,q in history.items()}
-    per_share=defaultdict(list)
-    for r in db.execute("""SELECT f.isin,f.publication_date,f.fiscal_year,f.fiscal_quarter,f.id,
-                  x.metric,x.scope,x.currency,x.label,x.value_base FROM facts x NOT INDEXED CROSS JOIN filings f ON f.id=x.filing_id
-                  WHERE f.status='ok' AND f.fiscal_quarter=4 AND x.role='current' AND x.currency='PLN'
-                  AND x.metric IN ('eps','book_value_per_share') AND x.value_base IS NOT NULL"""):
-        if r["scope"] not in ("consolidated","standalone") or "rozwodnion" in normalized(r["label"]):continue
-        per_share[(r["isin"],r["publication_date"],r["fiscal_year"],r["fiscal_quarter"],r["scope"],r["metric"])].append((r["value_base"],r["id"]))
-    official={}
-    if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='valuation_quotes'").fetchone():
-        for q in db.execute("SELECT isin,date,close,currency,source_url FROM valuation_quotes"):
-            official[(q["isin"],q["date"])]=(q["close"],q["currency"],q["source_url"])
-    publications=[]
-    published=db.execute("""SELECT f.isin,f.publication_date,f.fiscal_year,f.fiscal_quarter,
-                      min(f.id) filing_id FROM filings f WHERE status='ok' AND publication_date IS NOT NULL
-                      AND fiscal_year IS NOT NULL AND fiscal_quarter BETWEEN 1 AND 4
-                      GROUP BY f.isin,f.publication_date,f.fiscal_year,f.fiscal_quarter""")
-    for r in published:
-        isin,pub=r["isin"],r["publication_date"]
-        if isin not in history:continue
-        ix=bisect_left(dates[isin],pub)-1
-        after=bisect_right(dates[isin],pub)
-        if ix<0:continue
-        prior=history[isin][ix]
-        if (parse_date(pub)-parse_date(prior[0])).days>10:continue
-        event=dict(r,reference_date=prior[0],reference_close=prior[1])
-        for n in (1,5,20):
-            j=after+n-1
-            if j<len(history[isin]):
-                dt,close,cur=history[isin][j]
-                if (parse_date(dt)-parse_date(pub)).days<=n*3+7:
-                    event["close_"+str(n)]=close
-                    event["date_"+str(n)]=dt
-        # Only a price with explicit PLN currency and annual reported per-share inputs
-        # can enter valuation calculations.
-        valuation=None
-        if after<len(history[isin]):
-            dt,close,cur=history[isin][after]
-            valuation=official.get((isin,dt))
-            if valuation is None and cur=="PLN":
-                valuation=(close,cur,"https://www.gpw.pl/archiwum-notowan")
-            if (parse_date(dt)-parse_date(pub)).days>10:valuation=None
-        if valuation and valuation[1]=="PLN":
-            event["valuation_close"]=valuation[0]
-            event["valuation_date"]=dt
-            event["valuation_price_source"]=valuation[2]
-            key=(isin,pub,r["fiscal_year"],r["fiscal_quarter"])
-            for scope in ("consolidated","standalone"):
-                eps=per_share.get((*key,scope,"eps"),[])
-                bv=per_share.get((*key,scope,"book_value_per_share"),[])
-                if eps or bv:
-                    for m,vals in (("annual_eps",eps),("book_value_per_share",bv)):
-                        if len(set(v[0] for v in vals))==1:
-                            event[m]=vals[0][0]
-                            event[m+"_filing"]=vals[0][1]
-                    break
-        publications.append(event)
-    write_csv(target,"reakcje_na_raporty.csv",["isin","publication_date","fiscal_year","fiscal_quarter","filing_id",
-              "reference_date","reference_close","close_1","date_1","close_5","date_5","close_20","date_20","valuation_close","valuation_date","valuation_price_source","annual_eps","annual_eps_filing","book_value_per_share","book_value_per_share_filing"],publications)
     sectors=json.loads((Path(__file__).parent.parent/"seed"/"sectors.json").read_text(encoding="utf-8"))
     dim=[]
     for company in db.execute("SELECT isin,symbol,name FROM companies ORDER BY symbol"):
@@ -635,5 +572,7 @@ def export_analytics(db, target):
         financial=any(x in normalized(sector) for x in ("banki","ubezpieczen","maklerskie","zarzadzanie aktywami","dzialalnosc inwestycyjna","wierzytelnosci"))
         dim.append(dict(company,sector=sector,group="Finanse" if financial else "Pozostałe"))
     write_csv(target,"spolki_analityczne.csv",["isin","symbol","name","sector","group"],dim)
+    from publications import export_publications
+    export_publications(target, dim)
     print("Analityka:",len(result),"okresów",dict(audit),flush=True)
     (target/"audyt_analityki.json").write_text(json.dumps({"periods":len(result),"methods":dict(audit)},ensure_ascii=False,indent=2),encoding="utf-8")

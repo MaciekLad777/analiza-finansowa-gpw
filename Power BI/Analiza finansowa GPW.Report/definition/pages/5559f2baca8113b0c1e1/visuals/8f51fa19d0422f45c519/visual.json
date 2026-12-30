@@ -100,15 +100,15 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Notowania"
+                      "Entity": "Publikacje"
                     }
                   },
-                  "Property": "Kurs zamknięcia"
+                  "Property": "Liczba publikacji"
                 }
               },
-              "queryRef": "Notowania.Kurs zamknięcia",
-              "nativeQueryRef": "Kurs zamknięcia",
-              "displayName": "Kurs zamknięcia"
+              "queryRef": "Publikacje.Liczba publikacji",
+              "nativeQueryRef": "Liczba publikacji",
+              "displayName": "Liczba wpisów"
             }
           ]
         }
