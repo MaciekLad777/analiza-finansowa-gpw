@@ -4,7 +4,7 @@
 
 **Jak zmieniła się rentowność spółek i czy ich zyski przekładają się na gotówkę?** Zbudowałem raport Power BI, który pozwala przejść od wyników rynku do sprawozdania pojedynczej spółki i porównać ją z branżą.
 
-[**Zrzuty raportu**](docs/podglad/README.md) · [Metodyka](docs/metodyka.md) · [Kod transformacji](src/analytics.py) · [Miary DAX](Power%20BI/Analiza%20finansowa%20GPW.SemanticModel/definition/tables/Finanse.tmdl) · [Wyniki testów](docs/koncowa-walidacja/README.md)
+[**Zrzuty raportu**](docs/podglad/README.md) · [Metodyka](docs/metodyka.md) · [Kod transformacji](src/analytics.py) · [Miary DAX](Power%20BI/Analiza%20finansowa%20GPW.SemanticModel/definition/tables/Finanse.tmdl) · [Automatyczne odświeżanie i test API](docs/odswiezanie-power-bi-service.md) · [Audyty danych](docs/koncowa-walidacja/README.md)
 
 **359 spółek · 64 miary finansowe · 5 miar kalendarza · 9 stron raportu**
 
@@ -19,6 +19,10 @@ W 2025 r. mediana marży operacyjnej wyniosła **4,7%** dla 257 spółek. Dodatn
 **Przykład kontroli danych.** W raporcie Selvity za I półrocze 2020 r. trzy różne pozycje trafiły do jednej kategorii przychodów. Po rozdzieleniu sprzedaży, pozostałych przychodów operacyjnych i ich sumy model pokazuje **65,149 mln zł przychodów ze sprzedaży**. [Weryfikacja na dwóch formularzach](docs/koncowa-walidacja/selvita-przychody.json)
 
 Migawka obejmuje 54 769 kontekstów finansowych. Wyniki kalendarza sprawdziłem w DAX i Pythonie dla wszystkich 359 spółek. Po korekcie obsługi zerowego udziału wszystkie 1 436 porównań były zgodne.
+
+## Codzienna aktualizacja
+
+O 07:00 zadanie Windows sprawdza publikacje GPW i KNF, weryfikuje eksport i zleca odświeżenie modelu przez API Power BI. W teście z 31 grudnia 2026 r. usługa potwierdziła status `ViaApi / Completed`. Publiczny kalendarz pokazał 43 249 wpisów, zgodnie z eksportem. [Przebieg i wyniki testu](docs/odswiezanie-power-bi-service.md)
 
 ## Podgląd raportu
 

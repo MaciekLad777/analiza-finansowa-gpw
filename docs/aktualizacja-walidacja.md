@@ -1,5 +1,7 @@
 # Odtworzenie danych i aktualizacja raportu
 
+Poniższa instrukcja dotyczy lokalnej pracy z Power BI Desktop. Codzienny cykl publicznego raportu w Power BI Service oraz wynik testu API opisuje [odświeżanie GPW Publiczny](odswiezanie-power-bi-service.md).
+
 ## Wymagania
 
 - Python 3.11, dostęp do internetu i miejsce na lokalną bazę danych.
